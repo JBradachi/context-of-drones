@@ -43,14 +43,21 @@ cod:Article a owl:Class ;
     rdfs:comment "scientific text published in journals" ;
     .
 
-cod:reference a owl:ObjectProperty;
+cod:citedBy a owl:ObjectProperty; # citações
+    rdfs:comment "" ; 
+    .
+
+cod:DOI a owl:ObjectProperty; # citações de artigos
     rdfs:comment "The article's DOI numbers that cite the context" ; 
     rdfs:domain cod:Article
     .
 
-cod:citedBy a owl:ObjectProperty;
+cod:ontology a owl:ObjectProperty; # citações de ontologias
     rdfs:comment "" ; 
-    rdfs:domain cod:Article
+    .
+
+cod:productID a owl:ObjectProperty; # citações de produtos no ML
+    rdfs:comment "" ; 
     .
 
 # ======================= CONTEXTS OF DRONES ================================
@@ -59,26 +66,26 @@ cod:Speed a owl:Class ;
     rdfs:comment "The speed at which an object moves through space over time." ;
     rdfs:subClassOf cot:Context ;
     cod:citedBy [
-        cod:reference "10.1109/TITS.2021.3108995";
-        cod:reference "10.1109/TVT.2022.3152597";
-        cod:reference "10.1109/LWC.2020.3014972";
-        cod:reference "10.1109/TWC.2020.3015735";
-        cod:reference "10.1109/MCOM.2018.1701065";
-        cod:reference "10.1109/TMC.2022.3228870";
-        cod:reference "10.1109/ICRA57385.2026.11696399";
-        cod:reference "10.1109/ACCESS.2025.3648539";
-        cod:reference "10.1109/ICNS69853.2026.11570433";
-        cod:reference "10.1109/IWCMC65282.2025.11059545";
-        cod:reference "10.3390/drones9070508";
-        cod:reference "10.1016/j.scs.2022.104122";
-        cod:reference "10.1109/ITC-Egypt55520.2022.9855753";
-        cod:reference "10.1109/MAPCON58678.2023.10464130";
-        cod:reference "10.1007/s13272-026-00961-3";
+        cod:DOI "10.1109/TITS.2021.3108995";
+        cod:DOI "10.1109/TVT.2022.3152597";
+        cod:DOI "10.1109/LWC.2020.3014972";
+        cod:DOI "10.1109/TWC.2020.3015735";
+        cod:DOI "10.1109/MCOM.2018.1701065";
+        cod:DOI "10.1109/TMC.2022.3228870";
+        cod:DOI "10.1109/ICRA57385.2026.11696399";
+        cod:DOI "10.1109/ACCESS.2025.3648539";
+        cod:DOI "10.1109/ICNS69853.2026.11570433";
+        cod:DOI "10.1109/IWCMC65282.2025.11059545";
+        cod:DOI "10.3390/drones9070508";
+        cod:DOI "10.1016/j.scs.2022.104122";
+        cod:DOI "10.1109/ITC-Egypt55520.2022.9855753";
+        cod:DOI "10.1109/MAPCON58678.2023.10464130";
+        cod:DOI "10.1007/s13272-026-00961-3";
     ] ;
     # velocity
     # traffic parameters speed, flow, and occupancy
     # trafic factors visibility, rainfall, snowfall, road icing, and wind speed
-    # high speed low speed cod:reference "10.1109/IWCMC65282.2025.11059545";
+    # high speed low speed cod:DOI "10.1109/IWCMC65282.2025.11059545";
 .
 
 cod:Image a owl:Class;
@@ -87,9 +94,9 @@ cod:Image a owl:Class;
     # estático (foto) ou dinâmico (vídeo)
     rdfs:subClassOf cot:Context ;
     cod:citedBy [
-        cod:reference "10.1109/LWC.2020.3014972";
-        cod:reference "10.1109/MIOT.2026.3661300";
-        cod:reference "10.1109/IWCMC65282.2025.11059545";
+        cod:DOI "10.1109/LWC.2020.3014972";
+        cod:DOI "10.1109/MIOT.2026.3661300";
+        cod:DOI "10.1109/IWCMC65282.2025.11059545";
     ]
 .
 
@@ -97,23 +104,23 @@ cod:Location a owl:Class;
     rdfs:comment "onde o drone está localizado geograficamente";
     rdfs:subClassOf cot:Context ;
         cod:citedBy [
-        cod:reference "10.1109/TWC.2020.3015735";
-        cod:reference "10.1109/MCOM.2018.1701065";
-        cod:reference "doi.org/10.1145/3659946";
-        cod:reference "10.1109/JPROC.2020.2998530";
-        cod:reference "https://doi.org/10.1145/3769426";
-        cod:reference "https://doi.org/10.1145/3763788";
-        cod:reference "https://doi.org/10.1145/3828658";
-        cod:reference "10.1109/ICRA57385.2026.11696399";
-        cod:reference "10.1109/ICUAS65942.2025.11007798";
-        cod:reference "10.1109/ACCESS.2025.3648539";
-        cod:reference "10.1109/MIOT.2026.3661300";
-        cod:reference "10.1109/ICNS69853.2026.11570433";
-        cod:reference "10.1109/SoSE59841.2023.10178526";
-        cod:reference "10.1109/TCCN.2026.3658762";
-        cod:reference "10.1109/TII.2024.3431106";
-        cod:reference "10.1109/IWCMC65282.2025.11059545";
-        cod:reference "10.3390/drones9070508";
+        cod:DOI "10.1109/TWC.2020.3015735";
+        cod:DOI "10.1109/MCOM.2018.1701065";
+        cod:DOI "doi.org/10.1145/3659946";
+        cod:DOI "10.1109/JPROC.2020.2998530";
+        cod:DOI "https://doi.org/10.1145/3769426";
+        cod:DOI "https://doi.org/10.1145/3763788";
+        cod:DOI "https://doi.org/10.1145/3828658";
+        cod:DOI "10.1109/ICRA57385.2026.11696399";
+        cod:DOI "10.1109/ICUAS65942.2025.11007798";
+        cod:DOI "10.1109/ACCESS.2025.3648539";
+        cod:DOI "10.1109/MIOT.2026.3661300";
+        cod:DOI "10.1109/ICNS69853.2026.11570433";
+        cod:DOI "10.1109/SoSE59841.2023.10178526";
+        cod:DOI "10.1109/TCCN.2026.3658762";
+        cod:DOI "10.1109/TII.2024.3431106";
+        cod:DOI "10.1109/IWCMC65282.2025.11059545";
+        cod:DOI "10.3390/drones9070508";
     ]
     #Incerteza Espacial (o contexto demora alguns ms para chegar no sistema)
 .
@@ -123,10 +130,10 @@ cod:Yaw a owl:Class;
     rdfs:comment "angulo de rotação no eixo z";
     rdfs:subClassOf cot:Context;
     cod:citedBy [
-        cod:reference "10.1109/ICRA57385.2026.11696399";
-        cod:reference "10.1109/ICNS69853.2026.11570433";
-        cod:reference "10.1109/TII.2024.3431106";
-        cod:reference "10.1109/TII.2024.3431106";
+        cod:DOI "10.1109/ICRA57385.2026.11696399";
+        cod:DOI "10.1109/ICNS69853.2026.11570433";
+        cod:DOI "10.1109/TII.2024.3431106";
+        cod:DOI "10.1109/TII.2024.3431106";
     ]
 .
 
@@ -135,9 +142,9 @@ cod:Pitch a owl:Class;
     rdfs:comment "angulo de rotação no eixo y";
     rdfs:subClassOf cot:Context;
     cod:citedBy [
-        cod:reference "10.1109/ICRA57385.2026.11696399";
-        cod:reference "10.1109/TII.2024.3431106";
-        cod:reference "10.1109/TII.2024.3431106";
+        cod:DOI "10.1109/ICRA57385.2026.11696399";
+        cod:DOI "10.1109/TII.2024.3431106";
+        cod:DOI "10.1109/TII.2024.3431106";
     ]
 .
 
@@ -146,8 +153,8 @@ cod:Roll a owl:Class;
     rdfs:comment "angulo de rotação no eixo x";
     rdfs:subClassOf cot:Context;
     cod:citedBy [
-        cod:reference "10.1109/TII.2024.3431106";
-        cod:reference "10.1109/TII.2024.3431106";
+        cod:DOI "10.1109/TII.2024.3431106";
+        cod:DOI "10.1109/TII.2024.3431106";
     ]
 .
 
@@ -155,10 +162,10 @@ cod:Attitude a owl:Class;
     rdfs:comment "eixos re rotação de um drone";
     rdfs:subClassOf cot:Context;
     cod:citedBy [
-        cod:reference "10.1109/IWCMC65282.2025.11059545";
-        cod:reference "10.3390/drones9070508";
-        cod:reference "10.1109/TII.2024.3431106";
-        cod:reference "10.1007/s13272-026-00961-3";
+        cod:DOI "10.1109/IWCMC65282.2025.11059545";
+        cod:DOI "10.3390/drones9070508";
+        cod:DOI "10.1109/TII.2024.3431106";
+        cod:DOI "10.1007/s13272-026-00961-3";
     ]
 .
 
@@ -167,26 +174,26 @@ cod:Battery a owl:Class;
     rdfs:comment "módulo de energia que alimenta o dispositivo";
     rdfs:subClassOf cot:Context ;
         cod:citedBy [
-        cod:reference "10.1109/MCOM.2018.1701065";
-        cod:reference "10.1109/TITS.2022.3155072";
-        cod:reference "10.1109/TMC.2022.3228870";   
-        cod:reference "10.1109/TITS.2021.3108995";
-        cod:reference "https://doi.org/10.1145/3769426";
-        cod:reference "https://doi.org/10.1145/3828658";
-        cod:reference "10.1016/j.scs.2022.104122";
-        cod:reference "10.1109/ACCESS.2020.2979339";
+        cod:DOI "10.1109/MCOM.2018.1701065";
+        cod:DOI "10.1109/TITS.2022.3155072";
+        cod:DOI "10.1109/TMC.2022.3228870";   
+        cod:DOI "10.1109/TITS.2021.3108995";
+        cod:DOI "https://doi.org/10.1145/3769426";
+        cod:DOI "https://doi.org/10.1145/3828658";
+        cod:DOI "10.1016/j.scs.2022.104122";
+        cod:DOI "10.1109/ACCESS.2020.2979339";
     ]
 .
 
-# cod:reference "10.1109/ACCESS.2020.2979339"; Li-Po 6-cell battery with a capacity of 10000 mAh
+# cod:DOI "10.1109/ACCESS.2020.2979339"; Li-Po 6-cell battery with a capacity of 10000 mAh
 
 cod:EnergyConsumption a owl:Class;
     rdfs:comment "";
     rdfs:subClassOf cot:Context;
     cod:citedBy [
-        cod:reference "10.1109/WCNC49053.2021.9417521";
-        cod:reference "https://doi.org/10.1145/3769426";
-        cod:reference "10.1109/ACCESS.2025.3648539";
+        cod:DOI "10.1109/WCNC49053.2021.9417521";
+        cod:DOI "https://doi.org/10.1145/3769426";
+        cod:DOI "10.1109/ACCESS.2025.3648539";
     ]
 .
 
@@ -194,7 +201,7 @@ cod:Fuel a owl:Class;
     rdfs:comment "o que alimenta o dispositivo";
     rdfs:subClassOf cot:Context ;
         cod:citedBy [
-        cod:reference "10.1109/MCOM.2018.1701065";
+        cod:DOI "10.1109/MCOM.2018.1701065";
     ]
 .
 
@@ -202,7 +209,7 @@ cod:Storage a owl:Class;
     rdfs:comment "módulo capaz de persistir algo";
     rdfs:subClassOf cot:Context ;
         cod:citedBy [
-        cod:reference "10.1109/MCOM.2018.1701065";
+        cod:DOI "10.1109/MCOM.2018.1701065";
 
     ]
 .
@@ -211,18 +218,18 @@ cod:Connection a owl:Class;
     rdfs:comment "wifi bt ethernet";
     rdfs:subClassOf cot:Context ;
         cod:citedBy [
-        cod:reference "10.1109/MCOM.2018.1701065";
-        cod:reference "doi.org/10.1145/3659946";
-        cod:reference "10.1109/JPROC.2020.2998530";
-        cod:reference "10.1109/TITS.2021.3108995";
-        cod:reference "10.1109/JSAC.2023.3310065";
-        cod:reference "https://doi.org/10.1145/3763788";
-        cod:reference "https://doi.org/10.1145/3828658";
-        cod:reference "10.1109/ACCESS.2025.3648539";
-        cod:reference "10.1109/MIOT.2026.3661300";
-        cod:reference "10.1109/ICNS69853.2026.11570433";
-        cod:reference "10.1007/978-3-031-71397-2_5";
-        cod:reference "10.1109/IWCMC65282.2025.11059545";
+        cod:DOI "10.1109/MCOM.2018.1701065";
+        cod:DOI "doi.org/10.1145/3659946";
+        cod:DOI "10.1109/JPROC.2020.2998530";
+        cod:DOI "10.1109/TITS.2021.3108995";
+        cod:DOI "10.1109/JSAC.2023.3310065";
+        cod:DOI "https://doi.org/10.1145/3763788";
+        cod:DOI "https://doi.org/10.1145/3828658";
+        cod:DOI "10.1109/ACCESS.2025.3648539";
+        cod:DOI "10.1109/MIOT.2026.3661300";
+        cod:DOI "10.1109/ICNS69853.2026.11570433";
+        cod:DOI "10.1007/978-3-031-71397-2_5";
+        cod:DOI "10.1109/IWCMC65282.2025.11059545";
     ]
 .
 
@@ -233,8 +240,8 @@ cod:LinkState a owl:Class;
     rdfs:comment "estado da conexão" ;
     rdfs:subClassOf cot:Context ;
         cod:citedBy [
-        cod:reference "10.1109/MCOM.2018.1701065";
-        cod:reference "10.1109/TITS.2021.3108995";
+        cod:DOI "10.1109/MCOM.2018.1701065";
+        cod:DOI "10.1109/TITS.2021.3108995";
 
     ]
 .
@@ -243,9 +250,9 @@ cod:Direction a owl:Class; # provavelmente esse é attitude
     rdfs:comment "direção que o uav está indo" ;
     rdfs:subClassOf cot:Context ;
         cod:citedBy [
-        cod:reference "10.1109/MCOM.2018.1701065";
-        cod:reference "https://doi.org/10.1145/3769426";
-        cod:reference "10.3390/drones9070508";
+        cod:DOI "10.1109/MCOM.2018.1701065";
+        cod:DOI "https://doi.org/10.1145/3769426";
+        cod:DOI "10.3390/drones9070508";
     ]
 .
 
@@ -255,9 +262,9 @@ cod:Trajectory a owl:Class;
     rdfs:domain cod:Speed;
     rdfs:domain cod:Direction;
     cod:citedBy [
-        cod:reference "https://doi.org/10.1145/3769426";
-        cod:reference "https://doi.org/10.1145/3828658";
-        cod:reference "10.1109/ACCESS.2025.3648539";
+        cod:DOI "https://doi.org/10.1145/3769426";
+        cod:DOI "https://doi.org/10.1145/3828658";
+        cod:DOI "10.1109/ACCESS.2025.3648539";
     ]
 .
 
@@ -266,8 +273,8 @@ cod:Navigation a owl:Class;
     # união de location com algum outro?
     rdfs:subClassOf cot:Context;
     cod:citedBy [
-        cod:reference "https://doi.org/10.1145/3769426";
-        cod:reference "10.1109/ICCSS52145.2020.9336872";
+        cod:DOI "https://doi.org/10.1145/3769426";
+        cod:DOI "10.1109/ICCSS52145.2020.9336872";
     ]
 .
 # exemplo: UTM-30LX-EW
@@ -276,11 +283,11 @@ cod:Weight a owl:Class;
     rdfs:comment "";
     rdfs:subClassOf cot:Context ;
     cod:citedBy [
-        cod:reference "10.1109/TITS.2022.3155072";
-        cod:reference "10.1109/SoSE59841.2023.10178526";
-        cod:reference "10.1007/978-3-031-71397-2_5";
-        cod:reference "10.1109/TII.2024.3431106";
-        cod:reference "10.1016/j.scs.2022.104122";
+        cod:DOI "10.1109/TITS.2022.3155072";
+        cod:DOI "10.1109/SoSE59841.2023.10178526";
+        cod:DOI "10.1007/978-3-031-71397-2_5";
+        cod:DOI "10.1109/TII.2024.3431106";
+        cod:DOI "10.1016/j.scs.2022.104122";
     ]
 .
 
@@ -288,8 +295,8 @@ cod:WeightLoadCapacity a owl:Class;
     rdfs:comment "";
     rdfs:subClassOf cot:Context ;
     cod:citedBy [
-        cod:reference "10.1109/TITS.2022.3155072";
-        cod:reference "https://doi.org/10.1145/3763788";
+        cod:DOI "10.1109/TITS.2022.3155072";
+        cod:DOI "https://doi.org/10.1145/3763788";
         # Cargo capacity
     ]
 .
@@ -298,9 +305,9 @@ cod:FlyingRange a owl:Class;
     rdfs:comment "";
     rdfs:subClassOf cot:Context ;
     cod:citedBy [
-        cod:reference "10.1109/TITS.2022.3155072";
-        cod:reference "https://doi.org/10.1145/3763788";
-        cod:reference "10.1016/j.scs.2022.104122";
+        cod:DOI "10.1109/TITS.2022.3155072";
+        cod:DOI "https://doi.org/10.1145/3763788";
+        cod:DOI "10.1016/j.scs.2022.104122";
     ]
 .
 
@@ -308,9 +315,10 @@ cod:OperatingAltitude a owl:Class;
     rdfs:comment "";
     rdfs:subClassOf cot:Context;
     cod:citedBy [
-        cod:reference "https://doi.org/10.1145/3763788";
-        cod:reference "10.1016/j.scs.2022.104122";
-        cod:reference "10.1007/s13272-026-00961-3";
+        cod:DOI "https://doi.org/10.1145/3763788";
+        cod:DOI "10.1016/j.scs.2022.104122";
+        cod:DOI "10.1007/s13272-026-00961-3";
+        cod:DOI "https://doi.org/10.3390/drones8010026";
     ]
 .
 
@@ -318,8 +326,8 @@ cod:AltitudeBound a owl:Class;
     rdfs:comment "";
     rdfs:subClassOf cot:Context;
     cod:citedBy [
-        cod:reference "10.1109/ICNS69853.2026.11570433";
-        cod:reference "10.1016/j.scs.2022.104122";
+        cod:DOI "10.1109/ICNS69853.2026.11570433";
+        cod:DOI "10.1016/j.scs.2022.104122";
     ]
 .
 
@@ -327,8 +335,8 @@ cod:Coverage a owl:Class;
     rdfs:comment "";
     rdfs:subClassOf cot:Context;
     cod:citedBy [
-        cod:reference "https://doi.org/10.1145/3769426";
-        cod:reference "10.1109/ACCESS.2025.3648539";
+        cod:DOI "https://doi.org/10.1145/3769426";
+        cod:DOI "10.1109/ACCESS.2025.3648539";
     ]
 .
 
@@ -336,8 +344,8 @@ cod:WingType a owl:Class;
     rdfs:comment "";
     rdfs:subClassOf cot:Context ;
         cod:citedBy [
-        cod:reference "10.1109/TITS.2022.3155072";
-        cod:reference "10.1109/JSEN.2024.3375862";
+        cod:DOI "10.1109/TITS.2022.3155072";
+        cod:DOI "10.1109/JSEN.2024.3375862";
 
     ]
 .
@@ -346,13 +354,13 @@ cod:Mobility a owl:Class;
     rdfs:comment "";
     rdfs:subClassOf cot:Context ;
         cod:citedBy [
-        cod:reference "doi.org/10.1145/3659946";
-        cod:reference "10.1109/TMC.2022.3228870";
-        cod:reference "10.1109/JPROC.2020.2998530";
-        cod:reference "https://doi.org/10.1145/3769426";
-        cod:reference "10.1109/JSAC.2023.3310065";
-        cod:reference "10.1109/ACCESS.2025.3648539";
-        cod:reference "10.1109/TCCN.2026.3658762";
+        cod:DOI "doi.org/10.1145/3659946";
+        cod:DOI "10.1109/TMC.2022.3228870";
+        cod:DOI "10.1109/JPROC.2020.2998530";
+        cod:DOI "https://doi.org/10.1145/3769426";
+        cod:DOI "10.1109/JSAC.2023.3310065";
+        cod:DOI "10.1109/ACCESS.2025.3648539";
+        cod:DOI "10.1109/TCCN.2026.3658762";
     ]
 .
 
@@ -360,9 +368,9 @@ cod:CPU a owl:Class;
     rdfs:comment "";
     rdfs:subClassOf cot:Context;
     cod:citedBy [
-        cod:reference "10.1109/WCNC49053.2021.9417521";
-        cod:reference "10.1109/ICNS69853.2026.11570433";
-        cod:reference "10.1109/IWCMC65282.2025.11059545";
+        cod:DOI "10.1109/WCNC49053.2021.9417521";
+        cod:DOI "10.1109/ICNS69853.2026.11570433";
+        cod:DOI "10.1109/IWCMC65282.2025.11059545";
     ]
 .
 
@@ -371,9 +379,9 @@ cod:CPUcycles a owl:Class;
     rdfs:subClassOf cot:Context;
         rdfs:subClassOf cot:CPU;
     cod:citedBy [
-        cod:reference "10.1109/WCNC49053.2021.9417521";
-        cod:reference "10.1109/ACCESS.2025.3648539";
-        cod:reference "10.1109/IWCMC65282.2025.11059545";
+        cod:DOI "10.1109/WCNC49053.2021.9417521";
+        cod:DOI "10.1109/ACCESS.2025.3648539";
+        cod:DOI "10.1109/IWCMC65282.2025.11059545";
     ]
 .
 
@@ -381,10 +389,10 @@ cod:CPUfrequency a owl:Class;
     rdfs:comment "";
     rdfs:subClassOf cot:CPU;
     cod:citedBy [
-        cod:reference "10.1109/WCNC49053.2021.9417521";
-        cod:reference "10.1109/ACCESS.2025.3648539";
-        cod:reference "10.1109/ICNS69853.2026.11570433";
-        cod:reference "10.1109/IWCMC65282.2025.11059545";
+        cod:DOI "10.1109/WCNC49053.2021.9417521";
+        cod:DOI "10.1109/ACCESS.2025.3648539";
+        cod:DOI "10.1109/ICNS69853.2026.11570433";
+        cod:DOI "10.1109/IWCMC65282.2025.11059545";
     ]
 .
 
@@ -392,11 +400,11 @@ cod:Size a owl:Class;
     rdfs:comment "";
     rdfs:subClassOf cot:Context;
     cod:citedBy [
-        cod:reference "https://doi.org/10.1145/3763788";
-        cod:reference "10.1109/ICRA57385.2026.11696399";
-        cod:reference "10.1109/ICNS69853.2026.11570433";
-        cod:reference "10.1109/ACCESS.2020.2979339";
-        cod:reference "10.1109/JSEN.2024.3375862";
+        cod:DOI "https://doi.org/10.1145/3763788";
+        cod:DOI "10.1109/ICRA57385.2026.11696399";
+        cod:DOI "10.1109/ICNS69853.2026.11570433";
+        cod:DOI "10.1109/ACCESS.2020.2979339";
+        cod:DOI "10.1109/JSEN.2024.3375862";
     ]
 .
 
@@ -404,8 +412,8 @@ cod:Shape a owl:Class;
     rdfs:comment "";
     rdfs:subClassOf cot:Context;
     cod:citedBy [
-        cod:reference "10.1109/ACCESS.2020.2979339";
-        cod:reference "10.1109/iWAT57058.2023.10171615";
+        cod:DOI "10.1109/ACCESS.2020.2979339";
+        cod:DOI "10.1109/iWAT57058.2023.10171615";
     ]
 .
 
@@ -413,7 +421,7 @@ cod:XShape a owl:Class, cod:Shape;
     rdfs:comment "quadcopters";
     rdfs:subClassOf cot:Context;
     cod:citedBy [
-        cod:reference "10.1109/ACCESS.2020.2979339";
+        cod:DOI "10.1109/ACCESS.2020.2979339";
     ]
 .
 
@@ -421,7 +429,7 @@ cod:HShape a owl:Class;
     rdfs:comment "quadcopter";
     rdfs:subClassOf cot:Context;
     cod:citedBy [
-        cod:reference "10.1109/ACCESS.2020.2979339";
+        cod:DOI "10.1109/ACCESS.2020.2979339";
     ]
 .
 
@@ -429,7 +437,7 @@ cod:YShape a owl:Class;
     rdfs:comment "tricopter";
     rdfs:subClassOf cot:Context;
     cod:citedBy [
-        cod:reference "10.1109/ACCESS.2020.2979339";
+        cod:DOI "10.1109/ACCESS.2020.2979339";
         # quadrocopters with X-shape, H-shape frame, hexacopter, Y-shape tricopter
     ]
 .
@@ -439,7 +447,7 @@ cod:Mini a cod:Size;
     rdfs:comment "";
     rdfs:subClassOf cot:Context;
     cod:citedBy [
-        cod:reference "https://doi.org/10.1145/3763788"
+        cod:DOI "https://doi.org/10.1145/3763788"
     ]
 .
 
@@ -447,7 +455,7 @@ cod:Small a cod:Size;
     rdfs:comment "";
     rdfs:subClassOf cot:Context;
     cod:citedBy [
-        cod:reference "https://doi.org/10.1145/3763788"
+        cod:DOI "https://doi.org/10.1145/3763788"
     ]
 .
 
@@ -455,7 +463,7 @@ cod:Tatical a cod:Size;
     rdfs:comment "";
     rdfs:subClassOf cot:Context;
     cod:citedBy [
-        cod:reference "https://doi.org/10.1145/3763788"
+        cod:DOI "https://doi.org/10.1145/3763788"
     ]
 .
 
@@ -463,9 +471,9 @@ cod:Propeller a owl:Class;
     rdfs:comment "";
     rdfs:subClassOf cot:Context;
     cod:citedBy [
-        cod:reference "10.1109/ICCSS52145.2020.9336872";
-        cod:reference "10.1109/ITC-Egypt55520.2022.9855753";
-        cod:reference "10.1007/s13272-026-00961-3";
+        cod:DOI "10.1109/ICCSS52145.2020.9336872";
+        cod:DOI "10.1109/ITC-Egypt55520.2022.9855753";
+        cod:DOI "10.1007/s13272-026-00961-3";
     ]
 .
 
@@ -473,7 +481,7 @@ cod:Motor a owl:Class;
     rdfs:comment "";
     rdfs:subClassOf cot:Context;
     cod:citedBy [
-        cod:reference "10.1109/ICCSS52145.2020.9336872";
+        cod:DOI "10.1109/ICCSS52145.2020.9336872";
     ]
 .
 
@@ -481,8 +489,8 @@ cod:Arm a owl:Class;
     rdfs:comment "";
     rdfs:subClassOf cot:Context;
     cod:citedBy [
-        cod:reference "10.1109/ICCSS52145.2020.9336872";
-        cod:reference "10.1109/ITC-Egypt55520.2022.9855753";
+        cod:DOI "10.1109/ICCSS52145.2020.9336872";
+        cod:DOI "10.1109/ITC-Egypt55520.2022.9855753";
     ]
 .
 
@@ -490,7 +498,7 @@ cod:Body a owl:Class;
     rdfs:comment "";
     rdfs:subClassOf cot:Context;
     cod:citedBy [
-        cod:reference "10.1109/ICCSS52145.2020.9336872";
+        cod:DOI "10.1109/ICCSS52145.2020.9336872";
     ]
 .
 
@@ -498,7 +506,7 @@ cod:Cage a owl:Class;
     rdfs:comment "Jaula de proteção do drone";
     rdfs:subClassOf cot:Context;
     cod:citedBy [
-        cod:reference "10.1109/ACCESS.2020.2979339";
+        cod:DOI "10.1109/ACCESS.2020.2979339";
     ]
 .
 
@@ -506,8 +514,8 @@ cod:MainMaterial a owl:Class;
     rdfs:comment "";
     rdfs:subClassOf cot:Context;
     cod:citedBy [
-        cod:reference "10.1109/ACCESS.2020.2979339";
-        cod:reference "10.1109/ITC-Egypt55520.2022.9855753";
+        cod:DOI "10.1109/ACCESS.2020.2979339";
+        cod:DOI "10.1109/ITC-Egypt55520.2022.9855753";
     ]
 .
 #carbon fiber
@@ -516,7 +524,7 @@ cod:Tripod a owl:Class;
     rdfs:comment "";
     rdfs:subClassOf cot:Context;
     cod:citedBy [
-        cod:reference "10.1109/ICCSS52145.2020.9336872";
+        cod:DOI "10.1109/ICCSS52145.2020.9336872";
     ]
 .
 
@@ -524,10 +532,10 @@ cod:RotorType a owl:Class;
     rdfs:comment "";
     rdfs:subClassOf cot:Context;
     cod:citedBy [
-        cod:reference "https://doi.org/10.1145/3763788";
-        cod:reference "10.1109/JSEN.2024.3375862";
-        cod:reference "10.1109/ITC-Egypt55520.2022.9855753";
-        cod:reference "10.1109/iWAT57058.2023.10171615";
+        cod:DOI "https://doi.org/10.1145/3763788";
+        cod:DOI "10.1109/JSEN.2024.3375862";
+        cod:DOI "10.1109/ITC-Egypt55520.2022.9855753";
+        cod:DOI "10.1109/iWAT57058.2023.10171615";
     ]
 .
 
@@ -535,10 +543,10 @@ cod:SingleRotor a cod:RotorType;
     rdfs:comment "Helicopter";
     rdfs:subClassOf cot:Context;
     cod:citedBy [
-        cod:reference "https://doi.org/10.1145/3763788";
-        cod:reference "10.1109/JSEN.2024.3375862";
-        cod:reference "10.1109/ITC-Egypt55520.2022.9855753";
-        cod:reference "10.1109/iWAT57058.2023.10171615";
+        cod:DOI "https://doi.org/10.1145/3763788";
+        cod:DOI "10.1109/JSEN.2024.3375862";
+        cod:DOI "10.1109/ITC-Egypt55520.2022.9855753";
+        cod:DOI "10.1109/iWAT57058.2023.10171615";
     ]
 .
 
@@ -546,10 +554,10 @@ cod:MultiRotor a cod:RotorType;
     rdfs:comment "";
     rdfs:subClassOf cot:Context;
     cod:citedBy [
-        cod:reference "https://doi.org/10.1145/3763788";
-        cod:reference "10.1109/JSEN.2024.3375862";
-        cod:reference "10.1109/ITC-Egypt55520.2022.9855753";
-        cod:reference "10.1109/iWAT57058.2023.10171615";
+        cod:DOI "https://doi.org/10.1145/3763788";
+        cod:DOI "10.1109/JSEN.2024.3375862";
+        cod:DOI "10.1109/ITC-Egypt55520.2022.9855753";
+        cod:DOI "10.1109/iWAT57058.2023.10171615";
     ]
 .
 
@@ -557,9 +565,9 @@ cod:Hexacopter a owl:Class, cod:MultiRotor;
     rdfs:comment " drone com seis rotores";
     rdfs:subClassOf cot:Context;
     cod:citedBy [
-        cod:reference "10.1109/JSEN.2024.3375862";
-        cod:reference "10.1109/ITC-Egypt55520.2022.9855753";
-        cod:reference "10.1109/iWAT57058.2023.10171615";
+        cod:DOI "10.1109/JSEN.2024.3375862";
+        cod:DOI "10.1109/ITC-Egypt55520.2022.9855753";
+        cod:DOI "10.1109/iWAT57058.2023.10171615";
     ]
 .
 
@@ -567,23 +575,23 @@ cod:Quadcopter a owl:Class, cod:MultiRotor;
     rdfs:comment "drone com quatro rotores";
     rdfs:subClassOf cot:Context;
     cod:citedBy [
-        cod:reference "10.1109/JSEN.2024.3375862";
-        cod:reference "10.1109/ITC-Egypt55520.2022.9855753";
-        cod:reference "10.1109/iWAT57058.2023.10171615";
+        cod:DOI "10.1109/JSEN.2024.3375862";
+        cod:DOI "10.1109/ITC-Egypt55520.2022.9855753";
+        cod:DOI "10.1109/iWAT57058.2023.10171615";
     ]
 .
 
-#RotorBladeRadius cod:reference "10.1016/j.scs.2022.104122";
+#RotorBladeRadius cod:DOI "10.1016/j.scs.2022.104122";
 # tipo principal de material de cada componente
 
 cod:FixedWing a owl:Class, cod:RotorType;
     rdfs:comment "";
     rdfs:subClassOf cot:Context;
     cod:citedBy [
-        cod:reference "https://doi.org/10.1145/3763788";
-        cod:reference "10.1109/JSEN.2024.3375862";
-        cod:reference "10.1109/ITC-Egypt55520.2022.9855753";
-        cod:reference "10.1109/iWAT57058.2023.10171615";
+        cod:DOI "https://doi.org/10.1145/3763788";
+        cod:DOI "10.1109/JSEN.2024.3375862";
+        cod:DOI "10.1109/ITC-Egypt55520.2022.9855753";
+        cod:DOI "10.1109/iWAT57058.2023.10171615";
     ]
 .
 
@@ -591,12 +599,12 @@ cod:Sensor a owl:Class;
     rdfs:comment "";
     rdfs:subClassOf cot:Context;
     cod:citedBy [
-        cod:reference "https://doi.org/10.1145/3763788";
-        cod:reference "https://doi.org/10.1145/3828658";
-        cod:reference "10.1109/ICNS69853.2026.11570433";
-        cod:reference "10.1109/SoSE59841.2023.10178526";
-        cod:reference "10.1109/IWCMC65282.2025.11059545";
-        cod:reference "10.1007/s13272-026-00961-3";
+        cod:DOI "https://doi.org/10.1145/3763788";
+        cod:DOI "https://doi.org/10.1145/3828658";
+        cod:DOI "10.1109/ICNS69853.2026.11570433";
+        cod:DOI "10.1109/SoSE59841.2023.10178526";
+        cod:DOI "10.1109/IWCMC65282.2025.11059545";
+        cod:DOI "10.1007/s13272-026-00961-3";
     ]
 .
 
@@ -605,7 +613,7 @@ cod:Camera a owl:Class, cod:Sensor;
     rdfs:subClassOf cot:Context;
     rdfs:subClassOf cot:Sensor;
     cod:citedBy [
-        cod:reference "10.1109/IWCMC65282.2025.11059545"
+        cod:DOI "10.1109/IWCMC65282.2025.11059545"
     ]
 .
 
@@ -613,8 +621,8 @@ cod:LocoPositioningSystem a owl:Class, cod:Sensor;
     rdfs:comment "Sistema de posicionamento local 3D indoor de código aberto desenvolvido pela Bitcraze";
     rdfs:subClassOf cot:Context;
     cod:citedBy [
-        cod:reference "10.1109/ICNS69853.2026.11570433";
-        cod:reference "10.1109/SoSE59841.2023.10178526";
+        cod:DOI "10.1109/ICNS69853.2026.11570433";
+        cod:DOI "10.1109/SoSE59841.2023.10178526";
     ]
 .
 
@@ -622,7 +630,7 @@ cod:IMU a owl:Class, cod:Sensor;
     rdfs:comment "Inertial Measurement Unit, Acelerômetro, Giroscópio, Magnetômetro";
     rdfs:subClassOf cot:Context;
     cod:citedBy [
-        cod:reference "10.1109/ICNS69853.2026.11570433";
+        cod:DOI "10.1109/ICNS69853.2026.11570433";
     ]
 .
 
@@ -630,7 +638,7 @@ cod:Barometer a owl:Class, cod:Sensor;
     rdfs:comment "";
     rdfs:subClassOf cot:Context;
     cod:citedBy [
-        cod:reference "10.1109/ICNS69853.2026.11570433";
+        cod:DOI "10.1109/ICNS69853.2026.11570433";
     ]
 .
 
@@ -638,7 +646,7 @@ cod:CMOS a owl:Class, cod:Sensor;
     rdfs:comment "Complementary Metal-Oxide-Semiconductor";
     rdfs:subClassOf cot:Context;
     cod:citedBy [
-        cod:reference "10.1109/EEITE69609.2026.11679705"
+        cod:DOI "10.1109/EEITE69609.2026.11679705"
     ]
     # gera cod:images
 .
@@ -647,8 +655,8 @@ cod:CompanionComputer a owl:Class;
     rdfs:comment "";
     rdfs:subClassOf cot:Context;
     cod:citedBy [
-        cod:reference "https://doi.org/10.1145/3763788";
-        cod:reference "10.1109/MIOT.2026.3661300";
+        cod:DOI "https://doi.org/10.1145/3763788";
+        cod:DOI "10.1109/MIOT.2026.3661300";
     ]
 .
 
@@ -657,7 +665,7 @@ cod:RotationSpeed a owl:ObjectProperty;
     rdfs:comment "";
     rdfs:subClassOf cot:Context;
     cod:citedBy [
-        cod:reference "10.1109/ICCSS52145.2020.9336872";
+        cod:DOI "10.1109/ICCSS52145.2020.9336872";
     ]
 .
 
@@ -665,7 +673,7 @@ cod:Autonomous a owl:Class;
     rdfs:comment "A capacidade de um drone ser autônomo, controlado por agente";
     rdfs:subClassOf cot:Context;
     cod:citedBy [
-        cod:reference "10.1007/978-3-031-71397-2_5";
+        cod:DOI "10.1007/978-3-031-71397-2_5";
     ]
 .
 
@@ -680,7 +688,7 @@ cod:Autonomous a owl:Class;
 # DJI Mavic Pro, DJI Phantom 4 Pro, helicopter Kyosho, and DJI F450, Parrot AR.Dronecacage "10.1109/ACCESS.2020.2979339";
 # DJI Phantom 3, Albatross, Black Eagle 50, DJI S900 [45], DJI FPV [46], MD4-1000 [47], 10.1109/TMTT.2024.3400889
 # Albatross, Black Eagle 50, DJI S900 [45], DJI FPV 10.1109/JSEN.2024.3375862
-# DJI Phantom 4 Pro V2.0 quadcopter cod:reference "10.1109/MAPCON58678.2023.10464130";
+# DJI Phantom 4 Pro V2.0 quadcopter cod:DOI "10.1109/MAPCON58678.2023.10464130";
 # simuladores SkyMission
 # AirSim "10.3390/drones9070508";
 # Skiron-X eVTOL drone 10.1007/s13272-026-00961-3
@@ -696,9 +704,9 @@ cod:Autonomous a owl:Class;
 cot:Shape a owl:Class, cot:ContextCategory ;
     rdfs:comment "The approximate shape and size of an object." ;
     rdfs:subClassOf cot:Context ;
-    cod:reference "10.1109/ICRA57385.2026.11696399"; # cubo
-    cod:reference "10.1109/ICNS69853.2026.11570433"; # cubo
-    cod:reference "10.1109/iWAT57058.2023.10171615";
+    cod:DOI "10.1109/ICRA57385.2026.11696399"; # cubo
+    cod:DOI "10.1109/ICNS69853.2026.11570433"; # cubo
+    cod:DOI "10.1109/iWAT57058.2023.10171615";
     .
 
 # cot:PowerSupply a owl:Class, cot:ContextCategory ;
@@ -722,3 +730,4309 @@ cot:Shape a owl:Class, cot:ContextCategory ;
 
 #  If the weight carrying capacities or flying ranges are exceeded, drones may be subject to failures and 
 # accidents. "10.1109/TITS.2022.3155072" 
+
+# ===============================
+
+cod:Manufacturer a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB60175991" ;
+    cod:productID "MLB64873946" ;
+    cod:productID "MLB63095059" ;
+    cod:productID "MLB45932930" ;
+    cod:productID "MLB27601229" ;
+    cod:productID "MLB73907333" ;
+    cod:productID "MLB49102126" ;
+    cod:productID "MLB62832391" ;
+    cod:productID "MLB72653481" ;
+    cod:productID "MLB65739407" ;
+    cod:productID "MLB49445673" ;
+    cod:productID "MLB36798639" ;
+    cod:productID "MLB65113725" ;
+    cod:productID "MLB66994186" ;
+    cod:productID "MLB59678493" ;
+    cod:productID "MLB67922170" ;
+    cod:productID "MLB64253906" ;
+    cod:productID "MLB58334251" ;
+    cod:productID "MLB40552227" ;
+    cod:productID "MLB62644311" ;
+    cod:productID "MLB66816815" ;
+    cod:productID "MLB67719044" ;
+    cod:productID "MLB65435150" ;
+    cod:productID "MLB68419551" ;
+    cod:productID "MLB62727549" ;
+    cod:productID "MLB65709612" ;
+    cod:productID "MLB68889449" ;
+    cod:productID "MLB77868636" ;
+    cod:productID "MLB77407830" ;
+    cod:productID "MLB77416743" ;
+    cod:productID "MLB59196306" ;
+    cod:productID "MLB52363875" ;
+    cod:productID "MLB58135540" ;
+    cod:productID "MLB63066926" ;
+    cod:productID "MLB65151290" ;
+    cod:productID "MLB64291458" ;
+    cod:productID "MLB46549512" ;
+    cod:productID "MLB68703086" ;
+    cod:productID "MLB68336842" ;
+    cod:productID "MLB18961777" ;
+    cod:productID "MLB67991660" ;
+    cod:productID "MLB66446837" ;
+    cod:productID "MLB67635253" ;
+    cod:productID "MLB69123998" ;
+]
+.
+cod:Brand a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB60175991" ;
+    cod:productID "MLB28737634" ;
+    cod:productID "MLB64873946" ;
+    cod:productID "MLB73398888" ;
+    cod:productID "MLB28899225" ;
+    cod:productID "MLB39037455" ;
+    cod:productID "MLB49392055" ;
+    cod:productID "MLB63095059" ;
+    cod:productID "MLB45932930" ;
+    cod:productID "MLB14117226" ;
+    cod:productID "MLB67792140" ;
+    cod:productID "MLB48928849" ;
+    cod:productID "MLB27601229" ;
+    cod:productID "MLB15342277" ;
+    cod:productID "MLB73907333" ;
+    cod:productID "MLB49102126" ;
+    cod:productID "MLB62832391" ;
+    cod:productID "MLB25200254" ;
+    cod:productID "MLB21410064" ;
+    cod:productID "MLB80088100" ;
+    cod:productID "MLB80084173" ;
+    cod:productID "MLB28489315" ;
+    cod:productID "MLB47417815" ;
+    cod:productID "MLB21519189" ;
+    cod:productID "MLB65197619" ;
+    cod:productID "MLB28611118" ;
+    cod:productID "MLB21615115" ;
+    cod:productID "MLB77398006" ;
+    cod:productID "MLB72653481" ;
+    cod:productID "MLB77695521" ;
+    cod:productID "MLB75943589" ;
+    cod:productID "MLB44253748" ;
+    cod:productID "MLB15146875" ;
+    cod:productID "MLB54026272" ;
+    cod:productID "MLB57522242" ;
+    cod:productID "MLB35943496" ;
+    cod:productID "MLB15543905" ;
+    cod:productID "MLB65739407" ;
+    cod:productID "MLB46477414" ;
+    cod:productID "MLB49445673" ;
+    cod:productID "MLB63473427" ;
+    cod:productID "MLB79359313" ;
+    cod:productID "MLB62282121" ;
+    cod:productID "MLB15543906" ;
+    cod:productID "MLB16251972" ;
+    cod:productID "MLB16251971" ;
+    cod:productID "MLB75095941" ;
+    cod:productID "MLB36798639" ;
+    cod:productID "MLB55613358" ;
+    cod:productID "MLB65113725" ;
+    cod:productID "MLB18576262" ;
+    cod:productID "MLB44140112" ;
+    cod:productID "MLB37242631" ;
+    cod:productID "MLB66994186" ;
+    cod:productID "MLB14274721" ;
+    cod:productID "MLB39013510" ;
+    cod:productID "MLB36476452" ;
+    cod:productID "MLB53466811" ;
+    cod:productID "MLB66746763" ;
+    cod:productID "MLB59678493" ;
+    cod:productID "MLB67922170" ;
+    cod:productID "MLB79704251" ;
+    cod:productID "MLB15019138" ;
+    cod:productID "MLB35278054" ;
+    cod:productID "MLB48815149" ;
+    cod:productID "MLB26695488" ;
+    cod:productID "MLB81093777" ;
+    cod:productID "MLB27909038" ;
+    cod:productID "MLB64253906" ;
+    cod:productID "MLB35395486" ;
+    cod:productID "MLB13078271" ;
+    cod:productID "MLB18447203" ;
+    cod:productID "MLB38746567" ;
+    cod:productID "MLB29422098" ;
+    cod:productID "MLB14145896" ;
+    cod:productID "MLB15549121" ;
+    cod:productID "MLB21910156" ;
+    cod:productID "MLB17464533" ;
+    cod:productID "MLB17464532" ;
+    cod:productID "MLB44236055" ;
+    cod:productID "MLB59638251" ;
+    cod:productID "MLB19757797" ;
+    cod:productID "MLB67824330" ;
+    cod:productID "MLB17464531" ;
+    cod:productID "MLB12259354" ;
+    cod:productID "MLB21019687" ;
+    cod:productID "MLB69356965" ;
+    cod:productID "MLB58334251" ;
+    cod:productID "MLB40552227" ;
+    cod:productID "MLB62644311" ;
+    cod:productID "MLB66816815" ;
+    cod:productID "MLB68565727" ;
+    cod:productID "MLB68569719" ;
+    cod:productID "MLB25731014" ;
+    cod:productID "MLB35990108" ;
+    cod:productID "MLB62994044" ;
+    cod:productID "MLB75124184" ;
+    cod:productID "MLB27585708" ;
+    cod:productID "MLB67719044" ;
+    cod:productID "MLB81093776" ;
+    cod:productID "MLB25712749" ;
+    cod:productID "MLB18538574" ;
+    cod:productID "MLB65435150" ;
+    cod:productID "MLB14110622" ;
+    cod:productID "MLB47398893" ;
+    cod:productID "MLB25730621" ;
+    cod:productID "MLB61437685" ;
+    cod:productID "MLB68419551" ;
+    cod:productID "MLB61124846" ;
+    cod:productID "MLB59485005" ;
+    cod:productID "MLB22445529" ;
+    cod:productID "MLB36233737" ;
+    cod:productID "MLB62727549" ;
+    cod:productID "MLB46442939" ;
+    cod:productID "MLB72197410" ;
+    cod:productID "MLB29000071" ;
+    cod:productID "MLB49726594" ;
+    cod:productID "MLB44248659" ;
+    cod:productID "MLB46335796" ;
+    cod:productID "MLB14192857" ;
+    cod:productID "MLB65709612" ;
+    cod:productID "MLB60140427" ;
+    cod:productID "MLB68889449" ;
+    cod:productID "MLB77868636" ;
+    cod:productID "MLB63446810" ;
+    cod:productID "MLB77407830" ;
+    cod:productID "MLB77416743" ;
+    cod:productID "MLB42139264" ;
+    cod:productID "MLB59196306" ;
+    cod:productID "MLB52363875" ;
+    cod:productID "MLB58135540" ;
+    cod:productID "MLB63066926" ;
+    cod:productID "MLB45750666" ;
+    cod:productID "MLB23232436" ;
+    cod:productID "MLB66428058" ;
+    cod:productID "MLB79392346" ;
+    cod:productID "MLB26948000" ;
+    cod:productID "MLB25826014" ;
+    cod:productID "MLB65151290" ;
+    cod:productID "MLB64291458" ;
+    cod:productID "MLB59600312" ;
+    cod:productID "MLB15016678" ;
+    cod:productID "MLB25826013" ;
+    cod:productID "MLB63726927" ;
+    cod:productID "MLB43976701" ;
+    cod:productID "MLB62087280" ;
+    cod:productID "MLB46549512" ;
+    cod:productID "MLB63173812" ;
+    cod:productID "MLB54222494" ;
+    cod:productID "MLB35935711" ;
+    cod:productID "MLB45606768" ;
+    cod:productID "MLB18536570" ;
+    cod:productID "MLB36676730" ;
+    cod:productID "MLB52945155" ;
+    cod:productID "MLB68703086" ;
+    cod:productID "MLB27215577" ;
+    cod:productID "MLB42519315" ;
+    cod:productID "MLB68336842" ;
+    cod:productID "MLB18961777" ;
+    cod:productID "MLB28705996" ;
+    cod:productID "MLB27982215" ;
+    cod:productID "MLB67991660" ;
+    cod:productID "MLB62453439" ;
+    cod:productID "MLB24691214" ;
+    cod:productID "MLB66446837" ;
+    cod:productID "MLB69294518" ;
+    cod:productID "MLB21706265" ;
+    cod:productID "MLB44459674" ;
+    cod:productID "MLB74144987" ;
+    cod:productID "MLB67635253" ;
+    cod:productID "MLB74465457" ;
+    cod:productID "MLB34923322" ;
+    cod:productID "MLB15188213" ;
+    cod:productID "MLB24595121" ;
+    cod:productID "MLB36232987" ;
+    cod:productID "MLB46211464" ;
+    cod:productID "MLB66455735" ;
+    cod:productID "MLB21670779" ;
+    cod:productID "MLB21622051" ;
+    cod:productID "MLB69123998" ;
+    cod:productID "MLB44560303" ;
+]
+.
+cod:Line a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB60175991" ;
+    cod:productID "MLB64873946" ;
+    cod:productID "MLB73398888" ;
+    cod:productID "MLB63095059" ;
+    cod:productID "MLB45932930" ;
+    cod:productID "MLB67792140" ;
+    cod:productID "MLB48928849" ;
+    cod:productID "MLB27601229" ;
+    cod:productID "MLB15342277" ;
+    cod:productID "MLB73907333" ;
+    cod:productID "MLB49102126" ;
+    cod:productID "MLB62832391" ;
+    cod:productID "MLB25200254" ;
+    cod:productID "MLB28489315" ;
+    cod:productID "MLB28611118" ;
+    cod:productID "MLB21615115" ;
+    cod:productID "MLB72653481" ;
+    cod:productID "MLB44253748" ;
+    cod:productID "MLB75095941" ;
+    cod:productID "MLB65113725" ;
+    cod:productID "MLB36476452" ;
+    cod:productID "MLB67922170" ;
+    cod:productID "MLB79704251" ;
+    cod:productID "MLB35278054" ;
+    cod:productID "MLB26695488" ;
+    cod:productID "MLB81093777" ;
+    cod:productID "MLB64253906" ;
+    cod:productID "MLB35395486" ;
+    cod:productID "MLB13078271" ;
+    cod:productID "MLB38746567" ;
+    cod:productID "MLB21910156" ;
+    cod:productID "MLB67824330" ;
+    cod:productID "MLB21019687" ;
+    cod:productID "MLB69356965" ;
+    cod:productID "MLB58334251" ;
+    cod:productID "MLB40552227" ;
+    cod:productID "MLB62644311" ;
+    cod:productID "MLB66816815" ;
+    cod:productID "MLB75124184" ;
+    cod:productID "MLB27585708" ;
+    cod:productID "MLB67719044" ;
+    cod:productID "MLB81093776" ;
+    cod:productID "MLB25712749" ;
+    cod:productID "MLB68419551" ;
+    cod:productID "MLB61124846" ;
+    cod:productID "MLB22445529" ;
+    cod:productID "MLB62727549" ;
+    cod:productID "MLB29000071" ;
+    cod:productID "MLB44248659" ;
+    cod:productID "MLB46335796" ;
+    cod:productID "MLB65709612" ;
+    cod:productID "MLB60140427" ;
+    cod:productID "MLB77407830" ;
+    cod:productID "MLB77416743" ;
+    cod:productID "MLB59196306" ;
+    cod:productID "MLB52363875" ;
+    cod:productID "MLB58135540" ;
+    cod:productID "MLB63066926" ;
+    cod:productID "MLB45750666" ;
+    cod:productID "MLB23232436" ;
+    cod:productID "MLB26948000" ;
+    cod:productID "MLB25826014" ;
+    cod:productID "MLB64291458" ;
+    cod:productID "MLB54222494" ;
+    cod:productID "MLB35935711" ;
+    cod:productID "MLB27215577" ;
+    cod:productID "MLB42519315" ;
+    cod:productID "MLB68336842" ;
+    cod:productID "MLB18961777" ;
+    cod:productID "MLB27982215" ;
+    cod:productID "MLB67991660" ;
+    cod:productID "MLB66446837" ;
+    cod:productID "MLB69294518" ;
+    cod:productID "MLB67635253" ;
+    cod:productID "MLB74465457" ;
+    cod:productID "MLB66455735" ;
+    cod:productID "MLB21670779" ;
+]
+.
+cod:Model a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB60175991" ;
+    cod:productID "MLB28737634" ;
+    cod:productID "MLB64873946" ;
+    cod:productID "MLB73398888" ;
+    cod:productID "MLB28899225" ;
+    cod:productID "MLB39037455" ;
+    cod:productID "MLB49392055" ;
+    cod:productID "MLB63095059" ;
+    cod:productID "MLB45932930" ;
+    cod:productID "MLB14117226" ;
+    cod:productID "MLB67792140" ;
+    cod:productID "MLB48928849" ;
+    cod:productID "MLB27601229" ;
+    cod:productID "MLB15342277" ;
+    cod:productID "MLB73907333" ;
+    cod:productID "MLB49102126" ;
+    cod:productID "MLB62832391" ;
+    cod:productID "MLB25200254" ;
+    cod:productID "MLB21410064" ;
+    cod:productID "MLB80088100" ;
+    cod:productID "MLB80084173" ;
+    cod:productID "MLB28489315" ;
+    cod:productID "MLB47417815" ;
+    cod:productID "MLB21519189" ;
+    cod:productID "MLB65197619" ;
+    cod:productID "MLB28611118" ;
+    cod:productID "MLB21615115" ;
+    cod:productID "MLB77398006" ;
+    cod:productID "MLB72653481" ;
+    cod:productID "MLB77695521" ;
+    cod:productID "MLB75943589" ;
+    cod:productID "MLB44253748" ;
+    cod:productID "MLB15146875" ;
+    cod:productID "MLB54026272" ;
+    cod:productID "MLB57522242" ;
+    cod:productID "MLB35943496" ;
+    cod:productID "MLB15543905" ;
+    cod:productID "MLB65739407" ;
+    cod:productID "MLB46477414" ;
+    cod:productID "MLB49445673" ;
+    cod:productID "MLB63473427" ;
+    cod:productID "MLB79359313" ;
+    cod:productID "MLB62282121" ;
+    cod:productID "MLB15543906" ;
+    cod:productID "MLB16251972" ;
+    cod:productID "MLB16251971" ;
+    cod:productID "MLB75095941" ;
+    cod:productID "MLB36798639" ;
+    cod:productID "MLB55613358" ;
+    cod:productID "MLB65113725" ;
+    cod:productID "MLB18576262" ;
+    cod:productID "MLB44140112" ;
+    cod:productID "MLB37242631" ;
+    cod:productID "MLB66994186" ;
+    cod:productID "MLB14274721" ;
+    cod:productID "MLB36476452" ;
+    cod:productID "MLB53466811" ;
+    cod:productID "MLB66746763" ;
+    cod:productID "MLB59678493" ;
+    cod:productID "MLB67922170" ;
+    cod:productID "MLB79704251" ;
+    cod:productID "MLB15019138" ;
+    cod:productID "MLB35278054" ;
+    cod:productID "MLB48815149" ;
+    cod:productID "MLB26695488" ;
+    cod:productID "MLB81093777" ;
+    cod:productID "MLB27909038" ;
+    cod:productID "MLB64253906" ;
+    cod:productID "MLB35395486" ;
+    cod:productID "MLB13078271" ;
+    cod:productID "MLB18447203" ;
+    cod:productID "MLB38746567" ;
+    cod:productID "MLB29422098" ;
+    cod:productID "MLB14145896" ;
+    cod:productID "MLB15549121" ;
+    cod:productID "MLB21910156" ;
+    cod:productID "MLB17464533" ;
+    cod:productID "MLB17464532" ;
+    cod:productID "MLB44236055" ;
+    cod:productID "MLB59638251" ;
+    cod:productID "MLB19757797" ;
+    cod:productID "MLB67824330" ;
+    cod:productID "MLB17464531" ;
+    cod:productID "MLB12259354" ;
+    cod:productID "MLB21019687" ;
+    cod:productID "MLB69356965" ;
+    cod:productID "MLB58334251" ;
+    cod:productID "MLB40552227" ;
+    cod:productID "MLB62644311" ;
+    cod:productID "MLB66816815" ;
+    cod:productID "MLB68565727" ;
+    cod:productID "MLB68569719" ;
+    cod:productID "MLB25731014" ;
+    cod:productID "MLB35990108" ;
+    cod:productID "MLB62994044" ;
+    cod:productID "MLB75124184" ;
+    cod:productID "MLB27585708" ;
+    cod:productID "MLB67719044" ;
+    cod:productID "MLB81093776" ;
+    cod:productID "MLB25712749" ;
+    cod:productID "MLB18538574" ;
+    cod:productID "MLB65435150" ;
+    cod:productID "MLB14110622" ;
+    cod:productID "MLB47398893" ;
+    cod:productID "MLB25730621" ;
+    cod:productID "MLB61437685" ;
+    cod:productID "MLB68419551" ;
+    cod:productID "MLB61124846" ;
+    cod:productID "MLB59485005" ;
+    cod:productID "MLB22445529" ;
+    cod:productID "MLB36233737" ;
+    cod:productID "MLB62727549" ;
+    cod:productID "MLB46442939" ;
+    cod:productID "MLB72197410" ;
+    cod:productID "MLB29000071" ;
+    cod:productID "MLB49726594" ;
+    cod:productID "MLB44248659" ;
+    cod:productID "MLB46335796" ;
+    cod:productID "MLB14192857" ;
+    cod:productID "MLB65709612" ;
+    cod:productID "MLB60140427" ;
+    cod:productID "MLB68889449" ;
+    cod:productID "MLB77868636" ;
+    cod:productID "MLB63446810" ;
+    cod:productID "MLB77407830" ;
+    cod:productID "MLB77416743" ;
+    cod:productID "MLB59196306" ;
+    cod:productID "MLB52363875" ;
+    cod:productID "MLB58135540" ;
+    cod:productID "MLB63066926" ;
+    cod:productID "MLB45750666" ;
+    cod:productID "MLB23232436" ;
+    cod:productID "MLB66428058" ;
+    cod:productID "MLB79392346" ;
+    cod:productID "MLB26948000" ;
+    cod:productID "MLB25826014" ;
+    cod:productID "MLB65151290" ;
+    cod:productID "MLB64291458" ;
+    cod:productID "MLB59600312" ;
+    cod:productID "MLB15016678" ;
+    cod:productID "MLB25826013" ;
+    cod:productID "MLB63726927" ;
+    cod:productID "MLB43976701" ;
+    cod:productID "MLB62087280" ;
+    cod:productID "MLB46549512" ;
+    cod:productID "MLB63173812" ;
+    cod:productID "MLB54222494" ;
+    cod:productID "MLB35935711" ;
+    cod:productID "MLB45606768" ;
+    cod:productID "MLB18536570" ;
+    cod:productID "MLB36676730" ;
+    cod:productID "MLB52945155" ;
+    cod:productID "MLB68703086" ;
+    cod:productID "MLB27215577" ;
+    cod:productID "MLB42519315" ;
+    cod:productID "MLB68336842" ;
+    cod:productID "MLB18961777" ;
+    cod:productID "MLB28705996" ;
+    cod:productID "MLB27982215" ;
+    cod:productID "MLB67991660" ;
+    cod:productID "MLB62453439" ;
+    cod:productID "MLB24691214" ;
+    cod:productID "MLB66446837" ;
+    cod:productID "MLB69294518" ;
+    cod:productID "MLB21706265" ;
+    cod:productID "MLB44459674" ;
+    cod:productID "MLB74144987" ;
+    cod:productID "MLB67635253" ;
+    cod:productID "MLB74465457" ;
+    cod:productID "MLB34923322" ;
+    cod:productID "MLB15188213" ;
+    cod:productID "MLB24595121" ;
+    cod:productID "MLB36232987" ;
+    cod:productID "MLB46211464" ;
+    cod:productID "MLB66455735" ;
+    cod:productID "MLB21670779" ;
+    cod:productID "MLB21622051" ;
+    cod:productID "MLB69123998" ;
+    cod:productID "MLB44560303" ;
+]
+.
+cod:AlphanumericModel a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB60175991" ;
+    cod:productID "MLB64873946" ;
+    cod:productID "MLB63095059" ;
+    cod:productID "MLB48928849" ;
+    cod:productID "MLB27601229" ;
+    cod:productID "MLB73907333" ;
+    cod:productID "MLB62832391" ;
+    cod:productID "MLB80088100" ;
+    cod:productID "MLB80084173" ;
+    cod:productID "MLB28611118" ;
+    cod:productID "MLB72653481" ;
+    cod:productID "MLB65739407" ;
+    cod:productID "MLB65113725" ;
+    cod:productID "MLB66746763" ;
+    cod:productID "MLB67922170" ;
+    cod:productID "MLB79704251" ;
+    cod:productID "MLB81093777" ;
+    cod:productID "MLB64253906" ;
+    cod:productID "MLB38746567" ;
+    cod:productID "MLB14145896" ;
+    cod:productID "MLB67824330" ;
+    cod:productID "MLB69356965" ;
+    cod:productID "MLB58334251" ;
+    cod:productID "MLB40552227" ;
+    cod:productID "MLB62644311" ;
+    cod:productID "MLB66816815" ;
+    cod:productID "MLB81093776" ;
+    cod:productID "MLB25730621" ;
+    cod:productID "MLB68419551" ;
+    cod:productID "MLB65709612" ;
+    cod:productID "MLB60140427" ;
+    cod:productID "MLB68889449" ;
+    cod:productID "MLB77868636" ;
+    cod:productID "MLB63446810" ;
+    cod:productID "MLB77407830" ;
+    cod:productID "MLB77416743" ;
+    cod:productID "MLB59196306" ;
+    cod:productID "MLB52363875" ;
+    cod:productID "MLB58135540" ;
+    cod:productID "MLB63066926" ;
+    cod:productID "MLB79392346" ;
+    cod:productID "MLB65151290" ;
+    cod:productID "MLB64291458" ;
+    cod:productID "MLB54222494" ;
+    cod:productID "MLB35935711" ;
+    cod:productID "MLB68703086" ;
+    cod:productID "MLB27215577" ;
+    cod:productID "MLB68336842" ;
+    cod:productID "MLB66446837" ;
+    cod:productID "MLB66455735" ;
+    cod:productID "MLB69123998" ;
+]
+.
+cod:Version a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB60175991" ;
+    cod:productID "MLB64873946" ;
+    cod:productID "MLB63095059" ;
+    cod:productID "MLB45932930" ;
+    cod:productID "MLB67792140" ;
+    cod:productID "MLB48928849" ;
+    cod:productID "MLB27601229" ;
+    cod:productID "MLB73907333" ;
+    cod:productID "MLB49102126" ;
+    cod:productID "MLB62832391" ;
+    cod:productID "MLB25200254" ;
+    cod:productID "MLB21410064" ;
+    cod:productID "MLB28489315" ;
+    cod:productID "MLB65197619" ;
+    cod:productID "MLB28611118" ;
+    cod:productID "MLB21615115" ;
+    cod:productID "MLB72653481" ;
+    cod:productID "MLB44253748" ;
+    cod:productID "MLB62282121" ;
+    cod:productID "MLB75095941" ;
+    cod:productID "MLB65113725" ;
+    cod:productID "MLB66994186" ;
+    cod:productID "MLB67922170" ;
+    cod:productID "MLB35278054" ;
+    cod:productID "MLB26695488" ;
+    cod:productID "MLB81093777" ;
+    cod:productID "MLB64253906" ;
+    cod:productID "MLB35395486" ;
+    cod:productID "MLB67824330" ;
+    cod:productID "MLB21019687" ;
+    cod:productID "MLB69356965" ;
+    cod:productID "MLB58334251" ;
+    cod:productID "MLB40552227" ;
+    cod:productID "MLB62644311" ;
+    cod:productID "MLB66816815" ;
+    cod:productID "MLB25731014" ;
+    cod:productID "MLB75124184" ;
+    cod:productID "MLB27585708" ;
+    cod:productID "MLB67719044" ;
+    cod:productID "MLB81093776" ;
+    cod:productID "MLB25712749" ;
+    cod:productID "MLB61124846" ;
+    cod:productID "MLB29000071" ;
+    cod:productID "MLB44248659" ;
+    cod:productID "MLB46335796" ;
+    cod:productID "MLB14192857" ;
+    cod:productID "MLB77407830" ;
+    cod:productID "MLB77416743" ;
+    cod:productID "MLB59196306" ;
+    cod:productID "MLB52363875" ;
+    cod:productID "MLB58135540" ;
+    cod:productID "MLB63066926" ;
+    cod:productID "MLB23232436" ;
+    cod:productID "MLB26948000" ;
+    cod:productID "MLB25826014" ;
+    cod:productID "MLB64291458" ;
+    cod:productID "MLB25826013" ;
+    cod:productID "MLB63173812" ;
+    cod:productID "MLB35935711" ;
+    cod:productID "MLB27215577" ;
+    cod:productID "MLB42519315" ;
+    cod:productID "MLB68336842" ;
+    cod:productID "MLB67991660" ;
+    cod:productID "MLB66446837" ;
+    cod:productID "MLB74465457" ;
+    cod:productID "MLB34923322" ;
+    cod:productID "MLB66455735" ;
+    cod:productID "MLB21670779" ;
+    cod:productID "MLB21622051" ;
+]
+.
+cod:DroneTypes a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB60175991" ;
+    cod:productID "MLB64873946" ;
+    cod:productID "MLB73398888" ;
+    cod:productID "MLB39037455" ;
+    cod:productID "MLB49392055" ;
+    cod:productID "MLB63095059" ;
+    cod:productID "MLB45932930" ;
+    cod:productID "MLB14117226" ;
+    cod:productID "MLB67792140" ;
+    cod:productID "MLB48928849" ;
+    cod:productID "MLB27601229" ;
+    cod:productID "MLB15342277" ;
+    cod:productID "MLB73907333" ;
+    cod:productID "MLB49102126" ;
+    cod:productID "MLB62832391" ;
+    cod:productID "MLB25200254" ;
+    cod:productID "MLB21410064" ;
+    cod:productID "MLB80084173" ;
+    cod:productID "MLB28489315" ;
+    cod:productID "MLB47417815" ;
+    cod:productID "MLB65197619" ;
+    cod:productID "MLB77398006" ;
+    cod:productID "MLB72653481" ;
+    cod:productID "MLB77695521" ;
+    cod:productID "MLB75943589" ;
+    cod:productID "MLB44253748" ;
+    cod:productID "MLB15146875" ;
+    cod:productID "MLB54026272" ;
+    cod:productID "MLB15543905" ;
+    cod:productID "MLB65739407" ;
+    cod:productID "MLB46477414" ;
+    cod:productID "MLB63473427" ;
+    cod:productID "MLB79359313" ;
+    cod:productID "MLB62282121" ;
+    cod:productID "MLB15543906" ;
+    cod:productID "MLB16251972" ;
+    cod:productID "MLB16251971" ;
+    cod:productID "MLB75095941" ;
+    cod:productID "MLB65113725" ;
+    cod:productID "MLB18576262" ;
+    cod:productID "MLB66994186" ;
+    cod:productID "MLB14274721" ;
+    cod:productID "MLB39013510" ;
+    cod:productID "MLB36476452" ;
+    cod:productID "MLB53466811" ;
+    cod:productID "MLB66746763" ;
+    cod:productID "MLB59678493" ;
+    cod:productID "MLB67922170" ;
+    cod:productID "MLB79704251" ;
+    cod:productID "MLB15019138" ;
+    cod:productID "MLB48815149" ;
+    cod:productID "MLB26695488" ;
+    cod:productID "MLB81093777" ;
+    cod:productID "MLB27909038" ;
+    cod:productID "MLB64253906" ;
+    cod:productID "MLB13078271" ;
+    cod:productID "MLB18447203" ;
+    cod:productID "MLB14145896" ;
+    cod:productID "MLB15549121" ;
+    cod:productID "MLB21910156" ;
+    cod:productID "MLB17464533" ;
+    cod:productID "MLB17464532" ;
+    cod:productID "MLB44236055" ;
+    cod:productID "MLB19757797" ;
+    cod:productID "MLB67824330" ;
+    cod:productID "MLB17464531" ;
+    cod:productID "MLB12259354" ;
+    cod:productID "MLB69356965" ;
+    cod:productID "MLB58334251" ;
+    cod:productID "MLB40552227" ;
+    cod:productID "MLB62644311" ;
+    cod:productID "MLB66816815" ;
+    cod:productID "MLB68565727" ;
+    cod:productID "MLB68569719" ;
+    cod:productID "MLB25731014" ;
+    cod:productID "MLB62994044" ;
+    cod:productID "MLB75124184" ;
+    cod:productID "MLB67719044" ;
+    cod:productID "MLB81093776" ;
+    cod:productID "MLB25712749" ;
+    cod:productID "MLB18538574" ;
+    cod:productID "MLB14110622" ;
+    cod:productID "MLB47398893" ;
+    cod:productID "MLB68419551" ;
+    cod:productID "MLB61124846" ;
+    cod:productID "MLB59485005" ;
+    cod:productID "MLB62727549" ;
+    cod:productID "MLB46442939" ;
+    cod:productID "MLB29000071" ;
+    cod:productID "MLB44248659" ;
+    cod:productID "MLB46335796" ;
+    cod:productID "MLB14192857" ;
+    cod:productID "MLB65709612" ;
+    cod:productID "MLB60140427" ;
+    cod:productID "MLB68889449" ;
+    cod:productID "MLB77868636" ;
+    cod:productID "MLB63446810" ;
+    cod:productID "MLB77407830" ;
+    cod:productID "MLB77416743" ;
+    cod:productID "MLB59196306" ;
+    cod:productID "MLB52363875" ;
+    cod:productID "MLB58135540" ;
+    cod:productID "MLB63066926" ;
+    cod:productID "MLB45750666" ;
+    cod:productID "MLB66428058" ;
+    cod:productID "MLB79392346" ;
+    cod:productID "MLB26948000" ;
+    cod:productID "MLB25826014" ;
+    cod:productID "MLB65151290" ;
+    cod:productID "MLB64291458" ;
+    cod:productID "MLB59600312" ;
+    cod:productID "MLB15016678" ;
+    cod:productID "MLB25826013" ;
+    cod:productID "MLB63173812" ;
+    cod:productID "MLB54222494" ;
+    cod:productID "MLB35935711" ;
+    cod:productID "MLB45606768" ;
+    cod:productID "MLB18536570" ;
+    cod:productID "MLB68703086" ;
+    cod:productID "MLB27215577" ;
+    cod:productID "MLB42519315" ;
+    cod:productID "MLB68336842" ;
+    cod:productID "MLB18961777" ;
+    cod:productID "MLB67991660" ;
+    cod:productID "MLB62453439" ;
+    cod:productID "MLB24691214" ;
+    cod:productID "MLB66446837" ;
+    cod:productID "MLB69294518" ;
+    cod:productID "MLB21706265" ;
+    cod:productID "MLB44459674" ;
+    cod:productID "MLB15188213" ;
+    cod:productID "MLB24595121" ;
+    cod:productID "MLB36232987" ;
+    cod:productID "MLB46211464" ;
+    cod:productID "MLB66455735" ;
+    cod:productID "MLB21670779" ;
+    cod:productID "MLB21622051" ;
+    cod:productID "MLB69123998" ;
+    cod:productID "MLB44560303" ;
+]
+.
+cod:WithCamera a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB60175991" ;
+    cod:productID "MLB28737634" ;
+    cod:productID "MLB64873946" ;
+    cod:productID "MLB73398888" ;
+    cod:productID "MLB28899225" ;
+    cod:productID "MLB39037455" ;
+    cod:productID "MLB49392055" ;
+    cod:productID "MLB63095059" ;
+    cod:productID "MLB45932930" ;
+    cod:productID "MLB67792140" ;
+    cod:productID "MLB48928849" ;
+    cod:productID "MLB27601229" ;
+    cod:productID "MLB15342277" ;
+    cod:productID "MLB73907333" ;
+    cod:productID "MLB49102126" ;
+    cod:productID "MLB62832391" ;
+    cod:productID "MLB25200254" ;
+    cod:productID "MLB21410064" ;
+    cod:productID "MLB80088100" ;
+    cod:productID "MLB80084173" ;
+    cod:productID "MLB28489315" ;
+    cod:productID "MLB47417815" ;
+    cod:productID "MLB21519189" ;
+    cod:productID "MLB65197619" ;
+    cod:productID "MLB28611118" ;
+    cod:productID "MLB21615115" ;
+    cod:productID "MLB77398006" ;
+    cod:productID "MLB72653481" ;
+    cod:productID "MLB77695521" ;
+    cod:productID "MLB75943589" ;
+    cod:productID "MLB44253748" ;
+    cod:productID "MLB15146875" ;
+    cod:productID "MLB54026272" ;
+    cod:productID "MLB57522242" ;
+    cod:productID "MLB35943496" ;
+    cod:productID "MLB15543905" ;
+    cod:productID "MLB65739407" ;
+    cod:productID "MLB46477414" ;
+    cod:productID "MLB49445673" ;
+    cod:productID "MLB63473427" ;
+    cod:productID "MLB79359313" ;
+    cod:productID "MLB62282121" ;
+    cod:productID "MLB15543906" ;
+    cod:productID "MLB16251972" ;
+    cod:productID "MLB16251971" ;
+    cod:productID "MLB75095941" ;
+    cod:productID "MLB55613358" ;
+    cod:productID "MLB65113725" ;
+    cod:productID "MLB18576262" ;
+    cod:productID "MLB44140112" ;
+    cod:productID "MLB66994186" ;
+    cod:productID "MLB14274721" ;
+    cod:productID "MLB39013510" ;
+    cod:productID "MLB36476452" ;
+    cod:productID "MLB53466811" ;
+    cod:productID "MLB66746763" ;
+    cod:productID "MLB59678493" ;
+    cod:productID "MLB67922170" ;
+    cod:productID "MLB79704251" ;
+    cod:productID "MLB15019138" ;
+    cod:productID "MLB35278054" ;
+    cod:productID "MLB48815149" ;
+    cod:productID "MLB26695488" ;
+    cod:productID "MLB81093777" ;
+    cod:productID "MLB27909038" ;
+    cod:productID "MLB64253906" ;
+    cod:productID "MLB35395486" ;
+    cod:productID "MLB13078271" ;
+    cod:productID "MLB18447203" ;
+    cod:productID "MLB38746567" ;
+    cod:productID "MLB14145896" ;
+    cod:productID "MLB15549121" ;
+    cod:productID "MLB21910156" ;
+    cod:productID "MLB17464533" ;
+    cod:productID "MLB17464532" ;
+    cod:productID "MLB44236055" ;
+    cod:productID "MLB19757797" ;
+    cod:productID "MLB67824330" ;
+    cod:productID "MLB17464531" ;
+    cod:productID "MLB12259354" ;
+    cod:productID "MLB21019687" ;
+    cod:productID "MLB69356965" ;
+    cod:productID "MLB58334251" ;
+    cod:productID "MLB40552227" ;
+    cod:productID "MLB62644311" ;
+    cod:productID "MLB66816815" ;
+    cod:productID "MLB68565727" ;
+    cod:productID "MLB68569719" ;
+    cod:productID "MLB25731014" ;
+    cod:productID "MLB62994044" ;
+    cod:productID "MLB75124184" ;
+    cod:productID "MLB27585708" ;
+    cod:productID "MLB67719044" ;
+    cod:productID "MLB81093776" ;
+    cod:productID "MLB25712749" ;
+    cod:productID "MLB18538574" ;
+    cod:productID "MLB14110622" ;
+    cod:productID "MLB47398893" ;
+    cod:productID "MLB25730621" ;
+    cod:productID "MLB61437685" ;
+    cod:productID "MLB68419551" ;
+    cod:productID "MLB61124846" ;
+    cod:productID "MLB59485005" ;
+    cod:productID "MLB22445529" ;
+    cod:productID "MLB36233737" ;
+    cod:productID "MLB62727549" ;
+    cod:productID "MLB46442939" ;
+    cod:productID "MLB29000071" ;
+    cod:productID "MLB44248659" ;
+    cod:productID "MLB46335796" ;
+    cod:productID "MLB14192857" ;
+    cod:productID "MLB65709612" ;
+    cod:productID "MLB60140427" ;
+    cod:productID "MLB68889449" ;
+    cod:productID "MLB77868636" ;
+    cod:productID "MLB63446810" ;
+    cod:productID "MLB77407830" ;
+    cod:productID "MLB77416743" ;
+    cod:productID "MLB59196306" ;
+    cod:productID "MLB52363875" ;
+    cod:productID "MLB58135540" ;
+    cod:productID "MLB63066926" ;
+    cod:productID "MLB45750666" ;
+    cod:productID "MLB66428058" ;
+    cod:productID "MLB79392346" ;
+    cod:productID "MLB26948000" ;
+    cod:productID "MLB25826014" ;
+    cod:productID "MLB65151290" ;
+    cod:productID "MLB64291458" ;
+    cod:productID "MLB59600312" ;
+    cod:productID "MLB15016678" ;
+    cod:productID "MLB25826013" ;
+    cod:productID "MLB62087280" ;
+    cod:productID "MLB46549512" ;
+    cod:productID "MLB63173812" ;
+    cod:productID "MLB54222494" ;
+    cod:productID "MLB35935711" ;
+    cod:productID "MLB45606768" ;
+    cod:productID "MLB18536570" ;
+    cod:productID "MLB36676730" ;
+    cod:productID "MLB68703086" ;
+    cod:productID "MLB27215577" ;
+    cod:productID "MLB42519315" ;
+    cod:productID "MLB68336842" ;
+    cod:productID "MLB18961777" ;
+    cod:productID "MLB28705996" ;
+    cod:productID "MLB67991660" ;
+    cod:productID "MLB62453439" ;
+    cod:productID "MLB24691214" ;
+    cod:productID "MLB66446837" ;
+    cod:productID "MLB69294518" ;
+    cod:productID "MLB21706265" ;
+    cod:productID "MLB44459674" ;
+    cod:productID "MLB74144987" ;
+    cod:productID "MLB74465457" ;
+    cod:productID "MLB34923322" ;
+    cod:productID "MLB24595121" ;
+    cod:productID "MLB36232987" ;
+    cod:productID "MLB46211464" ;
+    cod:productID "MLB66455735" ;
+    cod:productID "MLB21670779" ;
+    cod:productID "MLB21622051" ;
+    cod:productID "MLB69123998" ;
+    cod:productID "MLB44560303" ;
+]
+.
+cod:WithWiFi a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB60175991" ;
+    cod:productID "MLB64873946" ;
+    cod:productID "MLB73398888" ;
+    cod:productID "MLB39037455" ;
+    cod:productID "MLB49392055" ;
+    cod:productID "MLB63095059" ;
+    cod:productID "MLB45932930" ;
+    cod:productID "MLB67792140" ;
+    cod:productID "MLB48928849" ;
+    cod:productID "MLB27601229" ;
+    cod:productID "MLB73907333" ;
+    cod:productID "MLB49102126" ;
+    cod:productID "MLB62832391" ;
+    cod:productID "MLB25200254" ;
+    cod:productID "MLB21410064" ;
+    cod:productID "MLB80088100" ;
+    cod:productID "MLB80084173" ;
+    cod:productID "MLB28489315" ;
+    cod:productID "MLB47417815" ;
+    cod:productID "MLB65197619" ;
+    cod:productID "MLB28611118" ;
+    cod:productID "MLB21615115" ;
+    cod:productID "MLB77398006" ;
+    cod:productID "MLB72653481" ;
+    cod:productID "MLB77695521" ;
+    cod:productID "MLB75943589" ;
+    cod:productID "MLB44253748" ;
+    cod:productID "MLB54026272" ;
+    cod:productID "MLB65739407" ;
+    cod:productID "MLB46477414" ;
+    cod:productID "MLB63473427" ;
+    cod:productID "MLB79359313" ;
+    cod:productID "MLB62282121" ;
+    cod:productID "MLB16251972" ;
+    cod:productID "MLB16251971" ;
+    cod:productID "MLB75095941" ;
+    cod:productID "MLB65113725" ;
+    cod:productID "MLB18576262" ;
+    cod:productID "MLB37242631" ;
+    cod:productID "MLB66994186" ;
+    cod:productID "MLB14274721" ;
+    cod:productID "MLB39013510" ;
+    cod:productID "MLB36476452" ;
+    cod:productID "MLB53466811" ;
+    cod:productID "MLB66746763" ;
+    cod:productID "MLB59678493" ;
+    cod:productID "MLB67922170" ;
+    cod:productID "MLB79704251" ;
+    cod:productID "MLB15019138" ;
+    cod:productID "MLB35278054" ;
+    cod:productID "MLB26695488" ;
+    cod:productID "MLB81093777" ;
+    cod:productID "MLB27909038" ;
+    cod:productID "MLB64253906" ;
+    cod:productID "MLB35395486" ;
+    cod:productID "MLB18447203" ;
+    cod:productID "MLB38746567" ;
+    cod:productID "MLB21910156" ;
+    cod:productID "MLB17464533" ;
+    cod:productID "MLB17464532" ;
+    cod:productID "MLB19757797" ;
+    cod:productID "MLB17464531" ;
+    cod:productID "MLB21019687" ;
+    cod:productID "MLB69356965" ;
+    cod:productID "MLB58334251" ;
+    cod:productID "MLB40552227" ;
+    cod:productID "MLB62644311" ;
+    cod:productID "MLB66816815" ;
+    cod:productID "MLB68565727" ;
+    cod:productID "MLB68569719" ;
+    cod:productID "MLB25731014" ;
+    cod:productID "MLB62994044" ;
+    cod:productID "MLB75124184" ;
+    cod:productID "MLB67719044" ;
+    cod:productID "MLB81093776" ;
+    cod:productID "MLB25712749" ;
+    cod:productID "MLB18538574" ;
+    cod:productID "MLB47398893" ;
+    cod:productID "MLB25730621" ;
+    cod:productID "MLB68419551" ;
+    cod:productID "MLB61124846" ;
+    cod:productID "MLB59485005" ;
+    cod:productID "MLB22445529" ;
+    cod:productID "MLB62727549" ;
+    cod:productID "MLB46442939" ;
+    cod:productID "MLB44248659" ;
+    cod:productID "MLB46335796" ;
+    cod:productID "MLB65709612" ;
+    cod:productID "MLB68889449" ;
+    cod:productID "MLB77868636" ;
+    cod:productID "MLB63446810" ;
+    cod:productID "MLB77407830" ;
+    cod:productID "MLB77416743" ;
+    cod:productID "MLB59196306" ;
+    cod:productID "MLB52363875" ;
+    cod:productID "MLB58135540" ;
+    cod:productID "MLB63066926" ;
+    cod:productID "MLB45750666" ;
+    cod:productID "MLB79392346" ;
+    cod:productID "MLB26948000" ;
+    cod:productID "MLB25826014" ;
+    cod:productID "MLB65151290" ;
+    cod:productID "MLB64291458" ;
+    cod:productID "MLB59600312" ;
+    cod:productID "MLB25826013" ;
+    cod:productID "MLB46549512" ;
+    cod:productID "MLB63173812" ;
+    cod:productID "MLB54222494" ;
+    cod:productID "MLB35935711" ;
+    cod:productID "MLB45606768" ;
+    cod:productID "MLB18536570" ;
+    cod:productID "MLB36676730" ;
+    cod:productID "MLB68703086" ;
+    cod:productID "MLB27215577" ;
+    cod:productID "MLB42519315" ;
+    cod:productID "MLB68336842" ;
+    cod:productID "MLB18961777" ;
+    cod:productID "MLB28705996" ;
+    cod:productID "MLB67991660" ;
+    cod:productID "MLB62453439" ;
+    cod:productID "MLB66446837" ;
+    cod:productID "MLB69294518" ;
+    cod:productID "MLB21706265" ;
+    cod:productID "MLB44459674" ;
+    cod:productID "MLB74465457" ;
+    cod:productID "MLB34923322" ;
+    cod:productID "MLB24595121" ;
+    cod:productID "MLB46211464" ;
+    cod:productID "MLB66455735" ;
+    cod:productID "MLB21670779" ;
+    cod:productID "MLB21622051" ;
+    cod:productID "MLB69123998" ;
+    cod:productID "MLB44560303" ;
+]
+.
+cod:WithRemoteControl a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB60175991" ;
+    cod:productID "MLB64873946" ;
+    cod:productID "MLB73398888" ;
+    cod:productID "MLB39037455" ;
+    cod:productID "MLB49392055" ;
+    cod:productID "MLB63095059" ;
+    cod:productID "MLB45932930" ;
+    cod:productID "MLB67792140" ;
+    cod:productID "MLB48928849" ;
+    cod:productID "MLB27601229" ;
+    cod:productID "MLB15342277" ;
+    cod:productID "MLB73907333" ;
+    cod:productID "MLB49102126" ;
+    cod:productID "MLB62832391" ;
+    cod:productID "MLB25200254" ;
+    cod:productID "MLB21410064" ;
+    cod:productID "MLB80088100" ;
+    cod:productID "MLB80084173" ;
+    cod:productID "MLB28489315" ;
+    cod:productID "MLB47417815" ;
+    cod:productID "MLB65197619" ;
+    cod:productID "MLB28611118" ;
+    cod:productID "MLB21615115" ;
+    cod:productID "MLB77398006" ;
+    cod:productID "MLB72653481" ;
+    cod:productID "MLB77695521" ;
+    cod:productID "MLB75943589" ;
+    cod:productID "MLB44253748" ;
+    cod:productID "MLB15146875" ;
+    cod:productID "MLB54026272" ;
+    cod:productID "MLB15543905" ;
+    cod:productID "MLB65739407" ;
+    cod:productID "MLB46477414" ;
+    cod:productID "MLB49445673" ;
+    cod:productID "MLB63473427" ;
+    cod:productID "MLB79359313" ;
+    cod:productID "MLB62282121" ;
+    cod:productID "MLB15543906" ;
+    cod:productID "MLB16251972" ;
+    cod:productID "MLB16251971" ;
+    cod:productID "MLB75095941" ;
+    cod:productID "MLB65113725" ;
+    cod:productID "MLB18576262" ;
+    cod:productID "MLB66994186" ;
+    cod:productID "MLB14274721" ;
+    cod:productID "MLB39013510" ;
+    cod:productID "MLB36476452" ;
+    cod:productID "MLB53466811" ;
+    cod:productID "MLB66746763" ;
+    cod:productID "MLB59678493" ;
+    cod:productID "MLB67922170" ;
+    cod:productID "MLB79704251" ;
+    cod:productID "MLB15019138" ;
+    cod:productID "MLB35278054" ;
+    cod:productID "MLB48815149" ;
+    cod:productID "MLB26695488" ;
+    cod:productID "MLB81093777" ;
+    cod:productID "MLB27909038" ;
+    cod:productID "MLB64253906" ;
+    cod:productID "MLB35395486" ;
+    cod:productID "MLB18447203" ;
+    cod:productID "MLB38746567" ;
+    cod:productID "MLB14145896" ;
+    cod:productID "MLB15549121" ;
+    cod:productID "MLB21910156" ;
+    cod:productID "MLB17464533" ;
+    cod:productID "MLB17464532" ;
+    cod:productID "MLB44236055" ;
+    cod:productID "MLB19757797" ;
+    cod:productID "MLB67824330" ;
+    cod:productID "MLB17464531" ;
+    cod:productID "MLB21019687" ;
+    cod:productID "MLB69356965" ;
+    cod:productID "MLB58334251" ;
+    cod:productID "MLB40552227" ;
+    cod:productID "MLB62644311" ;
+    cod:productID "MLB66816815" ;
+    cod:productID "MLB68565727" ;
+    cod:productID "MLB68569719" ;
+    cod:productID "MLB25731014" ;
+    cod:productID "MLB62994044" ;
+    cod:productID "MLB75124184" ;
+    cod:productID "MLB67719044" ;
+    cod:productID "MLB81093776" ;
+    cod:productID "MLB25712749" ;
+    cod:productID "MLB18538574" ;
+    cod:productID "MLB14110622" ;
+    cod:productID "MLB47398893" ;
+    cod:productID "MLB68419551" ;
+    cod:productID "MLB61124846" ;
+    cod:productID "MLB59485005" ;
+    cod:productID "MLB22445529" ;
+    cod:productID "MLB62727549" ;
+    cod:productID "MLB46442939" ;
+    cod:productID "MLB29000071" ;
+    cod:productID "MLB44248659" ;
+    cod:productID "MLB46335796" ;
+    cod:productID "MLB14192857" ;
+    cod:productID "MLB65709612" ;
+    cod:productID "MLB60140427" ;
+    cod:productID "MLB68889449" ;
+    cod:productID "MLB77868636" ;
+    cod:productID "MLB63446810" ;
+    cod:productID "MLB77407830" ;
+    cod:productID "MLB77416743" ;
+    cod:productID "MLB59196306" ;
+    cod:productID "MLB52363875" ;
+    cod:productID "MLB58135540" ;
+    cod:productID "MLB63066926" ;
+    cod:productID "MLB45750666" ;
+    cod:productID "MLB66428058" ;
+    cod:productID "MLB79392346" ;
+    cod:productID "MLB26948000" ;
+    cod:productID "MLB25826014" ;
+    cod:productID "MLB65151290" ;
+    cod:productID "MLB64291458" ;
+    cod:productID "MLB59600312" ;
+    cod:productID "MLB15016678" ;
+    cod:productID "MLB25826013" ;
+    cod:productID "MLB46549512" ;
+    cod:productID "MLB63173812" ;
+    cod:productID "MLB54222494" ;
+    cod:productID "MLB35935711" ;
+    cod:productID "MLB45606768" ;
+    cod:productID "MLB18536570" ;
+    cod:productID "MLB36676730" ;
+    cod:productID "MLB68703086" ;
+    cod:productID "MLB27215577" ;
+    cod:productID "MLB42519315" ;
+    cod:productID "MLB68336842" ;
+    cod:productID "MLB18961777" ;
+    cod:productID "MLB28705996" ;
+    cod:productID "MLB67991660" ;
+    cod:productID "MLB62453439" ;
+    cod:productID "MLB66446837" ;
+    cod:productID "MLB69294518" ;
+    cod:productID "MLB21706265" ;
+    cod:productID "MLB44459674" ;
+    cod:productID "MLB74465457" ;
+    cod:productID "MLB34923322" ;
+    cod:productID "MLB24595121" ;
+    cod:productID "MLB36232987" ;
+    cod:productID "MLB46211464" ;
+    cod:productID "MLB66455735" ;
+    cod:productID "MLB21670779" ;
+    cod:productID "MLB21622051" ;
+    cod:productID "MLB69123998" ;
+    cod:productID "MLB44560303" ;
+]
+.
+cod:IsMini a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB60175991" ;
+    cod:productID "MLB64873946" ;
+    cod:productID "MLB73398888" ;
+    cod:productID "MLB39037455" ;
+    cod:productID "MLB49392055" ;
+    cod:productID "MLB63095059" ;
+    cod:productID "MLB45932930" ;
+    cod:productID "MLB67792140" ;
+    cod:productID "MLB48928849" ;
+    cod:productID "MLB27601229" ;
+    cod:productID "MLB73907333" ;
+    cod:productID "MLB62832391" ;
+    cod:productID "MLB25200254" ;
+    cod:productID "MLB21410064" ;
+    cod:productID "MLB80088100" ;
+    cod:productID "MLB80084173" ;
+    cod:productID "MLB28489315" ;
+    cod:productID "MLB47417815" ;
+    cod:productID "MLB21519189" ;
+    cod:productID "MLB65197619" ;
+    cod:productID "MLB28611118" ;
+    cod:productID "MLB21615115" ;
+    cod:productID "MLB77398006" ;
+    cod:productID "MLB72653481" ;
+    cod:productID "MLB77695521" ;
+    cod:productID "MLB75943589" ;
+    cod:productID "MLB44253748" ;
+    cod:productID "MLB54026272" ;
+    cod:productID "MLB35943496" ;
+    cod:productID "MLB65739407" ;
+    cod:productID "MLB46477414" ;
+    cod:productID "MLB49445673" ;
+    cod:productID "MLB63473427" ;
+    cod:productID "MLB79359313" ;
+    cod:productID "MLB62282121" ;
+    cod:productID "MLB16251972" ;
+    cod:productID "MLB16251971" ;
+    cod:productID "MLB75095941" ;
+    cod:productID "MLB65113725" ;
+    cod:productID "MLB66994186" ;
+    cod:productID "MLB14274721" ;
+    cod:productID "MLB39013510" ;
+    cod:productID "MLB36476452" ;
+    cod:productID "MLB53466811" ;
+    cod:productID "MLB59678493" ;
+    cod:productID "MLB67922170" ;
+    cod:productID "MLB35278054" ;
+    cod:productID "MLB48815149" ;
+    cod:productID "MLB26695488" ;
+    cod:productID "MLB81093777" ;
+    cod:productID "MLB27909038" ;
+    cod:productID "MLB64253906" ;
+    cod:productID "MLB35395486" ;
+    cod:productID "MLB18447203" ;
+    cod:productID "MLB38746567" ;
+    cod:productID "MLB21910156" ;
+    cod:productID "MLB17464533" ;
+    cod:productID "MLB17464532" ;
+    cod:productID "MLB44236055" ;
+    cod:productID "MLB19757797" ;
+    cod:productID "MLB67824330" ;
+    cod:productID "MLB17464531" ;
+    cod:productID "MLB21019687" ;
+    cod:productID "MLB69356965" ;
+    cod:productID "MLB58334251" ;
+    cod:productID "MLB40552227" ;
+    cod:productID "MLB62644311" ;
+    cod:productID "MLB66816815" ;
+    cod:productID "MLB68565727" ;
+    cod:productID "MLB68569719" ;
+    cod:productID "MLB25731014" ;
+    cod:productID "MLB35990108" ;
+    cod:productID "MLB62994044" ;
+    cod:productID "MLB75124184" ;
+    cod:productID "MLB67719044" ;
+    cod:productID "MLB81093776" ;
+    cod:productID "MLB25712749" ;
+    cod:productID "MLB18538574" ;
+    cod:productID "MLB47398893" ;
+    cod:productID "MLB68419551" ;
+    cod:productID "MLB61124846" ;
+    cod:productID "MLB59485005" ;
+    cod:productID "MLB22445529" ;
+    cod:productID "MLB36233737" ;
+    cod:productID "MLB62727549" ;
+    cod:productID "MLB46442939" ;
+    cod:productID "MLB29000071" ;
+    cod:productID "MLB44248659" ;
+    cod:productID "MLB46335796" ;
+    cod:productID "MLB65709612" ;
+    cod:productID "MLB68889449" ;
+    cod:productID "MLB77868636" ;
+    cod:productID "MLB63446810" ;
+    cod:productID "MLB77407830" ;
+    cod:productID "MLB77416743" ;
+    cod:productID "MLB59196306" ;
+    cod:productID "MLB52363875" ;
+    cod:productID "MLB58135540" ;
+    cod:productID "MLB63066926" ;
+    cod:productID "MLB45750666" ;
+    cod:productID "MLB23232436" ;
+    cod:productID "MLB79392346" ;
+    cod:productID "MLB26948000" ;
+    cod:productID "MLB25826014" ;
+    cod:productID "MLB65151290" ;
+    cod:productID "MLB64291458" ;
+    cod:productID "MLB59600312" ;
+    cod:productID "MLB25826013" ;
+    cod:productID "MLB46549512" ;
+    cod:productID "MLB63173812" ;
+    cod:productID "MLB54222494" ;
+    cod:productID "MLB35935711" ;
+    cod:productID "MLB45606768" ;
+    cod:productID "MLB36676730" ;
+    cod:productID "MLB68703086" ;
+    cod:productID "MLB27215577" ;
+    cod:productID "MLB42519315" ;
+    cod:productID "MLB68336842" ;
+    cod:productID "MLB18961777" ;
+    cod:productID "MLB28705996" ;
+    cod:productID "MLB67991660" ;
+    cod:productID "MLB62453439" ;
+    cod:productID "MLB66446837" ;
+    cod:productID "MLB69294518" ;
+    cod:productID "MLB21706265" ;
+    cod:productID "MLB44459674" ;
+    cod:productID "MLB74465457" ;
+    cod:productID "MLB34923322" ;
+    cod:productID "MLB24595121" ;
+    cod:productID "MLB46211464" ;
+    cod:productID "MLB66455735" ;
+    cod:productID "MLB21670779" ;
+    cod:productID "MLB21622051" ;
+    cod:productID "MLB69123998" ;
+    cod:productID "MLB44560303" ;
+]
+.
+cod:WithGps a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB60175991" ;
+    cod:productID "MLB28737634" ;
+    cod:productID "MLB64873946" ;
+    cod:productID "MLB73398888" ;
+    cod:productID "MLB39037455" ;
+    cod:productID "MLB63095059" ;
+    cod:productID "MLB45932930" ;
+    cod:productID "MLB14117226" ;
+    cod:productID "MLB67792140" ;
+    cod:productID "MLB48928849" ;
+    cod:productID "MLB27601229" ;
+    cod:productID "MLB73907333" ;
+    cod:productID "MLB49102126" ;
+    cod:productID "MLB62832391" ;
+    cod:productID "MLB25200254" ;
+    cod:productID "MLB21410064" ;
+    cod:productID "MLB80088100" ;
+    cod:productID "MLB80084173" ;
+    cod:productID "MLB28489315" ;
+    cod:productID "MLB47417815" ;
+    cod:productID "MLB65197619" ;
+    cod:productID "MLB28611118" ;
+    cod:productID "MLB21615115" ;
+    cod:productID "MLB77398006" ;
+    cod:productID "MLB72653481" ;
+    cod:productID "MLB77695521" ;
+    cod:productID "MLB44253748" ;
+    cod:productID "MLB65739407" ;
+    cod:productID "MLB46477414" ;
+    cod:productID "MLB63473427" ;
+    cod:productID "MLB62282121" ;
+    cod:productID "MLB16251972" ;
+    cod:productID "MLB16251971" ;
+    cod:productID "MLB65113725" ;
+    cod:productID "MLB66994186" ;
+    cod:productID "MLB36476452" ;
+    cod:productID "MLB53466811" ;
+    cod:productID "MLB59678493" ;
+    cod:productID "MLB67922170" ;
+    cod:productID "MLB79704251" ;
+    cod:productID "MLB35278054" ;
+    cod:productID "MLB26695488" ;
+    cod:productID "MLB81093777" ;
+    cod:productID "MLB27909038" ;
+    cod:productID "MLB64253906" ;
+    cod:productID "MLB35395486" ;
+    cod:productID "MLB13078271" ;
+    cod:productID "MLB18447203" ;
+    cod:productID "MLB14145896" ;
+    cod:productID "MLB21910156" ;
+    cod:productID "MLB17464533" ;
+    cod:productID "MLB17464532" ;
+    cod:productID "MLB19757797" ;
+    cod:productID "MLB67824330" ;
+    cod:productID "MLB17464531" ;
+    cod:productID "MLB12259354" ;
+    cod:productID "MLB21019687" ;
+    cod:productID "MLB69356965" ;
+    cod:productID "MLB58334251" ;
+    cod:productID "MLB62644311" ;
+    cod:productID "MLB66816815" ;
+    cod:productID "MLB68565727" ;
+    cod:productID "MLB68569719" ;
+    cod:productID "MLB25731014" ;
+    cod:productID "MLB62994044" ;
+    cod:productID "MLB75124184" ;
+    cod:productID "MLB67719044" ;
+    cod:productID "MLB81093776" ;
+    cod:productID "MLB25712749" ;
+    cod:productID "MLB18538574" ;
+    cod:productID "MLB14110622" ;
+    cod:productID "MLB68419551" ;
+    cod:productID "MLB61124846" ;
+    cod:productID "MLB59485005" ;
+    cod:productID "MLB22445529" ;
+    cod:productID "MLB62727549" ;
+    cod:productID "MLB29000071" ;
+    cod:productID "MLB44248659" ;
+    cod:productID "MLB14192857" ;
+    cod:productID "MLB65709612" ;
+    cod:productID "MLB68889449" ;
+    cod:productID "MLB77868636" ;
+    cod:productID "MLB63446810" ;
+    cod:productID "MLB77407830" ;
+    cod:productID "MLB77416743" ;
+    cod:productID "MLB59196306" ;
+    cod:productID "MLB52363875" ;
+    cod:productID "MLB58135540" ;
+    cod:productID "MLB63066926" ;
+    cod:productID "MLB45750666" ;
+    cod:productID "MLB79392346" ;
+    cod:productID "MLB26948000" ;
+    cod:productID "MLB25826014" ;
+    cod:productID "MLB65151290" ;
+    cod:productID "MLB64291458" ;
+    cod:productID "MLB59600312" ;
+    cod:productID "MLB25826013" ;
+    cod:productID "MLB46549512" ;
+    cod:productID "MLB63173812" ;
+    cod:productID "MLB35935711" ;
+    cod:productID "MLB45606768" ;
+    cod:productID "MLB18536570" ;
+    cod:productID "MLB68703086" ;
+    cod:productID "MLB27215577" ;
+    cod:productID "MLB42519315" ;
+    cod:productID "MLB68336842" ;
+    cod:productID "MLB18961777" ;
+    cod:productID "MLB28705996" ;
+    cod:productID "MLB67991660" ;
+    cod:productID "MLB62453439" ;
+    cod:productID "MLB66446837" ;
+    cod:productID "MLB69294518" ;
+    cod:productID "MLB44459674" ;
+    cod:productID "MLB74465457" ;
+    cod:productID "MLB24595121" ;
+    cod:productID "MLB36232987" ;
+    cod:productID "MLB46211464" ;
+    cod:productID "MLB66455735" ;
+    cod:productID "MLB21670779" ;
+    cod:productID "MLB21622051" ;
+    cod:productID "MLB69123998" ;
+    cod:productID "MLB44560303" ;
+]
+.
+cod:IsFpv a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB60175991" ;
+    cod:productID "MLB64873946" ;
+    cod:productID "MLB73398888" ;
+    cod:productID "MLB39037455" ;
+    cod:productID "MLB45932930" ;
+    cod:productID "MLB48928849" ;
+    cod:productID "MLB27601229" ;
+    cod:productID "MLB73907333" ;
+    cod:productID "MLB62832391" ;
+    cod:productID "MLB25200254" ;
+    cod:productID "MLB21410064" ;
+    cod:productID "MLB80088100" ;
+    cod:productID "MLB80084173" ;
+    cod:productID "MLB28489315" ;
+    cod:productID "MLB47417815" ;
+    cod:productID "MLB21519189" ;
+    cod:productID "MLB65197619" ;
+    cod:productID "MLB28611118" ;
+    cod:productID "MLB21615115" ;
+    cod:productID "MLB77398006" ;
+    cod:productID "MLB72653481" ;
+    cod:productID "MLB77695521" ;
+    cod:productID "MLB44253748" ;
+    cod:productID "MLB54026272" ;
+    cod:productID "MLB65739407" ;
+    cod:productID "MLB46477414" ;
+    cod:productID "MLB63473427" ;
+    cod:productID "MLB62282121" ;
+    cod:productID "MLB75095941" ;
+    cod:productID "MLB65113725" ;
+    cod:productID "MLB66994186" ;
+    cod:productID "MLB36476452" ;
+    cod:productID "MLB66746763" ;
+    cod:productID "MLB59678493" ;
+    cod:productID "MLB67922170" ;
+    cod:productID "MLB35278054" ;
+    cod:productID "MLB26695488" ;
+    cod:productID "MLB81093777" ;
+    cod:productID "MLB27909038" ;
+    cod:productID "MLB64253906" ;
+    cod:productID "MLB35395486" ;
+    cod:productID "MLB38746567" ;
+    cod:productID "MLB21910156" ;
+    cod:productID "MLB17464533" ;
+    cod:productID "MLB17464532" ;
+    cod:productID "MLB19757797" ;
+    cod:productID "MLB17464531" ;
+    cod:productID "MLB69356965" ;
+    cod:productID "MLB58334251" ;
+    cod:productID "MLB40552227" ;
+    cod:productID "MLB62644311" ;
+    cod:productID "MLB66816815" ;
+    cod:productID "MLB68565727" ;
+    cod:productID "MLB62994044" ;
+    cod:productID "MLB67719044" ;
+    cod:productID "MLB81093776" ;
+    cod:productID "MLB47398893" ;
+    cod:productID "MLB25730621" ;
+    cod:productID "MLB68419551" ;
+    cod:productID "MLB61124846" ;
+    cod:productID "MLB59485005" ;
+    cod:productID "MLB22445529" ;
+    cod:productID "MLB36233737" ;
+    cod:productID "MLB62727549" ;
+    cod:productID "MLB29000071" ;
+    cod:productID "MLB44248659" ;
+    cod:productID "MLB46335796" ;
+    cod:productID "MLB65709612" ;
+    cod:productID "MLB60140427" ;
+    cod:productID "MLB68889449" ;
+    cod:productID "MLB77868636" ;
+    cod:productID "MLB63446810" ;
+    cod:productID "MLB77407830" ;
+    cod:productID "MLB77416743" ;
+    cod:productID "MLB59196306" ;
+    cod:productID "MLB52363875" ;
+    cod:productID "MLB58135540" ;
+    cod:productID "MLB63066926" ;
+    cod:productID "MLB45750666" ;
+    cod:productID "MLB79392346" ;
+    cod:productID "MLB26948000" ;
+    cod:productID "MLB65151290" ;
+    cod:productID "MLB64291458" ;
+    cod:productID "MLB59600312" ;
+    cod:productID "MLB46549512" ;
+    cod:productID "MLB63173812" ;
+    cod:productID "MLB54222494" ;
+    cod:productID "MLB35935711" ;
+    cod:productID "MLB45606768" ;
+    cod:productID "MLB36676730" ;
+    cod:productID "MLB68703086" ;
+    cod:productID "MLB27215577" ;
+    cod:productID "MLB42519315" ;
+    cod:productID "MLB68336842" ;
+    cod:productID "MLB18961777" ;
+    cod:productID "MLB28705996" ;
+    cod:productID "MLB67991660" ;
+    cod:productID "MLB62453439" ;
+    cod:productID "MLB66446837" ;
+    cod:productID "MLB69294518" ;
+    cod:productID "MLB44459674" ;
+    cod:productID "MLB34923322" ;
+    cod:productID "MLB24595121" ;
+    cod:productID "MLB46211464" ;
+    cod:productID "MLB66455735" ;
+    cod:productID "MLB21670779" ;
+    cod:productID "MLB21622051" ;
+    cod:productID "MLB69123998" ;
+    cod:productID "MLB44560303" ;
+]
+.
+cod:MaxFlightTime a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB60175991" ;
+    cod:productID "MLB64873946" ;
+    cod:productID "MLB63095059" ;
+    cod:productID "MLB45932930" ;
+    cod:productID "MLB67792140" ;
+    cod:productID "MLB48928849" ;
+    cod:productID "MLB27601229" ;
+    cod:productID "MLB15342277" ;
+    cod:productID "MLB73907333" ;
+    cod:productID "MLB49102126" ;
+    cod:productID "MLB62832391" ;
+    cod:productID "MLB25200254" ;
+    cod:productID "MLB21410064" ;
+    cod:productID "MLB80084173" ;
+    cod:productID "MLB28489315" ;
+    cod:productID "MLB21615115" ;
+    cod:productID "MLB72653481" ;
+    cod:productID "MLB77695521" ;
+    cod:productID "MLB44253748" ;
+    cod:productID "MLB15146875" ;
+    cod:productID "MLB15543905" ;
+    cod:productID "MLB65739407" ;
+    cod:productID "MLB46477414" ;
+    cod:productID "MLB63473427" ;
+    cod:productID "MLB62282121" ;
+    cod:productID "MLB15543906" ;
+    cod:productID "MLB16251972" ;
+    cod:productID "MLB16251971" ;
+    cod:productID "MLB75095941" ;
+    cod:productID "MLB65113725" ;
+    cod:productID "MLB18576262" ;
+    cod:productID "MLB66994186" ;
+    cod:productID "MLB36476452" ;
+    cod:productID "MLB59678493" ;
+    cod:productID "MLB67922170" ;
+    cod:productID "MLB15019138" ;
+    cod:productID "MLB48815149" ;
+    cod:productID "MLB26695488" ;
+    cod:productID "MLB81093777" ;
+    cod:productID "MLB27909038" ;
+    cod:productID "MLB64253906" ;
+    cod:productID "MLB35395486" ;
+    cod:productID "MLB18447203" ;
+    cod:productID "MLB38746567" ;
+    cod:productID "MLB14145896" ;
+    cod:productID "MLB21910156" ;
+    cod:productID "MLB17464533" ;
+    cod:productID "MLB17464532" ;
+    cod:productID "MLB19757797" ;
+    cod:productID "MLB17464531" ;
+    cod:productID "MLB21019687" ;
+    cod:productID "MLB69356965" ;
+    cod:productID "MLB58334251" ;
+    cod:productID "MLB40552227" ;
+    cod:productID "MLB62644311" ;
+    cod:productID "MLB66816815" ;
+    cod:productID "MLB68565727" ;
+    cod:productID "MLB25731014" ;
+    cod:productID "MLB62994044" ;
+    cod:productID "MLB75124184" ;
+    cod:productID "MLB67719044" ;
+    cod:productID "MLB81093776" ;
+    cod:productID "MLB25712749" ;
+    cod:productID "MLB18538574" ;
+    cod:productID "MLB68419551" ;
+    cod:productID "MLB61124846" ;
+    cod:productID "MLB22445529" ;
+    cod:productID "MLB62727549" ;
+    cod:productID "MLB29000071" ;
+    cod:productID "MLB46335796" ;
+    cod:productID "MLB14192857" ;
+    cod:productID "MLB63446810" ;
+    cod:productID "MLB77407830" ;
+    cod:productID "MLB77416743" ;
+    cod:productID "MLB59196306" ;
+    cod:productID "MLB52363875" ;
+    cod:productID "MLB58135540" ;
+    cod:productID "MLB63066926" ;
+    cod:productID "MLB79392346" ;
+    cod:productID "MLB26948000" ;
+    cod:productID "MLB25826014" ;
+    cod:productID "MLB65151290" ;
+    cod:productID "MLB64291458" ;
+    cod:productID "MLB59600312" ;
+    cod:productID "MLB25826013" ;
+    cod:productID "MLB46549512" ;
+    cod:productID "MLB63173812" ;
+    cod:productID "MLB54222494" ;
+    cod:productID "MLB35935711" ;
+    cod:productID "MLB18536570" ;
+    cod:productID "MLB27215577" ;
+    cod:productID "MLB42519315" ;
+    cod:productID "MLB68336842" ;
+    cod:productID "MLB67991660" ;
+    cod:productID "MLB62453439" ;
+    cod:productID "MLB24691214" ;
+    cod:productID "MLB66446837" ;
+    cod:productID "MLB69294518" ;
+    cod:productID "MLB74465457" ;
+    cod:productID "MLB36232987" ;
+    cod:productID "MLB66455735" ;
+    cod:productID "MLB21670779" ;
+    cod:productID "MLB21622051" ;
+]
+.
+cod:IncludesAccessories a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB60175991" ;
+    cod:productID "MLB64873946" ;
+    cod:productID "MLB73398888" ;
+    cod:productID "MLB45932930" ;
+    cod:productID "MLB27601229" ;
+    cod:productID "MLB73907333" ;
+    cod:productID "MLB25200254" ;
+    cod:productID "MLB80088100" ;
+    cod:productID "MLB80084173" ;
+    cod:productID "MLB47417815" ;
+    cod:productID "MLB77398006" ;
+    cod:productID "MLB72653481" ;
+    cod:productID "MLB77695521" ;
+    cod:productID "MLB75943589" ;
+    cod:productID "MLB65739407" ;
+    cod:productID "MLB63473427" ;
+    cod:productID "MLB79359313" ;
+    cod:productID "MLB62282121" ;
+    cod:productID "MLB75095941" ;
+    cod:productID "MLB65113725" ;
+    cod:productID "MLB66994186" ;
+    cod:productID "MLB66746763" ;
+    cod:productID "MLB59678493" ;
+    cod:productID "MLB67922170" ;
+    cod:productID "MLB26695488" ;
+    cod:productID "MLB81093777" ;
+    cod:productID "MLB64253906" ;
+    cod:productID "MLB17464533" ;
+    cod:productID "MLB17464532" ;
+    cod:productID "MLB17464531" ;
+    cod:productID "MLB69356965" ;
+    cod:productID "MLB58334251" ;
+    cod:productID "MLB40552227" ;
+    cod:productID "MLB66816815" ;
+    cod:productID "MLB68565727" ;
+    cod:productID "MLB62994044" ;
+    cod:productID "MLB75124184" ;
+    cod:productID "MLB67719044" ;
+    cod:productID "MLB81093776" ;
+    cod:productID "MLB47398893" ;
+    cod:productID "MLB61124846" ;
+    cod:productID "MLB59485005" ;
+    cod:productID "MLB62727549" ;
+    cod:productID "MLB65709612" ;
+    cod:productID "MLB68889449" ;
+    cod:productID "MLB77868636" ;
+    cod:productID "MLB63446810" ;
+    cod:productID "MLB77407830" ;
+    cod:productID "MLB77416743" ;
+    cod:productID "MLB59196306" ;
+    cod:productID "MLB52363875" ;
+    cod:productID "MLB63066926" ;
+    cod:productID "MLB66428058" ;
+    cod:productID "MLB79392346" ;
+    cod:productID "MLB26948000" ;
+    cod:productID "MLB65151290" ;
+    cod:productID "MLB59600312" ;
+    cod:productID "MLB46549512" ;
+    cod:productID "MLB63173812" ;
+    cod:productID "MLB54222494" ;
+    cod:productID "MLB36676730" ;
+    cod:productID "MLB68703086" ;
+    cod:productID "MLB27215577" ;
+    cod:productID "MLB68336842" ;
+    cod:productID "MLB18961777" ;
+    cod:productID "MLB67991660" ;
+    cod:productID "MLB62453439" ;
+    cod:productID "MLB66446837" ;
+    cod:productID "MLB21706265" ;
+    cod:productID "MLB21622051" ;
+]
+.
+cod:AccessoriesIncluded a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB60175991" ;
+    cod:productID "MLB64873946" ;
+    cod:productID "MLB73398888" ;
+    cod:productID "MLB39037455" ;
+    cod:productID "MLB49392055" ;
+    cod:productID "MLB63095059" ;
+    cod:productID "MLB45932930" ;
+    cod:productID "MLB14117226" ;
+    cod:productID "MLB27601229" ;
+    cod:productID "MLB15342277" ;
+    cod:productID "MLB73907333" ;
+    cod:productID "MLB62832391" ;
+    cod:productID "MLB21410064" ;
+    cod:productID "MLB80088100" ;
+    cod:productID "MLB80084173" ;
+    cod:productID "MLB47417815" ;
+    cod:productID "MLB65197619" ;
+    cod:productID "MLB77398006" ;
+    cod:productID "MLB75943589" ;
+    cod:productID "MLB54026272" ;
+    cod:productID "MLB65739407" ;
+    cod:productID "MLB46477414" ;
+    cod:productID "MLB63473427" ;
+    cod:productID "MLB79359313" ;
+    cod:productID "MLB62282121" ;
+    cod:productID "MLB16251972" ;
+    cod:productID "MLB16251971" ;
+    cod:productID "MLB75095941" ;
+    cod:productID "MLB65113725" ;
+    cod:productID "MLB18576262" ;
+    cod:productID "MLB66994186" ;
+    cod:productID "MLB39013510" ;
+    cod:productID "MLB36476452" ;
+    cod:productID "MLB53466811" ;
+    cod:productID "MLB66746763" ;
+    cod:productID "MLB59678493" ;
+    cod:productID "MLB67922170" ;
+    cod:productID "MLB26695488" ;
+    cod:productID "MLB81093777" ;
+    cod:productID "MLB27909038" ;
+    cod:productID "MLB64253906" ;
+    cod:productID "MLB18447203" ;
+    cod:productID "MLB14145896" ;
+    cod:productID "MLB17464533" ;
+    cod:productID "MLB17464532" ;
+    cod:productID "MLB19757797" ;
+    cod:productID "MLB17464531" ;
+    cod:productID "MLB58334251" ;
+    cod:productID "MLB40552227" ;
+    cod:productID "MLB66816815" ;
+    cod:productID "MLB68565727" ;
+    cod:productID "MLB68569719" ;
+    cod:productID "MLB62994044" ;
+    cod:productID "MLB75124184" ;
+    cod:productID "MLB67719044" ;
+    cod:productID "MLB81093776" ;
+    cod:productID "MLB18538574" ;
+    cod:productID "MLB47398893" ;
+    cod:productID "MLB68419551" ;
+    cod:productID "MLB61124846" ;
+    cod:productID "MLB59485005" ;
+    cod:productID "MLB62727549" ;
+    cod:productID "MLB46442939" ;
+    cod:productID "MLB65709612" ;
+    cod:productID "MLB68889449" ;
+    cod:productID "MLB77868636" ;
+    cod:productID "MLB63446810" ;
+    cod:productID "MLB77407830" ;
+    cod:productID "MLB77416743" ;
+    cod:productID "MLB59196306" ;
+    cod:productID "MLB52363875" ;
+    cod:productID "MLB63066926" ;
+    cod:productID "MLB45750666" ;
+    cod:productID "MLB66428058" ;
+    cod:productID "MLB79392346" ;
+    cod:productID "MLB26948000" ;
+    cod:productID "MLB65151290" ;
+    cod:productID "MLB64291458" ;
+    cod:productID "MLB59600312" ;
+    cod:productID "MLB46549512" ;
+    cod:productID "MLB63173812" ;
+    cod:productID "MLB54222494" ;
+    cod:productID "MLB18536570" ;
+    cod:productID "MLB36676730" ;
+    cod:productID "MLB68703086" ;
+    cod:productID "MLB27215577" ;
+    cod:productID "MLB68336842" ;
+    cod:productID "MLB18961777" ;
+    cod:productID "MLB27982215" ;
+    cod:productID "MLB67991660" ;
+    cod:productID "MLB62453439" ;
+    cod:productID "MLB66446837" ;
+    cod:productID "MLB21706265" ;
+    cod:productID "MLB44459674" ;
+    cod:productID "MLB34923322" ;
+    cod:productID "MLB24595121" ;
+    cod:productID "MLB46211464" ;
+    cod:productID "MLB66455735" ;
+    cod:productID "MLB21622051" ;
+    cod:productID "MLB69123998" ;
+    cod:productID "MLB44560303" ;
+]
+.
+cod:PackageDataSource a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB60175991" ;
+    cod:productID "MLB73398888" ;
+    cod:productID "MLB63095059" ;
+    cod:productID "MLB45932930" ;
+    cod:productID "MLB57522242" ;
+    cod:productID "MLB55613358" ;
+    cod:productID "MLB58334251" ;
+    cod:productID "MLB77407830" ;
+    cod:productID "MLB77416743" ;
+    cod:productID "MLB52363875" ;
+    cod:productID "MLB79392346" ;
+    cod:productID "MLB62453439" ;
+    cod:productID "MLB21670779" ;
+    cod:productID "MLB21622051" ;
+]
+.
+cod:WithDualCamera a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB60175991" ;
+    cod:productID "MLB64873946" ;
+    cod:productID "MLB73398888" ;
+    cod:productID "MLB39037455" ;
+    cod:productID "MLB27601229" ;
+    cod:productID "MLB73907333" ;
+    cod:productID "MLB62832391" ;
+    cod:productID "MLB25200254" ;
+    cod:productID "MLB21410064" ;
+    cod:productID "MLB80088100" ;
+    cod:productID "MLB80084173" ;
+    cod:productID "MLB77398006" ;
+    cod:productID "MLB72653481" ;
+    cod:productID "MLB77695521" ;
+    cod:productID "MLB44253748" ;
+    cod:productID "MLB65739407" ;
+    cod:productID "MLB46477414" ;
+    cod:productID "MLB63473427" ;
+    cod:productID "MLB62282121" ;
+    cod:productID "MLB65113725" ;
+    cod:productID "MLB66994186" ;
+    cod:productID "MLB39013510" ;
+    cod:productID "MLB36476452" ;
+    cod:productID "MLB67922170" ;
+    cod:productID "MLB26695488" ;
+    cod:productID "MLB27909038" ;
+    cod:productID "MLB64253906" ;
+    cod:productID "MLB35395486" ;
+    cod:productID "MLB18447203" ;
+    cod:productID "MLB38746567" ;
+    cod:productID "MLB17464533" ;
+    cod:productID "MLB17464532" ;
+    cod:productID "MLB19757797" ;
+    cod:productID "MLB17464531" ;
+    cod:productID "MLB69356965" ;
+    cod:productID "MLB58334251" ;
+    cod:productID "MLB40552227" ;
+    cod:productID "MLB62644311" ;
+    cod:productID "MLB66816815" ;
+    cod:productID "MLB68565727" ;
+    cod:productID "MLB68569719" ;
+    cod:productID "MLB62994044" ;
+    cod:productID "MLB75124184" ;
+    cod:productID "MLB67719044" ;
+    cod:productID "MLB18538574" ;
+    cod:productID "MLB68419551" ;
+    cod:productID "MLB59485005" ;
+    cod:productID "MLB62727549" ;
+    cod:productID "MLB68889449" ;
+    cod:productID "MLB63446810" ;
+    cod:productID "MLB59196306" ;
+    cod:productID "MLB52363875" ;
+    cod:productID "MLB58135540" ;
+    cod:productID "MLB63066926" ;
+    cod:productID "MLB45750666" ;
+    cod:productID "MLB66428058" ;
+    cod:productID "MLB26948000" ;
+    cod:productID "MLB64291458" ;
+    cod:productID "MLB59600312" ;
+    cod:productID "MLB63173812" ;
+    cod:productID "MLB54222494" ;
+    cod:productID "MLB45606768" ;
+    cod:productID "MLB27215577" ;
+    cod:productID "MLB18961777" ;
+    cod:productID "MLB67991660" ;
+    cod:productID "MLB21706265" ;
+    cod:productID "MLB34923322" ;
+    cod:productID "MLB24595121" ;
+    cod:productID "MLB46211464" ;
+    cod:productID "MLB21670779" ;
+    cod:productID "MLB21622051" ;
+    cod:productID "MLB69123998" ;
+    cod:productID "MLB44560303" ;
+]
+.
+cod:WithPropellersProtector a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB60175991" ;
+    cod:productID "MLB64873946" ;
+    cod:productID "MLB73398888" ;
+    cod:productID "MLB39037455" ;
+    cod:productID "MLB49392055" ;
+    cod:productID "MLB63095059" ;
+    cod:productID "MLB45932930" ;
+    cod:productID "MLB67792140" ;
+    cod:productID "MLB27601229" ;
+    cod:productID "MLB15342277" ;
+    cod:productID "MLB73907333" ;
+    cod:productID "MLB62832391" ;
+    cod:productID "MLB25200254" ;
+    cod:productID "MLB21410064" ;
+    cod:productID "MLB80088100" ;
+    cod:productID "MLB80084173" ;
+    cod:productID "MLB47417815" ;
+    cod:productID "MLB77398006" ;
+    cod:productID "MLB72653481" ;
+    cod:productID "MLB77695521" ;
+    cod:productID "MLB75943589" ;
+    cod:productID "MLB44253748" ;
+    cod:productID "MLB54026272" ;
+    cod:productID "MLB65739407" ;
+    cod:productID "MLB46477414" ;
+    cod:productID "MLB49445673" ;
+    cod:productID "MLB63473427" ;
+    cod:productID "MLB79359313" ;
+    cod:productID "MLB62282121" ;
+    cod:productID "MLB16251972" ;
+    cod:productID "MLB16251971" ;
+    cod:productID "MLB65113725" ;
+    cod:productID "MLB18576262" ;
+    cod:productID "MLB66994186" ;
+    cod:productID "MLB14274721" ;
+    cod:productID "MLB39013510" ;
+    cod:productID "MLB36476452" ;
+    cod:productID "MLB53466811" ;
+    cod:productID "MLB59678493" ;
+    cod:productID "MLB67922170" ;
+    cod:productID "MLB15019138" ;
+    cod:productID "MLB48815149" ;
+    cod:productID "MLB26695488" ;
+    cod:productID "MLB27909038" ;
+    cod:productID "MLB64253906" ;
+    cod:productID "MLB35395486" ;
+    cod:productID "MLB38746567" ;
+    cod:productID "MLB14145896" ;
+    cod:productID "MLB17464533" ;
+    cod:productID "MLB17464532" ;
+    cod:productID "MLB44236055" ;
+    cod:productID "MLB19757797" ;
+    cod:productID "MLB17464531" ;
+    cod:productID "MLB58334251" ;
+    cod:productID "MLB62644311" ;
+    cod:productID "MLB66816815" ;
+    cod:productID "MLB68565727" ;
+    cod:productID "MLB68569719" ;
+    cod:productID "MLB62994044" ;
+    cod:productID "MLB75124184" ;
+    cod:productID "MLB67719044" ;
+    cod:productID "MLB18538574" ;
+    cod:productID "MLB47398893" ;
+    cod:productID "MLB68419551" ;
+    cod:productID "MLB61124846" ;
+    cod:productID "MLB59485005" ;
+    cod:productID "MLB46335796" ;
+    cod:productID "MLB65709612" ;
+    cod:productID "MLB68889449" ;
+    cod:productID "MLB77868636" ;
+    cod:productID "MLB63446810" ;
+    cod:productID "MLB59196306" ;
+    cod:productID "MLB58135540" ;
+    cod:productID "MLB63066926" ;
+    cod:productID "MLB45750666" ;
+    cod:productID "MLB26948000" ;
+    cod:productID "MLB65151290" ;
+    cod:productID "MLB64291458" ;
+    cod:productID "MLB59600312" ;
+    cod:productID "MLB46549512" ;
+    cod:productID "MLB63173812" ;
+    cod:productID "MLB45606768" ;
+    cod:productID "MLB68703086" ;
+    cod:productID "MLB27215577" ;
+    cod:productID "MLB18961777" ;
+    cod:productID "MLB67991660" ;
+    cod:productID "MLB62453439" ;
+    cod:productID "MLB66446837" ;
+    cod:productID "MLB69294518" ;
+    cod:productID "MLB74465457" ;
+    cod:productID "MLB46211464" ;
+    cod:productID "MLB21670779" ;
+    cod:productID "MLB21622051" ;
+    cod:productID "MLB69123998" ;
+    cod:productID "MLB44560303" ;
+]
+.
+cod:WithAutoReturnFunction a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB60175991" ;
+    cod:productID "MLB64873946" ;
+    cod:productID "MLB73398888" ;
+    cod:productID "MLB39037455" ;
+    cod:productID "MLB45932930" ;
+    cod:productID "MLB27601229" ;
+    cod:productID "MLB15342277" ;
+    cod:productID "MLB73907333" ;
+    cod:productID "MLB62832391" ;
+    cod:productID "MLB25200254" ;
+    cod:productID "MLB47417815" ;
+    cod:productID "MLB77398006" ;
+    cod:productID "MLB72653481" ;
+    cod:productID "MLB44253748" ;
+    cod:productID "MLB65739407" ;
+    cod:productID "MLB46477414" ;
+    cod:productID "MLB63473427" ;
+    cod:productID "MLB62282121" ;
+    cod:productID "MLB16251972" ;
+    cod:productID "MLB16251971" ;
+    cod:productID "MLB65113725" ;
+    cod:productID "MLB66994186" ;
+    cod:productID "MLB14274721" ;
+    cod:productID "MLB36476452" ;
+    cod:productID "MLB59678493" ;
+    cod:productID "MLB67922170" ;
+    cod:productID "MLB79704251" ;
+    cod:productID "MLB26695488" ;
+    cod:productID "MLB27909038" ;
+    cod:productID "MLB64253906" ;
+    cod:productID "MLB35395486" ;
+    cod:productID "MLB18447203" ;
+    cod:productID "MLB38746567" ;
+    cod:productID "MLB14145896" ;
+    cod:productID "MLB17464533" ;
+    cod:productID "MLB17464532" ;
+    cod:productID "MLB19757797" ;
+    cod:productID "MLB17464531" ;
+    cod:productID "MLB58334251" ;
+    cod:productID "MLB62644311" ;
+    cod:productID "MLB66816815" ;
+    cod:productID "MLB68565727" ;
+    cod:productID "MLB62994044" ;
+    cod:productID "MLB75124184" ;
+    cod:productID "MLB67719044" ;
+    cod:productID "MLB18538574" ;
+    cod:productID "MLB14110622" ;
+    cod:productID "MLB47398893" ;
+    cod:productID "MLB68419551" ;
+    cod:productID "MLB62727549" ;
+    cod:productID "MLB14192857" ;
+    cod:productID "MLB68889449" ;
+    cod:productID "MLB63446810" ;
+    cod:productID "MLB59196306" ;
+    cod:productID "MLB58135540" ;
+    cod:productID "MLB63066926" ;
+    cod:productID "MLB45750666" ;
+    cod:productID "MLB26948000" ;
+    cod:productID "MLB64291458" ;
+    cod:productID "MLB59600312" ;
+    cod:productID "MLB46549512" ;
+    cod:productID "MLB63173812" ;
+    cod:productID "MLB54222494" ;
+    cod:productID "MLB45606768" ;
+    cod:productID "MLB18536570" ;
+    cod:productID "MLB27215577" ;
+    cod:productID "MLB18961777" ;
+    cod:productID "MLB67991660" ;
+    cod:productID "MLB62453439" ;
+    cod:productID "MLB69294518" ;
+    cod:productID "MLB24595121" ;
+    cod:productID "MLB46211464" ;
+    cod:productID "MLB21622051" ;
+    cod:productID "MLB69123998" ;
+    cod:productID "MLB44560303" ;
+]
+.
+cod:With360Flip a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB60175991" ;
+    cod:productID "MLB64873946" ;
+    cod:productID "MLB73398888" ;
+    cod:productID "MLB39037455" ;
+    cod:productID "MLB49392055" ;
+    cod:productID "MLB63095059" ;
+    cod:productID "MLB45932930" ;
+    cod:productID "MLB67792140" ;
+    cod:productID "MLB27601229" ;
+    cod:productID "MLB15342277" ;
+    cod:productID "MLB73907333" ;
+    cod:productID "MLB62832391" ;
+    cod:productID "MLB25200254" ;
+    cod:productID "MLB47417815" ;
+    cod:productID "MLB77398006" ;
+    cod:productID "MLB72653481" ;
+    cod:productID "MLB75943589" ;
+    cod:productID "MLB44253748" ;
+    cod:productID "MLB35943496" ;
+    cod:productID "MLB65739407" ;
+    cod:productID "MLB46477414" ;
+    cod:productID "MLB49445673" ;
+    cod:productID "MLB63473427" ;
+    cod:productID "MLB16251972" ;
+    cod:productID "MLB16251971" ;
+    cod:productID "MLB65113725" ;
+    cod:productID "MLB18576262" ;
+    cod:productID "MLB66994186" ;
+    cod:productID "MLB14274721" ;
+    cod:productID "MLB36476452" ;
+    cod:productID "MLB66746763" ;
+    cod:productID "MLB59678493" ;
+    cod:productID "MLB67922170" ;
+    cod:productID "MLB79704251" ;
+    cod:productID "MLB15019138" ;
+    cod:productID "MLB26695488" ;
+    cod:productID "MLB27909038" ;
+    cod:productID "MLB64253906" ;
+    cod:productID "MLB35395486" ;
+    cod:productID "MLB18447203" ;
+    cod:productID "MLB38746567" ;
+    cod:productID "MLB17464533" ;
+    cod:productID "MLB17464532" ;
+    cod:productID "MLB19757797" ;
+    cod:productID "MLB17464531" ;
+    cod:productID "MLB58334251" ;
+    cod:productID "MLB62644311" ;
+    cod:productID "MLB66816815" ;
+    cod:productID "MLB68565727" ;
+    cod:productID "MLB68569719" ;
+    cod:productID "MLB62994044" ;
+    cod:productID "MLB75124184" ;
+    cod:productID "MLB67719044" ;
+    cod:productID "MLB18538574" ;
+    cod:productID "MLB47398893" ;
+    cod:productID "MLB68419551" ;
+    cod:productID "MLB61124846" ;
+    cod:productID "MLB59485005" ;
+    cod:productID "MLB46335796" ;
+    cod:productID "MLB65709612" ;
+    cod:productID "MLB68889449" ;
+    cod:productID "MLB63446810" ;
+    cod:productID "MLB59196306" ;
+    cod:productID "MLB52363875" ;
+    cod:productID "MLB58135540" ;
+    cod:productID "MLB63066926" ;
+    cod:productID "MLB45750666" ;
+    cod:productID "MLB26948000" ;
+    cod:productID "MLB64291458" ;
+    cod:productID "MLB59600312" ;
+    cod:productID "MLB46549512" ;
+    cod:productID "MLB63173812" ;
+    cod:productID "MLB54222494" ;
+    cod:productID "MLB45606768" ;
+    cod:productID "MLB36676730" ;
+    cod:productID "MLB27215577" ;
+    cod:productID "MLB18961777" ;
+    cod:productID "MLB67991660" ;
+    cod:productID "MLB62453439" ;
+    cod:productID "MLB74465457" ;
+    cod:productID "MLB24595121" ;
+    cod:productID "MLB46211464" ;
+    cod:productID "MLB21670779" ;
+    cod:productID "MLB21622051" ;
+    cod:productID "MLB69123998" ;
+    cod:productID "MLB44560303" ;
+]
+.
+cod:WithAltitudeHold a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB60175991" ;
+    cod:productID "MLB64873946" ;
+    cod:productID "MLB73398888" ;
+    cod:productID "MLB39037455" ;
+    cod:productID "MLB49392055" ;
+    cod:productID "MLB63095059" ;
+    cod:productID "MLB45932930" ;
+    cod:productID "MLB14117226" ;
+    cod:productID "MLB67792140" ;
+    cod:productID "MLB27601229" ;
+    cod:productID "MLB15342277" ;
+    cod:productID "MLB73907333" ;
+    cod:productID "MLB62832391" ;
+    cod:productID "MLB25200254" ;
+    cod:productID "MLB21410064" ;
+    cod:productID "MLB47417815" ;
+    cod:productID "MLB77398006" ;
+    cod:productID "MLB72653481" ;
+    cod:productID "MLB77695521" ;
+    cod:productID "MLB75943589" ;
+    cod:productID "MLB44253748" ;
+    cod:productID "MLB54026272" ;
+    cod:productID "MLB65739407" ;
+    cod:productID "MLB46477414" ;
+    cod:productID "MLB63473427" ;
+    cod:productID "MLB79359313" ;
+    cod:productID "MLB16251972" ;
+    cod:productID "MLB16251971" ;
+    cod:productID "MLB65113725" ;
+    cod:productID "MLB66994186" ;
+    cod:productID "MLB14274721" ;
+    cod:productID "MLB36476452" ;
+    cod:productID "MLB59678493" ;
+    cod:productID "MLB67922170" ;
+    cod:productID "MLB79704251" ;
+    cod:productID "MLB15019138" ;
+    cod:productID "MLB48815149" ;
+    cod:productID "MLB26695488" ;
+    cod:productID "MLB27909038" ;
+    cod:productID "MLB64253906" ;
+    cod:productID "MLB35395486" ;
+    cod:productID "MLB18447203" ;
+    cod:productID "MLB38746567" ;
+    cod:productID "MLB14145896" ;
+    cod:productID "MLB17464533" ;
+    cod:productID "MLB17464532" ;
+    cod:productID "MLB19757797" ;
+    cod:productID "MLB17464531" ;
+    cod:productID "MLB58334251" ;
+    cod:productID "MLB62644311" ;
+    cod:productID "MLB66816815" ;
+    cod:productID "MLB68565727" ;
+    cod:productID "MLB68569719" ;
+    cod:productID "MLB62994044" ;
+    cod:productID "MLB75124184" ;
+    cod:productID "MLB67719044" ;
+    cod:productID "MLB18538574" ;
+    cod:productID "MLB47398893" ;
+    cod:productID "MLB68419551" ;
+    cod:productID "MLB61124846" ;
+    cod:productID "MLB59485005" ;
+    cod:productID "MLB46335796" ;
+    cod:productID "MLB65709612" ;
+    cod:productID "MLB68889449" ;
+    cod:productID "MLB77868636" ;
+    cod:productID "MLB63446810" ;
+    cod:productID "MLB59196306" ;
+    cod:productID "MLB52363875" ;
+    cod:productID "MLB58135540" ;
+    cod:productID "MLB63066926" ;
+    cod:productID "MLB45750666" ;
+    cod:productID "MLB26948000" ;
+    cod:productID "MLB64291458" ;
+    cod:productID "MLB59600312" ;
+    cod:productID "MLB25826013" ;
+    cod:productID "MLB46549512" ;
+    cod:productID "MLB63173812" ;
+    cod:productID "MLB54222494" ;
+    cod:productID "MLB35935711" ;
+    cod:productID "MLB45606768" ;
+    cod:productID "MLB18536570" ;
+    cod:productID "MLB36676730" ;
+    cod:productID "MLB27215577" ;
+    cod:productID "MLB18961777" ;
+    cod:productID "MLB67991660" ;
+    cod:productID "MLB62453439" ;
+    cod:productID "MLB69294518" ;
+    cod:productID "MLB15188213" ;
+    cod:productID "MLB24595121" ;
+    cod:productID "MLB46211464" ;
+    cod:productID "MLB21622051" ;
+    cod:productID "MLB69123998" ;
+    cod:productID "MLB44560303" ;
+]
+.
+cod:WithFollowMeFunction a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB60175991" ;
+    cod:productID "MLB64873946" ;
+    cod:productID "MLB73398888" ;
+    cod:productID "MLB39037455" ;
+    cod:productID "MLB45932930" ;
+    cod:productID "MLB14117226" ;
+    cod:productID "MLB27601229" ;
+    cod:productID "MLB73907333" ;
+    cod:productID "MLB62832391" ;
+    cod:productID "MLB47417815" ;
+    cod:productID "MLB72653481" ;
+    cod:productID "MLB65739407" ;
+    cod:productID "MLB16251972" ;
+    cod:productID "MLB16251971" ;
+    cod:productID "MLB65113725" ;
+    cod:productID "MLB66994186" ;
+    cod:productID "MLB36476452" ;
+    cod:productID "MLB59678493" ;
+    cod:productID "MLB67922170" ;
+    cod:productID "MLB26695488" ;
+    cod:productID "MLB27909038" ;
+    cod:productID "MLB64253906" ;
+    cod:productID "MLB35395486" ;
+    cod:productID "MLB18447203" ;
+    cod:productID "MLB17464533" ;
+    cod:productID "MLB17464532" ;
+    cod:productID "MLB19757797" ;
+    cod:productID "MLB17464531" ;
+    cod:productID "MLB69356965" ;
+    cod:productID "MLB58334251" ;
+    cod:productID "MLB62644311" ;
+    cod:productID "MLB66816815" ;
+    cod:productID "MLB68565727" ;
+    cod:productID "MLB62994044" ;
+    cod:productID "MLB75124184" ;
+    cod:productID "MLB59485005" ;
+    cod:productID "MLB14192857" ;
+    cod:productID "MLB68889449" ;
+    cod:productID "MLB63446810" ;
+    cod:productID "MLB59196306" ;
+    cod:productID "MLB52363875" ;
+    cod:productID "MLB58135540" ;
+    cod:productID "MLB63066926" ;
+    cod:productID "MLB45750666" ;
+    cod:productID "MLB26948000" ;
+    cod:productID "MLB64291458" ;
+    cod:productID "MLB25826013" ;
+    cod:productID "MLB18536570" ;
+    cod:productID "MLB27215577" ;
+    cod:productID "MLB67991660" ;
+    cod:productID "MLB62453439" ;
+    cod:productID "MLB69294518" ;
+    cod:productID "MLB24595121" ;
+    cod:productID "MLB46211464" ;
+    cod:productID "MLB21622051" ;
+]
+.
+cod:WithHeadlessMode a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB60175991" ;
+    cod:productID "MLB64873946" ;
+    cod:productID "MLB73398888" ;
+    cod:productID "MLB39037455" ;
+    cod:productID "MLB49392055" ;
+    cod:productID "MLB45932930" ;
+    cod:productID "MLB67792140" ;
+    cod:productID "MLB27601229" ;
+    cod:productID "MLB15342277" ;
+    cod:productID "MLB73907333" ;
+    cod:productID "MLB62832391" ;
+    cod:productID "MLB25200254" ;
+    cod:productID "MLB21410064" ;
+    cod:productID "MLB47417815" ;
+    cod:productID "MLB77398006" ;
+    cod:productID "MLB72653481" ;
+    cod:productID "MLB75943589" ;
+    cod:productID "MLB44253748" ;
+    cod:productID "MLB65739407" ;
+    cod:productID "MLB46477414" ;
+    cod:productID "MLB49445673" ;
+    cod:productID "MLB63473427" ;
+    cod:productID "MLB62282121" ;
+    cod:productID "MLB16251972" ;
+    cod:productID "MLB16251971" ;
+    cod:productID "MLB65113725" ;
+    cod:productID "MLB18576262" ;
+    cod:productID "MLB66994186" ;
+    cod:productID "MLB14274721" ;
+    cod:productID "MLB36476452" ;
+    cod:productID "MLB66746763" ;
+    cod:productID "MLB59678493" ;
+    cod:productID "MLB79704251" ;
+    cod:productID "MLB26695488" ;
+    cod:productID "MLB27909038" ;
+    cod:productID "MLB35395486" ;
+    cod:productID "MLB18447203" ;
+    cod:productID "MLB38746567" ;
+    cod:productID "MLB17464533" ;
+    cod:productID "MLB17464532" ;
+    cod:productID "MLB19757797" ;
+    cod:productID "MLB17464531" ;
+    cod:productID "MLB69356965" ;
+    cod:productID "MLB58334251" ;
+    cod:productID "MLB62644311" ;
+    cod:productID "MLB68565727" ;
+    cod:productID "MLB68569719" ;
+    cod:productID "MLB62994044" ;
+    cod:productID "MLB75124184" ;
+    cod:productID "MLB18538574" ;
+    cod:productID "MLB14110622" ;
+    cod:productID "MLB47398893" ;
+    cod:productID "MLB61124846" ;
+    cod:productID "MLB59485005" ;
+    cod:productID "MLB46335796" ;
+    cod:productID "MLB65709612" ;
+    cod:productID "MLB68889449" ;
+    cod:productID "MLB77868636" ;
+    cod:productID "MLB63446810" ;
+    cod:productID "MLB59196306" ;
+    cod:productID "MLB58135540" ;
+    cod:productID "MLB63066926" ;
+    cod:productID "MLB45750666" ;
+    cod:productID "MLB26948000" ;
+    cod:productID "MLB59600312" ;
+    cod:productID "MLB46549512" ;
+    cod:productID "MLB63173812" ;
+    cod:productID "MLB54222494" ;
+    cod:productID "MLB45606768" ;
+    cod:productID "MLB18536570" ;
+    cod:productID "MLB27215577" ;
+    cod:productID "MLB18961777" ;
+    cod:productID "MLB67991660" ;
+    cod:productID "MLB62453439" ;
+    cod:productID "MLB69294518" ;
+    cod:productID "MLB21706265" ;
+    cod:productID "MLB74465457" ;
+    cod:productID "MLB24595121" ;
+    cod:productID "MLB46211464" ;
+    cod:productID "MLB21622051" ;
+    cod:productID "MLB69123998" ;
+    cod:productID "MLB44560303" ;
+]
+.
+cod:IsFoldable a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB60175991" ;
+    cod:productID "MLB64873946" ;
+    cod:productID "MLB39037455" ;
+    cod:productID "MLB49392055" ;
+    cod:productID "MLB63095059" ;
+    cod:productID "MLB45932930" ;
+    cod:productID "MLB67792140" ;
+    cod:productID "MLB27601229" ;
+    cod:productID "MLB73907333" ;
+    cod:productID "MLB62832391" ;
+    cod:productID "MLB25200254" ;
+    cod:productID "MLB21410064" ;
+    cod:productID "MLB80088100" ;
+    cod:productID "MLB80084173" ;
+    cod:productID "MLB47417815" ;
+    cod:productID "MLB77398006" ;
+    cod:productID "MLB72653481" ;
+    cod:productID "MLB77695521" ;
+    cod:productID "MLB75943589" ;
+    cod:productID "MLB44253748" ;
+    cod:productID "MLB54026272" ;
+    cod:productID "MLB35943496" ;
+    cod:productID "MLB65739407" ;
+    cod:productID "MLB46477414" ;
+    cod:productID "MLB49445673" ;
+    cod:productID "MLB63473427" ;
+    cod:productID "MLB79359313" ;
+    cod:productID "MLB62282121" ;
+    cod:productID "MLB16251972" ;
+    cod:productID "MLB16251971" ;
+    cod:productID "MLB65113725" ;
+    cod:productID "MLB44140112" ;
+    cod:productID "MLB37242631" ;
+    cod:productID "MLB66994186" ;
+    cod:productID "MLB39013510" ;
+    cod:productID "MLB36476452" ;
+    cod:productID "MLB66746763" ;
+    cod:productID "MLB59678493" ;
+    cod:productID "MLB79704251" ;
+    cod:productID "MLB48815149" ;
+    cod:productID "MLB26695488" ;
+    cod:productID "MLB27909038" ;
+    cod:productID "MLB35395486" ;
+    cod:productID "MLB18447203" ;
+    cod:productID "MLB38746567" ;
+    cod:productID "MLB21910156" ;
+    cod:productID "MLB17464533" ;
+    cod:productID "MLB17464532" ;
+    cod:productID "MLB44236055" ;
+    cod:productID "MLB19757797" ;
+    cod:productID "MLB17464531" ;
+    cod:productID "MLB69356965" ;
+    cod:productID "MLB58334251" ;
+    cod:productID "MLB40552227" ;
+    cod:productID "MLB62644311" ;
+    cod:productID "MLB68565727" ;
+    cod:productID "MLB68569719" ;
+    cod:productID "MLB25731014" ;
+    cod:productID "MLB62994044" ;
+    cod:productID "MLB75124184" ;
+    cod:productID "MLB27585708" ;
+    cod:productID "MLB25712749" ;
+    cod:productID "MLB18538574" ;
+    cod:productID "MLB47398893" ;
+    cod:productID "MLB25730621" ;
+    cod:productID "MLB61437685" ;
+    cod:productID "MLB68419551" ;
+    cod:productID "MLB61124846" ;
+    cod:productID "MLB59485005" ;
+    cod:productID "MLB22445529" ;
+    cod:productID "MLB62727549" ;
+    cod:productID "MLB46442939" ;
+    cod:productID "MLB44248659" ;
+    cod:productID "MLB46335796" ;
+    cod:productID "MLB60140427" ;
+    cod:productID "MLB68889449" ;
+    cod:productID "MLB77868636" ;
+    cod:productID "MLB63446810" ;
+    cod:productID "MLB59196306" ;
+    cod:productID "MLB52363875" ;
+    cod:productID "MLB58135540" ;
+    cod:productID "MLB63066926" ;
+    cod:productID "MLB45750666" ;
+    cod:productID "MLB23232436" ;
+    cod:productID "MLB66428058" ;
+    cod:productID "MLB26948000" ;
+    cod:productID "MLB25826014" ;
+    cod:productID "MLB65151290" ;
+    cod:productID "MLB59600312" ;
+    cod:productID "MLB25826013" ;
+    cod:productID "MLB62087280" ;
+    cod:productID "MLB46549512" ;
+    cod:productID "MLB63173812" ;
+    cod:productID "MLB54222494" ;
+    cod:productID "MLB35935711" ;
+    cod:productID "MLB45606768" ;
+    cod:productID "MLB18536570" ;
+    cod:productID "MLB27215577" ;
+    cod:productID "MLB18961777" ;
+    cod:productID "MLB67991660" ;
+    cod:productID "MLB62453439" ;
+    cod:productID "MLB69294518" ;
+    cod:productID "MLB21706265" ;
+    cod:productID "MLB74144987" ;
+    cod:productID "MLB74465457" ;
+    cod:productID "MLB24595121" ;
+    cod:productID "MLB46211464" ;
+    cod:productID "MLB66455735" ;
+    cod:productID "MLB21670779" ;
+    cod:productID "MLB21622051" ;
+    cod:productID "MLB69123998" ;
+    cod:productID "MLB44560303" ;
+]
+.
+cod:IsSmartphoneControlled a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB60175991" ;
+    cod:productID "MLB64873946" ;
+    cod:productID "MLB73398888" ;
+    cod:productID "MLB39037455" ;
+    cod:productID "MLB49392055" ;
+    cod:productID "MLB45932930" ;
+    cod:productID "MLB14117226" ;
+    cod:productID "MLB27601229" ;
+    cod:productID "MLB73907333" ;
+    cod:productID "MLB25200254" ;
+    cod:productID "MLB21410064" ;
+    cod:productID "MLB47417815" ;
+    cod:productID "MLB77398006" ;
+    cod:productID "MLB72653481" ;
+    cod:productID "MLB77695521" ;
+    cod:productID "MLB75943589" ;
+    cod:productID "MLB44253748" ;
+    cod:productID "MLB65739407" ;
+    cod:productID "MLB46477414" ;
+    cod:productID "MLB63473427" ;
+    cod:productID "MLB79359313" ;
+    cod:productID "MLB65113725" ;
+    cod:productID "MLB66994186" ;
+    cod:productID "MLB39013510" ;
+    cod:productID "MLB36476452" ;
+    cod:productID "MLB59678493" ;
+    cod:productID "MLB79704251" ;
+    cod:productID "MLB26695488" ;
+    cod:productID "MLB27909038" ;
+    cod:productID "MLB35395486" ;
+    cod:productID "MLB18447203" ;
+    cod:productID "MLB38746567" ;
+    cod:productID "MLB17464533" ;
+    cod:productID "MLB17464532" ;
+    cod:productID "MLB19757797" ;
+    cod:productID "MLB17464531" ;
+    cod:productID "MLB58334251" ;
+    cod:productID "MLB40552227" ;
+    cod:productID "MLB68565727" ;
+    cod:productID "MLB62994044" ;
+    cod:productID "MLB75124184" ;
+    cod:productID "MLB18538574" ;
+    cod:productID "MLB47398893" ;
+    cod:productID "MLB61124846" ;
+    cod:productID "MLB59485005" ;
+    cod:productID "MLB62727549" ;
+    cod:productID "MLB68889449" ;
+    cod:productID "MLB77868636" ;
+    cod:productID "MLB63446810" ;
+    cod:productID "MLB59196306" ;
+    cod:productID "MLB52363875" ;
+    cod:productID "MLB58135540" ;
+    cod:productID "MLB63066926" ;
+    cod:productID "MLB45750666" ;
+    cod:productID "MLB26948000" ;
+    cod:productID "MLB59600312" ;
+    cod:productID "MLB46549512" ;
+    cod:productID "MLB63173812" ;
+    cod:productID "MLB54222494" ;
+    cod:productID "MLB45606768" ;
+    cod:productID "MLB27215577" ;
+    cod:productID "MLB18961777" ;
+    cod:productID "MLB62453439" ;
+    cod:productID "MLB69294518" ;
+    cod:productID "MLB21706265" ;
+    cod:productID "MLB24595121" ;
+    cod:productID "MLB46211464" ;
+    cod:productID "MLB21622051" ;
+    cod:productID "MLB69123998" ;
+    cod:productID "MLB44560303" ;
+]
+.
+cod:Gtin a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB28737634" ;
+    cod:productID "MLB64873946" ;
+    cod:productID "MLB28899225" ;
+    cod:productID "MLB39037455" ;
+    cod:productID "MLB49392055" ;
+    cod:productID "MLB63095059" ;
+    cod:productID "MLB45932930" ;
+    cod:productID "MLB67792140" ;
+    cod:productID "MLB48928849" ;
+    cod:productID "MLB73907333" ;
+    cod:productID "MLB49102126" ;
+    cod:productID "MLB62832391" ;
+    cod:productID "MLB25200254" ;
+    cod:productID "MLB21410064" ;
+    cod:productID "MLB80088100" ;
+    cod:productID "MLB80084173" ;
+    cod:productID "MLB28489315" ;
+    cod:productID "MLB47417815" ;
+    cod:productID "MLB21519189" ;
+    cod:productID "MLB65197619" ;
+    cod:productID "MLB28611118" ;
+    cod:productID "MLB21615115" ;
+    cod:productID "MLB77398006" ;
+    cod:productID "MLB72653481" ;
+    cod:productID "MLB77695521" ;
+    cod:productID "MLB75943589" ;
+    cod:productID "MLB44253748" ;
+    cod:productID "MLB15146875" ;
+    cod:productID "MLB54026272" ;
+    cod:productID "MLB35943496" ;
+    cod:productID "MLB15543905" ;
+    cod:productID "MLB65739407" ;
+    cod:productID "MLB46477414" ;
+    cod:productID "MLB49445673" ;
+    cod:productID "MLB63473427" ;
+    cod:productID "MLB79359313" ;
+    cod:productID "MLB62282121" ;
+    cod:productID "MLB15543906" ;
+    cod:productID "MLB16251972" ;
+    cod:productID "MLB75095941" ;
+    cod:productID "MLB36798639" ;
+    cod:productID "MLB55613358" ;
+    cod:productID "MLB65113725" ;
+    cod:productID "MLB18576262" ;
+    cod:productID "MLB44140112" ;
+    cod:productID "MLB37242631" ;
+    cod:productID "MLB39013510" ;
+    cod:productID "MLB36476452" ;
+    cod:productID "MLB53466811" ;
+    cod:productID "MLB67922170" ;
+    cod:productID "MLB79704251" ;
+    cod:productID "MLB15019138" ;
+    cod:productID "MLB35278054" ;
+    cod:productID "MLB48815149" ;
+    cod:productID "MLB64253906" ;
+    cod:productID "MLB35395486" ;
+    cod:productID "MLB13078271" ;
+    cod:productID "MLB38746567" ;
+    cod:productID "MLB29422098" ;
+    cod:productID "MLB14145896" ;
+    cod:productID "MLB15549121" ;
+    cod:productID "MLB21910156" ;
+    cod:productID "MLB17464533" ;
+    cod:productID "MLB44236055" ;
+    cod:productID "MLB67824330" ;
+    cod:productID "MLB17464531" ;
+    cod:productID "MLB21019687" ;
+    cod:productID "MLB69356965" ;
+    cod:productID "MLB58334251" ;
+    cod:productID "MLB40552227" ;
+    cod:productID "MLB62644311" ;
+    cod:productID "MLB66816815" ;
+    cod:productID "MLB68565727" ;
+    cod:productID "MLB68569719" ;
+    cod:productID "MLB25731014" ;
+    cod:productID "MLB35990108" ;
+    cod:productID "MLB75124184" ;
+    cod:productID "MLB27585708" ;
+    cod:productID "MLB25712749" ;
+    cod:productID "MLB65435150" ;
+    cod:productID "MLB14110622" ;
+    cod:productID "MLB47398893" ;
+    cod:productID "MLB25730621" ;
+    cod:productID "MLB22445529" ;
+    cod:productID "MLB36233737" ;
+    cod:productID "MLB62727549" ;
+    cod:productID "MLB46442939" ;
+    cod:productID "MLB72197410" ;
+    cod:productID "MLB29000071" ;
+    cod:productID "MLB49726594" ;
+    cod:productID "MLB44248659" ;
+    cod:productID "MLB46335796" ;
+    cod:productID "MLB65709612" ;
+    cod:productID "MLB68889449" ;
+    cod:productID "MLB77868636" ;
+    cod:productID "MLB77407830" ;
+    cod:productID "MLB77416743" ;
+    cod:productID "MLB42139264" ;
+    cod:productID "MLB59196306" ;
+    cod:productID "MLB52363875" ;
+    cod:productID "MLB58135540" ;
+    cod:productID "MLB63066926" ;
+    cod:productID "MLB45750666" ;
+    cod:productID "MLB23232436" ;
+    cod:productID "MLB66428058" ;
+    cod:productID "MLB79392346" ;
+    cod:productID "MLB25826014" ;
+    cod:productID "MLB65151290" ;
+    cod:productID "MLB64291458" ;
+    cod:productID "MLB15016678" ;
+    cod:productID "MLB25826013" ;
+    cod:productID "MLB63726927" ;
+    cod:productID "MLB43976701" ;
+    cod:productID "MLB62087280" ;
+    cod:productID "MLB46549512" ;
+    cod:productID "MLB63173812" ;
+    cod:productID "MLB54222494" ;
+    cod:productID "MLB35935711" ;
+    cod:productID "MLB45606768" ;
+    cod:productID "MLB36676730" ;
+    cod:productID "MLB52945155" ;
+    cod:productID "MLB68703086" ;
+    cod:productID "MLB27215577" ;
+    cod:productID "MLB42519315" ;
+    cod:productID "MLB68336842" ;
+    cod:productID "MLB28705996" ;
+    cod:productID "MLB27982215" ;
+    cod:productID "MLB67991660" ;
+    cod:productID "MLB62453439" ;
+    cod:productID "MLB24691214" ;
+    cod:productID "MLB66446837" ;
+    cod:productID "MLB69294518" ;
+    cod:productID "MLB21706265" ;
+    cod:productID "MLB44459674" ;
+    cod:productID "MLB74144987" ;
+    cod:productID "MLB67635253" ;
+    cod:productID "MLB74465457" ;
+    cod:productID "MLB34923322" ;
+    cod:productID "MLB36232987" ;
+    cod:productID "MLB46211464" ;
+    cod:productID "MLB21670779" ;
+    cod:productID "MLB21622051" ;
+    cod:productID "MLB69123998" ;
+    cod:productID "MLB44560303" ;
+]
+.
+cod:Color a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB64873946" ;
+    cod:productID "MLB73398888" ;
+    cod:productID "MLB28899225" ;
+    cod:productID "MLB39037455" ;
+    cod:productID "MLB49392055" ;
+    cod:productID "MLB63095059" ;
+    cod:productID "MLB45932930" ;
+    cod:productID "MLB14117226" ;
+    cod:productID "MLB67792140" ;
+    cod:productID "MLB48928849" ;
+    cod:productID "MLB27601229" ;
+    cod:productID "MLB15342277" ;
+    cod:productID "MLB73907333" ;
+    cod:productID "MLB49102126" ;
+    cod:productID "MLB62832391" ;
+    cod:productID "MLB21410064" ;
+    cod:productID "MLB80088100" ;
+    cod:productID "MLB80084173" ;
+    cod:productID "MLB28489315" ;
+    cod:productID "MLB47417815" ;
+    cod:productID "MLB21519189" ;
+    cod:productID "MLB65197619" ;
+    cod:productID "MLB28611118" ;
+    cod:productID "MLB21615115" ;
+    cod:productID "MLB77398006" ;
+    cod:productID "MLB72653481" ;
+    cod:productID "MLB75943589" ;
+    cod:productID "MLB44253748" ;
+    cod:productID "MLB15146875" ;
+    cod:productID "MLB54026272" ;
+    cod:productID "MLB57522242" ;
+    cod:productID "MLB35943496" ;
+    cod:productID "MLB15543905" ;
+    cod:productID "MLB65739407" ;
+    cod:productID "MLB46477414" ;
+    cod:productID "MLB49445673" ;
+    cod:productID "MLB63473427" ;
+    cod:productID "MLB79359313" ;
+    cod:productID "MLB62282121" ;
+    cod:productID "MLB15543906" ;
+    cod:productID "MLB16251972" ;
+    cod:productID "MLB16251971" ;
+    cod:productID "MLB75095941" ;
+    cod:productID "MLB36798639" ;
+    cod:productID "MLB55613358" ;
+    cod:productID "MLB65113725" ;
+    cod:productID "MLB18576262" ;
+    cod:productID "MLB44140112" ;
+    cod:productID "MLB37242631" ;
+    cod:productID "MLB14274721" ;
+    cod:productID "MLB39013510" ;
+    cod:productID "MLB36476452" ;
+    cod:productID "MLB53466811" ;
+    cod:productID "MLB66746763" ;
+    cod:productID "MLB59678493" ;
+    cod:productID "MLB67922170" ;
+    cod:productID "MLB79704251" ;
+    cod:productID "MLB15019138" ;
+    cod:productID "MLB35278054" ;
+    cod:productID "MLB48815149" ;
+    cod:productID "MLB26695488" ;
+    cod:productID "MLB81093777" ;
+    cod:productID "MLB27909038" ;
+    cod:productID "MLB64253906" ;
+    cod:productID "MLB35395486" ;
+    cod:productID "MLB18447203" ;
+    cod:productID "MLB38746567" ;
+    cod:productID "MLB14145896" ;
+    cod:productID "MLB15549121" ;
+    cod:productID "MLB21910156" ;
+    cod:productID "MLB17464533" ;
+    cod:productID "MLB17464532" ;
+    cod:productID "MLB44236055" ;
+    cod:productID "MLB19757797" ;
+    cod:productID "MLB67824330" ;
+    cod:productID "MLB17464531" ;
+    cod:productID "MLB21019687" ;
+    cod:productID "MLB58334251" ;
+    cod:productID "MLB40552227" ;
+    cod:productID "MLB62644311" ;
+    cod:productID "MLB66816815" ;
+    cod:productID "MLB68565727" ;
+    cod:productID "MLB68569719" ;
+    cod:productID "MLB25731014" ;
+    cod:productID "MLB35990108" ;
+    cod:productID "MLB62994044" ;
+    cod:productID "MLB27585708" ;
+    cod:productID "MLB81093776" ;
+    cod:productID "MLB25712749" ;
+    cod:productID "MLB18538574" ;
+    cod:productID "MLB65435150" ;
+    cod:productID "MLB14110622" ;
+    cod:productID "MLB47398893" ;
+    cod:productID "MLB25730621" ;
+    cod:productID "MLB61437685" ;
+    cod:productID "MLB68419551" ;
+    cod:productID "MLB61124846" ;
+    cod:productID "MLB59485005" ;
+    cod:productID "MLB22445529" ;
+    cod:productID "MLB62727549" ;
+    cod:productID "MLB46442939" ;
+    cod:productID "MLB29000071" ;
+    cod:productID "MLB44248659" ;
+    cod:productID "MLB46335796" ;
+    cod:productID "MLB14192857" ;
+    cod:productID "MLB65709612" ;
+    cod:productID "MLB60140427" ;
+    cod:productID "MLB68889449" ;
+    cod:productID "MLB77868636" ;
+    cod:productID "MLB63446810" ;
+    cod:productID "MLB77407830" ;
+    cod:productID "MLB77416743" ;
+    cod:productID "MLB42139264" ;
+    cod:productID "MLB59196306" ;
+    cod:productID "MLB52363875" ;
+    cod:productID "MLB58135540" ;
+    cod:productID "MLB63066926" ;
+    cod:productID "MLB45750666" ;
+    cod:productID "MLB23232436" ;
+    cod:productID "MLB66428058" ;
+    cod:productID "MLB79392346" ;
+    cod:productID "MLB26948000" ;
+    cod:productID "MLB25826014" ;
+    cod:productID "MLB65151290" ;
+    cod:productID "MLB64291458" ;
+    cod:productID "MLB59600312" ;
+    cod:productID "MLB15016678" ;
+    cod:productID "MLB25826013" ;
+    cod:productID "MLB62087280" ;
+    cod:productID "MLB46549512" ;
+    cod:productID "MLB63173812" ;
+    cod:productID "MLB54222494" ;
+    cod:productID "MLB35935711" ;
+    cod:productID "MLB45606768" ;
+    cod:productID "MLB18536570" ;
+    cod:productID "MLB36676730" ;
+    cod:productID "MLB68703086" ;
+    cod:productID "MLB27215577" ;
+    cod:productID "MLB42519315" ;
+    cod:productID "MLB68336842" ;
+    cod:productID "MLB18961777" ;
+    cod:productID "MLB28705996" ;
+    cod:productID "MLB27982215" ;
+    cod:productID "MLB67991660" ;
+    cod:productID "MLB62453439" ;
+    cod:productID "MLB24691214" ;
+    cod:productID "MLB66446837" ;
+    cod:productID "MLB69294518" ;
+    cod:productID "MLB21706265" ;
+    cod:productID "MLB44459674" ;
+    cod:productID "MLB74144987" ;
+    cod:productID "MLB67635253" ;
+    cod:productID "MLB74465457" ;
+    cod:productID "MLB34923322" ;
+    cod:productID "MLB15188213" ;
+    cod:productID "MLB46211464" ;
+    cod:productID "MLB66455735" ;
+    cod:productID "MLB21670779" ;
+    cod:productID "MLB21622051" ;
+    cod:productID "MLB69123998" ;
+    cod:productID "MLB44560303" ;
+]
+.
+cod:BatteriesNumberIncluded a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB64873946" ;
+    cod:productID "MLB73398888" ;
+    cod:productID "MLB63095059" ;
+    cod:productID "MLB45932930" ;
+    cod:productID "MLB14117226" ;
+    cod:productID "MLB67792140" ;
+    cod:productID "MLB48928849" ;
+    cod:productID "MLB27601229" ;
+    cod:productID "MLB15342277" ;
+    cod:productID "MLB73907333" ;
+    cod:productID "MLB62832391" ;
+    cod:productID "MLB21410064" ;
+    cod:productID "MLB80088100" ;
+    cod:productID "MLB80084173" ;
+    cod:productID "MLB28489315" ;
+    cod:productID "MLB65197619" ;
+    cod:productID "MLB28611118" ;
+    cod:productID "MLB77398006" ;
+    cod:productID "MLB72653481" ;
+    cod:productID "MLB44253748" ;
+    cod:productID "MLB15146875" ;
+    cod:productID "MLB54026272" ;
+    cod:productID "MLB35943496" ;
+    cod:productID "MLB15543905" ;
+    cod:productID "MLB49445673" ;
+    cod:productID "MLB63473427" ;
+    cod:productID "MLB79359313" ;
+    cod:productID "MLB62282121" ;
+    cod:productID "MLB15543906" ;
+    cod:productID "MLB16251972" ;
+    cod:productID "MLB16251971" ;
+    cod:productID "MLB75095941" ;
+    cod:productID "MLB65113725" ;
+    cod:productID "MLB18576262" ;
+    cod:productID "MLB39013510" ;
+    cod:productID "MLB36476452" ;
+    cod:productID "MLB67922170" ;
+    cod:productID "MLB15019138" ;
+    cod:productID "MLB48815149" ;
+    cod:productID "MLB26695488" ;
+    cod:productID "MLB81093777" ;
+    cod:productID "MLB27909038" ;
+    cod:productID "MLB64253906" ;
+    cod:productID "MLB35395486" ;
+    cod:productID "MLB38746567" ;
+    cod:productID "MLB14145896" ;
+    cod:productID "MLB15549121" ;
+    cod:productID "MLB21910156" ;
+    cod:productID "MLB17464533" ;
+    cod:productID "MLB17464532" ;
+    cod:productID "MLB19757797" ;
+    cod:productID "MLB67824330" ;
+    cod:productID "MLB17464531" ;
+    cod:productID "MLB69356965" ;
+    cod:productID "MLB58334251" ;
+    cod:productID "MLB40552227" ;
+    cod:productID "MLB62644311" ;
+    cod:productID "MLB66816815" ;
+    cod:productID "MLB68565727" ;
+    cod:productID "MLB68569719" ;
+    cod:productID "MLB25731014" ;
+    cod:productID "MLB62994044" ;
+    cod:productID "MLB75124184" ;
+    cod:productID "MLB81093776" ;
+    cod:productID "MLB25712749" ;
+    cod:productID "MLB18538574" ;
+    cod:productID "MLB14110622" ;
+    cod:productID "MLB47398893" ;
+    cod:productID "MLB25730621" ;
+    cod:productID "MLB68419551" ;
+    cod:productID "MLB61124846" ;
+    cod:productID "MLB22445529" ;
+    cod:productID "MLB36233737" ;
+    cod:productID "MLB29000071" ;
+    cod:productID "MLB44248659" ;
+    cod:productID "MLB46335796" ;
+    cod:productID "MLB14192857" ;
+    cod:productID "MLB60140427" ;
+    cod:productID "MLB77868636" ;
+    cod:productID "MLB63446810" ;
+    cod:productID "MLB77407830" ;
+    cod:productID "MLB77416743" ;
+    cod:productID "MLB59196306" ;
+    cod:productID "MLB52363875" ;
+    cod:productID "MLB58135540" ;
+    cod:productID "MLB63066926" ;
+    cod:productID "MLB45750666" ;
+    cod:productID "MLB79392346" ;
+    cod:productID "MLB26948000" ;
+    cod:productID "MLB25826014" ;
+    cod:productID "MLB64291458" ;
+    cod:productID "MLB59600312" ;
+    cod:productID "MLB15016678" ;
+    cod:productID "MLB25826013" ;
+    cod:productID "MLB46549512" ;
+    cod:productID "MLB63173812" ;
+    cod:productID "MLB54222494" ;
+    cod:productID "MLB35935711" ;
+    cod:productID "MLB45606768" ;
+    cod:productID "MLB18536570" ;
+    cod:productID "MLB36676730" ;
+    cod:productID "MLB27215577" ;
+    cod:productID "MLB42519315" ;
+    cod:productID "MLB68336842" ;
+    cod:productID "MLB27982215" ;
+    cod:productID "MLB67991660" ;
+    cod:productID "MLB62453439" ;
+    cod:productID "MLB24691214" ;
+    cod:productID "MLB66446837" ;
+    cod:productID "MLB69294518" ;
+    cod:productID "MLB21706265" ;
+    cod:productID "MLB67635253" ;
+    cod:productID "MLB74465457" ;
+    cod:productID "MLB34923322" ;
+    cod:productID "MLB36232987" ;
+    cod:productID "MLB66455735" ;
+    cod:productID "MLB21670779" ;
+    cod:productID "MLB21622051" ;
+    cod:productID "MLB69123998" ;
+]
+.
+cod:MaxCameraResolution a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB64873946" ;
+    cod:productID "MLB73398888" ;
+    cod:productID "MLB63095059" ;
+    cod:productID "MLB45932930" ;
+    cod:productID "MLB67792140" ;
+    cod:productID "MLB48928849" ;
+    cod:productID "MLB27601229" ;
+    cod:productID "MLB73907333" ;
+    cod:productID "MLB62832391" ;
+    cod:productID "MLB21410064" ;
+    cod:productID "MLB28489315" ;
+    cod:productID "MLB47417815" ;
+    cod:productID "MLB65197619" ;
+    cod:productID "MLB28611118" ;
+    cod:productID "MLB77398006" ;
+    cod:productID "MLB72653481" ;
+    cod:productID "MLB75943589" ;
+    cod:productID "MLB44253748" ;
+    cod:productID "MLB15146875" ;
+    cod:productID "MLB35943496" ;
+    cod:productID "MLB15543905" ;
+    cod:productID "MLB65739407" ;
+    cod:productID "MLB46477414" ;
+    cod:productID "MLB63473427" ;
+    cod:productID "MLB79359313" ;
+    cod:productID "MLB15543906" ;
+    cod:productID "MLB16251972" ;
+    cod:productID "MLB16251971" ;
+    cod:productID "MLB75095941" ;
+    cod:productID "MLB65113725" ;
+    cod:productID "MLB14274721" ;
+    cod:productID "MLB39013510" ;
+    cod:productID "MLB36476452" ;
+    cod:productID "MLB53466811" ;
+    cod:productID "MLB66746763" ;
+    cod:productID "MLB59678493" ;
+    cod:productID "MLB67922170" ;
+    cod:productID "MLB79704251" ;
+    cod:productID "MLB15019138" ;
+    cod:productID "MLB81093777" ;
+    cod:productID "MLB27909038" ;
+    cod:productID "MLB64253906" ;
+    cod:productID "MLB35395486" ;
+    cod:productID "MLB18447203" ;
+    cod:productID "MLB14145896" ;
+    cod:productID "MLB21910156" ;
+    cod:productID "MLB17464533" ;
+    cod:productID "MLB17464532" ;
+    cod:productID "MLB44236055" ;
+    cod:productID "MLB19757797" ;
+    cod:productID "MLB67824330" ;
+    cod:productID "MLB17464531" ;
+    cod:productID "MLB58334251" ;
+    cod:productID "MLB40552227" ;
+    cod:productID "MLB62644311" ;
+    cod:productID "MLB66816815" ;
+    cod:productID "MLB68565727" ;
+    cod:productID "MLB25731014" ;
+    cod:productID "MLB62994044" ;
+    cod:productID "MLB81093776" ;
+    cod:productID "MLB25712749" ;
+    cod:productID "MLB18538574" ;
+    cod:productID "MLB14110622" ;
+    cod:productID "MLB68419551" ;
+    cod:productID "MLB59485005" ;
+    cod:productID "MLB22445529" ;
+    cod:productID "MLB62727549" ;
+    cod:productID "MLB44248659" ;
+    cod:productID "MLB14192857" ;
+    cod:productID "MLB65709612" ;
+    cod:productID "MLB60140427" ;
+    cod:productID "MLB68889449" ;
+    cod:productID "MLB77868636" ;
+    cod:productID "MLB63446810" ;
+    cod:productID "MLB77407830" ;
+    cod:productID "MLB77416743" ;
+    cod:productID "MLB59196306" ;
+    cod:productID "MLB52363875" ;
+    cod:productID "MLB58135540" ;
+    cod:productID "MLB63066926" ;
+    cod:productID "MLB79392346" ;
+    cod:productID "MLB26948000" ;
+    cod:productID "MLB25826014" ;
+    cod:productID "MLB65151290" ;
+    cod:productID "MLB64291458" ;
+    cod:productID "MLB59600312" ;
+    cod:productID "MLB25826013" ;
+    cod:productID "MLB46549512" ;
+    cod:productID "MLB63173812" ;
+    cod:productID "MLB54222494" ;
+    cod:productID "MLB35935711" ;
+    cod:productID "MLB45606768" ;
+    cod:productID "MLB18536570" ;
+    cod:productID "MLB68703086" ;
+    cod:productID "MLB27215577" ;
+    cod:productID "MLB42519315" ;
+    cod:productID "MLB68336842" ;
+    cod:productID "MLB18961777" ;
+    cod:productID "MLB67991660" ;
+    cod:productID "MLB62453439" ;
+    cod:productID "MLB24691214" ;
+    cod:productID "MLB66446837" ;
+    cod:productID "MLB69294518" ;
+    cod:productID "MLB21706265" ;
+    cod:productID "MLB44459674" ;
+    cod:productID "MLB34923322" ;
+    cod:productID "MLB36232987" ;
+    cod:productID "MLB46211464" ;
+    cod:productID "MLB66455735" ;
+    cod:productID "MLB21670779" ;
+    cod:productID "MLB21622051" ;
+    cod:productID "MLB69123998" ;
+    cod:productID "MLB44560303" ;
+]
+.
+cod:MainColor a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB64873946" ;
+    cod:productID "MLB73398888" ;
+    cod:productID "MLB39037455" ;
+    cod:productID "MLB49392055" ;
+    cod:productID "MLB63095059" ;
+    cod:productID "MLB45932930" ;
+    cod:productID "MLB14117226" ;
+    cod:productID "MLB67792140" ;
+    cod:productID "MLB48928849" ;
+    cod:productID "MLB27601229" ;
+    cod:productID "MLB15342277" ;
+    cod:productID "MLB73907333" ;
+    cod:productID "MLB49102126" ;
+    cod:productID "MLB62832391" ;
+    cod:productID "MLB21410064" ;
+    cod:productID "MLB80088100" ;
+    cod:productID "MLB80084173" ;
+    cod:productID "MLB28489315" ;
+    cod:productID "MLB47417815" ;
+    cod:productID "MLB21519189" ;
+    cod:productID "MLB65197619" ;
+    cod:productID "MLB28611118" ;
+    cod:productID "MLB21615115" ;
+    cod:productID "MLB77398006" ;
+    cod:productID "MLB72653481" ;
+    cod:productID "MLB75943589" ;
+    cod:productID "MLB44253748" ;
+    cod:productID "MLB15146875" ;
+    cod:productID "MLB54026272" ;
+    cod:productID "MLB15543905" ;
+    cod:productID "MLB65739407" ;
+    cod:productID "MLB46477414" ;
+    cod:productID "MLB49445673" ;
+    cod:productID "MLB79359313" ;
+    cod:productID "MLB62282121" ;
+    cod:productID "MLB15543906" ;
+    cod:productID "MLB16251972" ;
+    cod:productID "MLB16251971" ;
+    cod:productID "MLB75095941" ;
+    cod:productID "MLB36798639" ;
+    cod:productID "MLB65113725" ;
+    cod:productID "MLB18576262" ;
+    cod:productID "MLB14274721" ;
+    cod:productID "MLB39013510" ;
+    cod:productID "MLB36476452" ;
+    cod:productID "MLB53466811" ;
+    cod:productID "MLB66746763" ;
+    cod:productID "MLB59678493" ;
+    cod:productID "MLB67922170" ;
+    cod:productID "MLB79704251" ;
+    cod:productID "MLB15019138" ;
+    cod:productID "MLB35278054" ;
+    cod:productID "MLB48815149" ;
+    cod:productID "MLB26695488" ;
+    cod:productID "MLB81093777" ;
+    cod:productID "MLB27909038" ;
+    cod:productID "MLB64253906" ;
+    cod:productID "MLB35395486" ;
+    cod:productID "MLB18447203" ;
+    cod:productID "MLB14145896" ;
+    cod:productID "MLB15549121" ;
+    cod:productID "MLB21910156" ;
+    cod:productID "MLB17464533" ;
+    cod:productID "MLB17464532" ;
+    cod:productID "MLB44236055" ;
+    cod:productID "MLB19757797" ;
+    cod:productID "MLB67824330" ;
+    cod:productID "MLB17464531" ;
+    cod:productID "MLB21019687" ;
+    cod:productID "MLB58334251" ;
+    cod:productID "MLB40552227" ;
+    cod:productID "MLB62644311" ;
+    cod:productID "MLB66816815" ;
+    cod:productID "MLB68565727" ;
+    cod:productID "MLB68569719" ;
+    cod:productID "MLB25731014" ;
+    cod:productID "MLB35990108" ;
+    cod:productID "MLB62994044" ;
+    cod:productID "MLB81093776" ;
+    cod:productID "MLB25712749" ;
+    cod:productID "MLB18538574" ;
+    cod:productID "MLB65435150" ;
+    cod:productID "MLB14110622" ;
+    cod:productID "MLB47398893" ;
+    cod:productID "MLB25730621" ;
+    cod:productID "MLB68419551" ;
+    cod:productID "MLB61124846" ;
+    cod:productID "MLB59485005" ;
+    cod:productID "MLB22445529" ;
+    cod:productID "MLB62727549" ;
+    cod:productID "MLB46442939" ;
+    cod:productID "MLB29000071" ;
+    cod:productID "MLB44248659" ;
+    cod:productID "MLB46335796" ;
+    cod:productID "MLB14192857" ;
+    cod:productID "MLB65709612" ;
+    cod:productID "MLB60140427" ;
+    cod:productID "MLB68889449" ;
+    cod:productID "MLB77868636" ;
+    cod:productID "MLB63446810" ;
+    cod:productID "MLB77407830" ;
+    cod:productID "MLB59196306" ;
+    cod:productID "MLB52363875" ;
+    cod:productID "MLB58135540" ;
+    cod:productID "MLB63066926" ;
+    cod:productID "MLB45750666" ;
+    cod:productID "MLB23232436" ;
+    cod:productID "MLB66428058" ;
+    cod:productID "MLB79392346" ;
+    cod:productID "MLB26948000" ;
+    cod:productID "MLB25826014" ;
+    cod:productID "MLB65151290" ;
+    cod:productID "MLB64291458" ;
+    cod:productID "MLB59600312" ;
+    cod:productID "MLB15016678" ;
+    cod:productID "MLB25826013" ;
+    cod:productID "MLB46549512" ;
+    cod:productID "MLB63173812" ;
+    cod:productID "MLB35935711" ;
+    cod:productID "MLB45606768" ;
+    cod:productID "MLB18536570" ;
+    cod:productID "MLB36676730" ;
+    cod:productID "MLB68703086" ;
+    cod:productID "MLB27215577" ;
+    cod:productID "MLB42519315" ;
+    cod:productID "MLB68336842" ;
+    cod:productID "MLB18961777" ;
+    cod:productID "MLB28705996" ;
+    cod:productID "MLB27982215" ;
+    cod:productID "MLB67991660" ;
+    cod:productID "MLB24691214" ;
+    cod:productID "MLB66446837" ;
+    cod:productID "MLB69294518" ;
+    cod:productID "MLB21706265" ;
+    cod:productID "MLB67635253" ;
+    cod:productID "MLB74465457" ;
+    cod:productID "MLB34923322" ;
+    cod:productID "MLB15188213" ;
+    cod:productID "MLB46211464" ;
+    cod:productID "MLB66455735" ;
+    cod:productID "MLB21670779" ;
+    cod:productID "MLB21622051" ;
+    cod:productID "MLB69123998" ;
+]
+.
+cod:OperatingFrequencyWiFi a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB64873946" ;
+    cod:productID "MLB73398888" ;
+    cod:productID "MLB63095059" ;
+    cod:productID "MLB48928849" ;
+    cod:productID "MLB27601229" ;
+    cod:productID "MLB73907333" ;
+    cod:productID "MLB62832391" ;
+    cod:productID "MLB21410064" ;
+    cod:productID "MLB28489315" ;
+    cod:productID "MLB65197619" ;
+    cod:productID "MLB28611118" ;
+    cod:productID "MLB21615115" ;
+    cod:productID "MLB72653481" ;
+    cod:productID "MLB35943496" ;
+    cod:productID "MLB63473427" ;
+    cod:productID "MLB62282121" ;
+    cod:productID "MLB75095941" ;
+    cod:productID "MLB65113725" ;
+    cod:productID "MLB14274721" ;
+    cod:productID "MLB67922170" ;
+    cod:productID "MLB81093777" ;
+    cod:productID "MLB27909038" ;
+    cod:productID "MLB64253906" ;
+    cod:productID "MLB18447203" ;
+    cod:productID "MLB21910156" ;
+    cod:productID "MLB17464533" ;
+    cod:productID "MLB17464532" ;
+    cod:productID "MLB19757797" ;
+    cod:productID "MLB67824330" ;
+    cod:productID "MLB17464531" ;
+    cod:productID "MLB69356965" ;
+    cod:productID "MLB58334251" ;
+    cod:productID "MLB40552227" ;
+    cod:productID "MLB62644311" ;
+    cod:productID "MLB66816815" ;
+    cod:productID "MLB62994044" ;
+    cod:productID "MLB75124184" ;
+    cod:productID "MLB67719044" ;
+    cod:productID "MLB81093776" ;
+    cod:productID "MLB47398893" ;
+    cod:productID "MLB25730621" ;
+    cod:productID "MLB68419551" ;
+    cod:productID "MLB22445529" ;
+    cod:productID "MLB44248659" ;
+    cod:productID "MLB46335796" ;
+    cod:productID "MLB63446810" ;
+    cod:productID "MLB77407830" ;
+    cod:productID "MLB77416743" ;
+    cod:productID "MLB59196306" ;
+    cod:productID "MLB52363875" ;
+    cod:productID "MLB58135540" ;
+    cod:productID "MLB63066926" ;
+    cod:productID "MLB79392346" ;
+    cod:productID "MLB26948000" ;
+    cod:productID "MLB25826014" ;
+    cod:productID "MLB64291458" ;
+    cod:productID "MLB54222494" ;
+    cod:productID "MLB35935711" ;
+    cod:productID "MLB18536570" ;
+    cod:productID "MLB36676730" ;
+    cod:productID "MLB27215577" ;
+    cod:productID "MLB42519315" ;
+    cod:productID "MLB68336842" ;
+    cod:productID "MLB18961777" ;
+    cod:productID "MLB67991660" ;
+    cod:productID "MLB66446837" ;
+    cod:productID "MLB74465457" ;
+    cod:productID "MLB34923322" ;
+    cod:productID "MLB66455735" ;
+    cod:productID "MLB21670779" ;
+    cod:productID "MLB21622051" ;
+]
+.
+cod:WithTouchscreenRemoteControl a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB64873946" ;
+    cod:productID "MLB39037455" ;
+    cod:productID "MLB27601229" ;
+    cod:productID "MLB73907333" ;
+    cod:productID "MLB72653481" ;
+    cod:productID "MLB77695521" ;
+    cod:productID "MLB65113725" ;
+    cod:productID "MLB66994186" ;
+    cod:productID "MLB36476452" ;
+    cod:productID "MLB35395486" ;
+    cod:productID "MLB17464533" ;
+    cod:productID "MLB17464532" ;
+    cod:productID "MLB17464531" ;
+    cod:productID "MLB68565727" ;
+    cod:productID "MLB68569719" ;
+    cod:productID "MLB62994044" ;
+    cod:productID "MLB75124184" ;
+    cod:productID "MLB62727549" ;
+    cod:productID "MLB68889449" ;
+    cod:productID "MLB63446810" ;
+    cod:productID "MLB58135540" ;
+    cod:productID "MLB45750666" ;
+    cod:productID "MLB27215577" ;
+    cod:productID "MLB67991660" ;
+    cod:productID "MLB62453439" ;
+    cod:productID "MLB69294518" ;
+    cod:productID "MLB21706265" ;
+    cod:productID "MLB21622051" ;
+]
+.
+cod:MinRecommendedAge a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB64873946" ;
+    cod:productID "MLB28899225" ;
+    cod:productID "MLB49392055" ;
+    cod:productID "MLB63095059" ;
+    cod:productID "MLB67792140" ;
+    cod:productID "MLB27601229" ;
+    cod:productID "MLB15342277" ;
+    cod:productID "MLB73907333" ;
+    cod:productID "MLB49445673" ;
+    cod:productID "MLB16251972" ;
+    cod:productID "MLB16251971" ;
+    cod:productID "MLB18576262" ;
+    cod:productID "MLB66994186" ;
+    cod:productID "MLB48815149" ;
+    cod:productID "MLB27909038" ;
+    cod:productID "MLB18447203" ;
+    cod:productID "MLB17464533" ;
+    cod:productID "MLB17464532" ;
+    cod:productID "MLB19757797" ;
+    cod:productID "MLB17464531" ;
+    cod:productID "MLB75124184" ;
+    cod:productID "MLB61437685" ;
+    cod:productID "MLB61124846" ;
+    cod:productID "MLB68889449" ;
+    cod:productID "MLB63446810" ;
+    cod:productID "MLB52363875" ;
+    cod:productID "MLB62087280" ;
+    cod:productID "MLB67991660" ;
+    cod:productID "MLB21706265" ;
+    cod:productID "MLB74465457" ;
+    cod:productID "MLB34923322" ;
+    cod:productID "MLB21622051" ;
+]
+.
+cod:MaxSpeed a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB73398888" ;
+    cod:productID "MLB14117226" ;
+    cod:productID "MLB27601229" ;
+    cod:productID "MLB25200254" ;
+    cod:productID "MLB16251972" ;
+    cod:productID "MLB16251971" ;
+    cod:productID "MLB66994186" ;
+    cod:productID "MLB59678493" ;
+    cod:productID "MLB15019138" ;
+    cod:productID "MLB14145896" ;
+    cod:productID "MLB17464533" ;
+    cod:productID "MLB17464532" ;
+    cod:productID "MLB17464531" ;
+    cod:productID "MLB62994044" ;
+    cod:productID "MLB29000071" ;
+    cod:productID "MLB46335796" ;
+    cod:productID "MLB14192857" ;
+    cod:productID "MLB68889449" ;
+    cod:productID "MLB63446810" ;
+    cod:productID "MLB26948000" ;
+    cod:productID "MLB18536570" ;
+    cod:productID "MLB67991660" ;
+    cod:productID "MLB36232987" ;
+    cod:productID "MLB21622051" ;
+]
+.
+cod:AmbientsUse a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB73398888" ;
+    cod:productID "MLB39037455" ;
+    cod:productID "MLB49392055" ;
+    cod:productID "MLB63095059" ;
+    cod:productID "MLB45932930" ;
+    cod:productID "MLB27601229" ;
+    cod:productID "MLB73907333" ;
+    cod:productID "MLB80088100" ;
+    cod:productID "MLB80084173" ;
+    cod:productID "MLB47417815" ;
+    cod:productID "MLB77398006" ;
+    cod:productID "MLB75943589" ;
+    cod:productID "MLB54026272" ;
+    cod:productID "MLB65739407" ;
+    cod:productID "MLB46477414" ;
+    cod:productID "MLB49445673" ;
+    cod:productID "MLB79359313" ;
+    cod:productID "MLB16251972" ;
+    cod:productID "MLB16251971" ;
+    cod:productID "MLB65113725" ;
+    cod:productID "MLB66994186" ;
+    cod:productID "MLB39013510" ;
+    cod:productID "MLB36476452" ;
+    cod:productID "MLB59678493" ;
+    cod:productID "MLB79704251" ;
+    cod:productID "MLB48815149" ;
+    cod:productID "MLB26695488" ;
+    cod:productID "MLB27909038" ;
+    cod:productID "MLB35395486" ;
+    cod:productID "MLB18447203" ;
+    cod:productID "MLB38746567" ;
+    cod:productID "MLB17464533" ;
+    cod:productID "MLB17464532" ;
+    cod:productID "MLB44236055" ;
+    cod:productID "MLB19757797" ;
+    cod:productID "MLB17464531" ;
+    cod:productID "MLB69356965" ;
+    cod:productID "MLB40552227" ;
+    cod:productID "MLB68565727" ;
+    cod:productID "MLB68569719" ;
+    cod:productID "MLB62994044" ;
+    cod:productID "MLB75124184" ;
+    cod:productID "MLB61124846" ;
+    cod:productID "MLB59485005" ;
+    cod:productID "MLB46335796" ;
+    cod:productID "MLB60140427" ;
+    cod:productID "MLB77868636" ;
+    cod:productID "MLB63446810" ;
+    cod:productID "MLB59196306" ;
+    cod:productID "MLB45750666" ;
+    cod:productID "MLB26948000" ;
+    cod:productID "MLB65151290" ;
+    cod:productID "MLB59600312" ;
+    cod:productID "MLB25826013" ;
+    cod:productID "MLB46549512" ;
+    cod:productID "MLB63173812" ;
+    cod:productID "MLB54222494" ;
+    cod:productID "MLB18536570" ;
+    cod:productID "MLB68703086" ;
+    cod:productID "MLB27215577" ;
+    cod:productID "MLB18961777" ;
+    cod:productID "MLB67991660" ;
+    cod:productID "MLB62453439" ;
+    cod:productID "MLB69294518" ;
+    cod:productID "MLB21706265" ;
+    cod:productID "MLB74465457" ;
+    cod:productID "MLB69123998" ;
+    cod:productID "MLB44560303" ;
+]
+.
+cod:ToyDroneShape a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB28899225" ;
+    cod:productID "MLB57522242" ;
+    cod:productID "MLB55613358" ;
+    cod:productID "MLB44140112" ;
+    cod:productID "MLB61437685" ;
+    cod:productID "MLB62087280" ;
+    cod:productID "MLB74144987" ;
+]
+.
+cod:WithLights a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB28899225" ;
+    cod:productID "MLB57522242" ;
+    cod:productID "MLB55613358" ;
+    cod:productID "MLB44140112" ;
+    cod:productID "MLB61437685" ;
+    cod:productID "MLB62087280" ;
+    cod:productID "MLB74144987" ;
+]
+.
+cod:WithMovementSensor a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB28899225" ;
+    cod:productID "MLB61437685" ;
+    cod:productID "MLB62087280" ;
+    cod:productID "MLB74144987" ;
+]
+.
+cod:EnginesNumber a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB49392055" ;
+    cod:productID "MLB63095059" ;
+    cod:productID "MLB45932930" ;
+    cod:productID "MLB14117226" ;
+    cod:productID "MLB67792140" ;
+    cod:productID "MLB27601229" ;
+    cod:productID "MLB15342277" ;
+    cod:productID "MLB73907333" ;
+    cod:productID "MLB80084173" ;
+    cod:productID "MLB15146875" ;
+    cod:productID "MLB15543905" ;
+    cod:productID "MLB65739407" ;
+    cod:productID "MLB49445673" ;
+    cod:productID "MLB15543906" ;
+    cod:productID "MLB16251972" ;
+    cod:productID "MLB16251971" ;
+    cod:productID "MLB18576262" ;
+    cod:productID "MLB14274721" ;
+    cod:productID "MLB39013510" ;
+    cod:productID "MLB15019138" ;
+    cod:productID "MLB26695488" ;
+    cod:productID "MLB27909038" ;
+    cod:productID "MLB13078271" ;
+    cod:productID "MLB18447203" ;
+    cod:productID "MLB38746567" ;
+    cod:productID "MLB14145896" ;
+    cod:productID "MLB15549121" ;
+    cod:productID "MLB17464533" ;
+    cod:productID "MLB17464532" ;
+    cod:productID "MLB19757797" ;
+    cod:productID "MLB17464531" ;
+    cod:productID "MLB12259354" ;
+    cod:productID "MLB58334251" ;
+    cod:productID "MLB62994044" ;
+    cod:productID "MLB75124184" ;
+    cod:productID "MLB18538574" ;
+    cod:productID "MLB14110622" ;
+    cod:productID "MLB47398893" ;
+    cod:productID "MLB46335796" ;
+    cod:productID "MLB14192857" ;
+    cod:productID "MLB68889449" ;
+    cod:productID "MLB63446810" ;
+    cod:productID "MLB59196306" ;
+    cod:productID "MLB52363875" ;
+    cod:productID "MLB59600312" ;
+    cod:productID "MLB15016678" ;
+    cod:productID "MLB25826013" ;
+    cod:productID "MLB35935711" ;
+    cod:productID "MLB18536570" ;
+    cod:productID "MLB27215577" ;
+    cod:productID "MLB18961777" ;
+    cod:productID "MLB67991660" ;
+    cod:productID "MLB62453439" ;
+    cod:productID "MLB69294518" ;
+    cod:productID "MLB74465457" ;
+    cod:productID "MLB15188213" ;
+    cod:productID "MLB24595121" ;
+    cod:productID "MLB36232987" ;
+    cod:productID "MLB21622051" ;
+    cod:productID "MLB69123998" ;
+]
+.
+cod:MaxFlightDistance a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB45932930" ;
+    cod:productID "MLB14117226" ;
+    cod:productID "MLB27601229" ;
+    cod:productID "MLB15342277" ;
+    cod:productID "MLB73907333" ;
+    cod:productID "MLB62282121" ;
+    cod:productID "MLB66994186" ;
+    cod:productID "MLB48815149" ;
+    cod:productID "MLB27909038" ;
+    cod:productID "MLB18447203" ;
+    cod:productID "MLB14145896" ;
+    cod:productID "MLB17464533" ;
+    cod:productID "MLB17464532" ;
+    cod:productID "MLB19757797" ;
+    cod:productID "MLB17464531" ;
+    cod:productID "MLB62994044" ;
+    cod:productID "MLB18538574" ;
+    cod:productID "MLB62727549" ;
+    cod:productID "MLB29000071" ;
+    cod:productID "MLB68889449" ;
+    cod:productID "MLB63446810" ;
+    cod:productID "MLB59196306" ;
+    cod:productID "MLB26948000" ;
+    cod:productID "MLB18536570" ;
+    cod:productID "MLB27215577" ;
+    cod:productID "MLB18961777" ;
+    cod:productID "MLB67991660" ;
+    cod:productID "MLB21706265" ;
+    cod:productID "MLB21622051" ;
+]
+.
+cod:MaxFlightHeight a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB45932930" ;
+    cod:productID "MLB14117226" ;
+    cod:productID "MLB27601229" ;
+    cod:productID "MLB73907333" ;
+    cod:productID "MLB66994186" ;
+    cod:productID "MLB18447203" ;
+    cod:productID "MLB14145896" ;
+    cod:productID "MLB17464533" ;
+    cod:productID "MLB17464532" ;
+    cod:productID "MLB17464531" ;
+    cod:productID "MLB62994044" ;
+    cod:productID "MLB29000071" ;
+    cod:productID "MLB68889449" ;
+    cod:productID "MLB63446810" ;
+    cod:productID "MLB52363875" ;
+    cod:productID "MLB27215577" ;
+    cod:productID "MLB67991660" ;
+    cod:productID "MLB21622051" ;
+]
+.
+cod:BatteryLife a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB45932930" ;
+    cod:productID "MLB27601229" ;
+    cod:productID "MLB73907333" ;
+    cod:productID "MLB21410064" ;
+    cod:productID "MLB72653481" ;
+    cod:productID "MLB63473427" ;
+    cod:productID "MLB62282121" ;
+    cod:productID "MLB66994186" ;
+    cod:productID "MLB58334251" ;
+    cod:productID "MLB68565727" ;
+    cod:productID "MLB68569719" ;
+    cod:productID "MLB62994044" ;
+    cod:productID "MLB75124184" ;
+    cod:productID "MLB18538574" ;
+    cod:productID "MLB29000071" ;
+    cod:productID "MLB68889449" ;
+    cod:productID "MLB63446810" ;
+    cod:productID "MLB52363875" ;
+    cod:productID "MLB26948000" ;
+    cod:productID "MLB27215577" ;
+    cod:productID "MLB18961777" ;
+    cod:productID "MLB21622051" ;
+]
+.
+cod:MinOperatingTemperature a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB14117226" ;
+    cod:productID "MLB27601229" ;
+    cod:productID "MLB16251972" ;
+    cod:productID "MLB16251971" ;
+    cod:productID "MLB66994186" ;
+    cod:productID "MLB14145896" ;
+    cod:productID "MLB62994044" ;
+    cod:productID "MLB14110622" ;
+    cod:productID "MLB68889449" ;
+    cod:productID "MLB63446810" ;
+    cod:productID "MLB26948000" ;
+    cod:productID "MLB15016678" ;
+    cod:productID "MLB67991660" ;
+    cod:productID "MLB21622051" ;
+]
+.
+cod:MaxOperatingTemperature a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB14117226" ;
+    cod:productID "MLB27601229" ;
+    cod:productID "MLB16251972" ;
+    cod:productID "MLB16251971" ;
+    cod:productID "MLB66994186" ;
+    cod:productID "MLB14145896" ;
+    cod:productID "MLB62994044" ;
+    cod:productID "MLB68889449" ;
+    cod:productID "MLB63446810" ;
+    cod:productID "MLB26948000" ;
+    cod:productID "MLB15016678" ;
+    cod:productID "MLB25826013" ;
+    cod:productID "MLB67991660" ;
+    cod:productID "MLB21622051" ;
+]
+.
+cod:WindResistance a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB14117226" ;
+    cod:productID "MLB27601229" ;
+    cod:productID "MLB66994186" ;
+    cod:productID "MLB62994044" ;
+    cod:productID "MLB29000071" ;
+    cod:productID "MLB68889449" ;
+    cod:productID "MLB67991660" ;
+    cod:productID "MLB21622051" ;
+]
+.
+cod:Mpn a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB14117226" ;
+    cod:productID "MLB27982215" ;
+]
+.
+cod:CameraZoom a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB27601229" ;
+    cod:productID "MLB73907333" ;
+    cod:productID "MLB66994186" ;
+    cod:productID "MLB18447203" ;
+    cod:productID "MLB69356965" ;
+    cod:productID "MLB68565727" ;
+    cod:productID "MLB62994044" ;
+    cod:productID "MLB68889449" ;
+    cod:productID "MLB59196306" ;
+    cod:productID "MLB18536570" ;
+    cod:productID "MLB27215577" ;
+    cod:productID "MLB67991660" ;
+    cod:productID "MLB21622051" ;
+]
+.
+cod:RecommendedUses a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB27601229" ;
+    cod:productID "MLB73907333" ;
+    cod:productID "MLB65739407" ;
+    cod:productID "MLB63473427" ;
+    cod:productID "MLB62282121" ;
+    cod:productID "MLB59678493" ;
+    cod:productID "MLB58334251" ;
+    cod:productID "MLB62994044" ;
+    cod:productID "MLB75124184" ;
+    cod:productID "MLB27215577" ;
+    cod:productID "MLB36232987" ;
+    cod:productID "MLB21622051" ;
+]
+.
+cod:AnatelHomologationNumber a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB62832391" ;
+    cod:productID "MLB28489315" ;
+    cod:productID "MLB36476452" ;
+    cod:productID "MLB81093777" ;
+    cod:productID "MLB81093776" ;
+    cod:productID "MLB14192857" ;
+    cod:productID "MLB77407830" ;
+    cod:productID "MLB77416743" ;
+    cod:productID "MLB64291458" ;
+    cod:productID "MLB35935711" ;
+    cod:productID "MLB66446837" ;
+]
+.
+cod:BatteryAutonomy a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB57522242" ;
+    cod:productID "MLB55613358" ;
+    cod:productID "MLB61437685" ;
+    cod:productID "MLB62087280" ;
+]
+.
+cod:ChargingTime a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB57522242" ;
+    cod:productID "MLB55613358" ;
+    cod:productID "MLB61437685" ;
+    cod:productID "MLB62087280" ;
+]
+.
+cod:RecommendedAgeGroup a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB57522242" ;
+    cod:productID "MLB55613358" ;
+    cod:productID "MLB44140112" ;
+    cod:productID "MLB61437685" ;
+    cod:productID "MLB62087280" ;
+    cod:productID "MLB74144987" ;
+]
+.
+cod:IncludesUsbCable a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB57522242" ;
+    cod:productID "MLB55613358" ;
+    cod:productID "MLB44140112" ;
+    cod:productID "MLB61437685" ;
+    cod:productID "MLB62087280" ;
+    cod:productID "MLB74144987" ;
+]
+.
+cod:IncludesControl a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB44140112" ;
+    cod:productID "MLB61437685" ;
+    cod:productID "MLB62087280" ;
+    cod:productID "MLB74144987" ;
+]
+.
+cod:RemoteControlDisplaySize a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB66994186" ;
+    cod:productID "MLB62994044" ;
+    cod:productID "MLB68889449" ;
+    cod:productID "MLB63446810" ;
+    cod:productID "MLB67991660" ;
+]
+.
+cod:SaleFormat a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB29422098" ;
+    cod:productID "MLB59638251" ;
+    cod:productID "MLB49726594" ;
+    cod:productID "MLB63726927" ;
+    cod:productID "MLB43976701" ;
+]
+.
+cod:UnitsPerPack a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB29422098" ;
+    cod:productID "MLB59638251" ;
+    cod:productID "MLB49726594" ;
+    cod:productID "MLB63726927" ;
+    cod:productID "MLB43976701" ;
+]
+.
+cod:WithLedLights a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB29422098" ;
+]
+.
+cod:BatteryCapacity a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB59638251" ;
+    cod:productID "MLB49726594" ;
+    cod:productID "MLB63726927" ;
+    cod:productID "MLB43976701" ;
+]
+.
+cod:WithLedIndicator a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB59638251" ;
+    cod:productID "MLB49726594" ;
+    cod:productID "MLB63726927" ;
+    cod:productID "MLB43976701" ;
+]
+.
+cod:BatteryType a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB59638251" ;
+    cod:productID "MLB49726594" ;
+    cod:productID "MLB63726927" ;
+    cod:productID "MLB43976701" ;
+]
+.
+cod:BatteryVoltage a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB59638251" ;
+    cod:productID "MLB63726927" ;
+    cod:productID "MLB43976701" ;
+]
+.
+cod:Weight a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB59638251" ;
+]
+.
+cod:IsFlammable a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB59638251" ;
+    cod:productID "MLB49726594" ;
+    cod:productID "MLB63726927" ;
+    cod:productID "MLB43976701" ;
+]
+.
+cod:PartNumber a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+]
+.
+cod:DroneModuleType a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+]
+.
+cod:Length a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB61437685" ;
+]
+.
+cod:Width a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB61437685" ;
+]
+.
+cod:Height a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB61437685" ;
+]
+.
+cod:Scale a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB72197410" ;
+]
+.
+cod:IncludesAssemblyManual a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB72197410" ;
+]
+.
+cod:Duration a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB49726594" ;
+]
+.
+cod:CompatibleDrones a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB49726594" ;
+    cod:productID "MLB63726927" ;
+    cod:productID "MLB43976701" ;
+]
+.
+cod:DronePropellerGuardsNumber a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB42139264" ;
+]
+.
+cod:Material a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB42139264" ;
+]
+.
+cod:TotalWeight a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB42139264" ;
+]
+.
+cod:Is360DegreesGuard a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB42139264" ;
+]
+.
+cod:Franchise a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+]
+.
+cod:Character a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+]
+.
+cod:ToyShape a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+]
+.
+cod:ToyControlTypes a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+]
+.
+cod:ToyFunctions a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+]
+.
+cod:Frequency a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB52945155" ;
+]
+.
+cod:PowerSupplyType a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB52945155" ;
+]
+.
+cod:ConnectorsTypes a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB52945155" ;
+]
+.
+cod:WithScreen a owl:Class;
+    rdfs:comment "";
+    rdfs:subClassOf cot:Context;
+    cod:citedBy [
+    cod:productID "MLB52945155" ;
+]
+.

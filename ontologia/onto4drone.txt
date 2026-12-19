@@ -1,0 +1,30 @@
+ConstantRecordingPosition
+Drone
+DroneCarryingEquipment
+DroneLaserScanner
+DroneMilitaryEquipment
+DronePhotographicCamera
+DroneRecordingEquipment
+DroneVideoCamera
+flight
+FlyingObject
+Gun
+GunShooting
+LaserScanningEvent
+PanoramicShootingEvent
+PhotoShootingEvent
+Photograph
+PointCloud
+Record
+RecordingEvent
+RecordingPosition
+UAVdrone
+UMVdrone
+Video
+VideoRecordingEvent
+has lattitude
+has longitude
+has size
+has velocity
+is activated
+is paused 

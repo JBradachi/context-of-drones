@@ -1,0 +1,58 @@
+Aerial Robot 
+Aircraft 
+Aircraft manufacturer 
+Aircraft model 
+Aircraft operator 
+Aircraft owner 
+Aircraft type 
+Airframe 
+Arrival 
+Automated Robot 
+Autonomous Robot 
+Autonomous Surface Vehicle 
+Autonomous Underwater Vehicle 
+Autopilot 
+Buoy 
+Communication System 
+Companion Computer 
+Component 
+Data Acquisition 
+Departure 
+Equipment 
+Equipment model 
+Equipment operator 
+Equipment owner 
+Equipment type 
+Event 
+Flight 
+Flight category 
+Flight Controller Board 
+Instrument Payload 
+Manufacturer 
+Mission 
+Mission Data 
+Motorized Vehicle 
+Payload 
+Remotely Operated Underwater Vehicle 
+Remotely Piloted Robot 
+Robot 
+Robotic Vehicle 
+Route 
+Smart Sensor 
+Surface Vehicle 
+Underwater Glider 
+Underwater Robot 
+Underwater Robot 
+Underwater Vehicle 
+Unmanned Aerial Vehicle Unmanned Aerial Vehicle 
+Unmanned Aircraft Component 
+Unmanned Aircraft System Unmanned Aircraft System 
+Unmanned Surface Vehicle 
+Unmanned Vehicle Unmanned Vehicle 
+Unmotorized Vehicle 
+UxV Body 
+Vehicle 
+
+is located in 
+flight number
+route id 
