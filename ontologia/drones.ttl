@@ -60,6 +60,10 @@ cod:productID a owl:ObjectProperty; # citações de produtos no ML
     rdfs:comment "" ; 
     .
 
+cod:Instance a owl:Class;
+    rdfs:comment "" ;
+    .
+
 # ======================= CONTEXTS OF DRONES ================================
 
 cod:Speed a owl:Class ;
@@ -5035,4 +5039,11712 @@ cod:WithScreen a owl:Class;
     cod:citedBy [
     cod:productID "MLB52945155" ;
 ]
+.
+
+# ================================ instances ====================================
+
+cod:productMLB60175991 a owl:Class, cod:Instance;
+    cot:Manufacturer
+        'drone, drone camera termica ,droneXT505' ; 
+
+    cot:Brand
+        'Iigenai' ; 
+
+    cot:Line
+        'Drone XT505 GPS' ; 
+
+    cot:Model
+        'MS-505-XT505' ; 
+
+    cot:AlphanumericModel
+        'Drone profissional' ; 
+
+    cot:Version
+        'Mini Drone,Mini Drone Xt505' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Não' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Não' ; 
+
+    cot:MaxFlightTime
+        '12 m' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        '2 baterias', 'Bolsa de transporte', 'Cabo USB', 'Chave de fenda', 'Controle remoto', 'Hélices Extras' ; 
+
+    cot:PackageDataSource
+        'CERTIFIED_MEASUREMENT' ; 
+
+    cot:WithDualCamera
+        'Sim' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAutoReturnFunction
+        'Não' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithFollowMeFunction
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+.
+cod:productMLB28737634 a owl:Class, cod:Instance;
+    cot:Brand
+        'Drone-Clone Xperts' ; 
+
+    cot:Model
+        'Drone-clone Xperts' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithGps
+        'Sim' ; 
+
+    cot:Gtin
+        '733569930319' ; 
+
+.
+cod:productMLB64873946 a owl:Class, cod:Instance;
+    cot:Manufacturer
+        'Iigenai' ; 
+
+    cot:Brand
+        'Drone L930' ; 
+
+    cot:Line
+        'Drone L930 Profissional' ; 
+
+    cot:Model
+        'Drone L930 Gn-513' ; 
+
+    cot:AlphanumericModel
+        'Drone L930 Com Tela Camera 4k' ; 
+
+    cot:Version
+        'Brushless Drone com Cámara' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:BatteriesNumberIncluded
+        '2' ; 
+
+    cot:MaxCameraResolution
+        '4K' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '30 m' ; 
+
+    cot:Gtin
+        '756979695159' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        'Manual', 'Suporte para celular', 'Parafuso' ; 
+
+    cot:OperatingFrequencyWiFi
+        '2.4 GHz' ; 
+
+    cot:WithDualCamera
+        'Sim' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAutoReturnFunction
+        'Sim' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithFollowMeFunction
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+    cot:WithTouchscreenRemoteControl
+        'Não' ; 
+
+    cot:MinRecommendedAge
+        '12 anos' ; 
+
+.
+cod:productMLB73398888 a owl:Class, cod:Instance;
+    cot:Brand
+        'ZVOWO' ; 
+
+    cot:Line
+        'Mini Drone' ; 
+
+    cot:Model
+        'M3' ; 
+
+    cot:Color
+        'Cinza' ; 
+
+    cot:BatteriesNumberIncluded
+        '3' ; 
+
+    cot:MaxCameraResolution
+        '4K' ; 
+
+    cot:MainColor
+        'Cinza' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        '1 manual', '4 hélices de reposição', 'Cabo de carregamento', 'Controle remoto', 'Chave de fenda' ; 
+
+    cot:PackageDataSource
+        'MEASUREMENT' ; 
+
+    cot:OperatingFrequencyWiFi
+        '2.4 GHz' ; 
+
+    cot:WithDualCamera
+        'Sim' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAutoReturnFunction
+        'Não' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithFollowMeFunction
+        'Não' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+    cot:MaxSpeed
+        '20 km/h' ; 
+
+    cot:AmbientsUse
+        'Interior/Exterior' ; 
+
+.
+cod:productMLB28899225 a owl:Class, cod:Instance;
+    cot:Brand
+        'Joyland' ; 
+
+    cot:Model
+        'Drone abeja' ; 
+
+    cot:Color
+        'Amarelo' ; 
+
+    cot:ToyDroneShape
+        'Abeja' ; 
+
+    cot:MinRecommendedAge
+        '6 anos' ; 
+
+    cot:WithCamera
+        'Não' ; 
+
+    cot:WithLights
+        'Sim' ; 
+
+    cot:WithMovementSensor
+        'Sim' ; 
+
+    cot:Gtin
+        '6934240546384' ; 
+
+.
+cod:productMLB39037455 a owl:Class, cod:Instance;
+    cot:Brand
+        'Candide' ; 
+
+    cot:Model
+        'Smart Drone Candide' ; 
+
+    cot:Color
+        'Vermelho' ; 
+
+    cot:MainColor
+        'Vermelho' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Não' ; 
+
+    cot:WithWiFi
+        'Não' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Não' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Não' ; 
+
+    cot:Gtin
+        '7897500513139' ; 
+
+    cot:AccessoriesIncluded
+        'Controle remoto' ; 
+
+    cot:WithDualCamera
+        'Não' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAutoReturnFunction
+        'Não' ; 
+
+    cot:With360Flip
+        'Não' ; 
+
+    cot:WithAltitudeHold
+        'Não' ; 
+
+    cot:WithFollowMeFunction
+        'Não' ; 
+
+    cot:WithHeadlessMode
+        'Não' ; 
+
+    cot:IsFoldable
+        'Não' ; 
+
+    cot:IsSmartphoneControlled
+        'Não' ; 
+
+    cot:WithTouchscreenRemoteControl
+        'Não' ; 
+
+    cot:AmbientsUse
+        'Interior', 'Exterior' ; 
+
+.
+cod:productMLB49392055 a owl:Class, cod:Instance;
+    cot:Brand
+        'Sky King' ; 
+
+    cot:Model
+        'Mini Drone' ; 
+
+    cot:Color
+        'Azul' ; 
+
+    cot:MainColor
+        'Azul' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Não' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:Gtin
+        '2017449573789' ; 
+
+    cot:AccessoriesIncluded
+        'Controle remoto', 'Protetores de hélices' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Não' ; 
+
+    cot:IsSmartphoneControlled
+        'Não' ; 
+
+    cot:MinRecommendedAge
+        '8 anos' ; 
+
+    cot:EnginesNumber
+        '4' ; 
+
+    cot:AmbientsUse
+        'Interior' ; 
+
+.
+cod:productMLB63095059 a owl:Class, cod:Instance;
+    cot:Manufacturer
+        'Drone Profissional' ; 
+
+    cot:Brand
+        'IIsank' ; 
+
+    cot:Line
+        'Drone L28s' ; 
+
+    cot:Model
+        'GN-511' ; 
+
+    cot:AlphanumericModel
+        'L28S Pro Max' ; 
+
+    cot:Version
+        'camera para drone' ; 
+
+    cot:Color
+        'Cinza' ; 
+
+    cot:BatteriesNumberIncluded
+        '2' ; 
+
+    cot:MaxCameraResolution
+        'HD' ; 
+
+    cot:MainColor
+        'Cinza' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:MaxFlightTime
+        '15 m' ; 
+
+    cot:Gtin
+        '769295497352', '769295497727' ; 
+
+    cot:AccessoriesIncluded
+        'Controle remoto', 'Protetores de hélices' ; 
+
+    cot:PackageDataSource
+        'SELLER' ; 
+
+    cot:OperatingFrequencyWiFi
+        '2.4 GHz' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Não' ; 
+
+    cot:MinRecommendedAge
+        '8 anos' ; 
+
+    cot:EnginesNumber
+        '4' ; 
+
+    cot:AmbientsUse
+        'Interior' ; 
+
+.
+cod:productMLB45932930 a owl:Class, cod:Instance;
+    cot:Manufacturer
+        'DJI' ; 
+
+    cot:Brand
+        'DJI' ; 
+
+    cot:Line
+        'Avata' ; 
+
+    cot:Model
+        '2' ; 
+
+    cot:Version
+        'Single' ; 
+
+    cot:Color
+        'Cinza' ; 
+
+    cot:BatteriesNumberIncluded
+        '1' ; 
+
+    cot:MaxCameraResolution
+        '4K' ; 
+
+    cot:MainColor
+        'Cinza' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Não' ; 
+
+    cot:WithGps
+        'Sim' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '23 m' ; 
+
+    cot:Gtin
+        '190021105195' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        'Cabos', 'Parafuso', 'Protetores de hélices' ; 
+
+    cot:PackageDataSource
+        'CERTIFIED_MEASUREMENT' ; 
+
+    cot:WithPropellersProtector
+        'Não' ; 
+
+    cot:WithAutoReturnFunction
+        'Sim' ; 
+
+    cot:With360Flip
+        'Não' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithFollowMeFunction
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Não' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+    cot:MaxFlightDistance
+        '13 km' ; 
+
+    cot:MaxFlightHeight
+        '500 m' ; 
+
+    cot:BatteryLife
+        '23 m' ; 
+
+    cot:EnginesNumber
+        '4' ; 
+
+    cot:AmbientsUse
+        'Exterior' ; 
+
+.
+cod:productMLB14117226 a owl:Class, cod:Instance;
+    cot:Brand
+        'Hexo+' ; 
+
+    cot:Model
+        'Hexo+ Drone 3D' ; 
+
+    cot:Color
+        'Azul' ; 
+
+    cot:BatteriesNumberIncluded
+        '1' ; 
+
+    cot:MainColor
+        'Azul' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithGps
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        'Hélices', '1 cardan 3D', '1 carregador', '2 trens de pouso', '1 guia de início rápido' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithFollowMeFunction
+        'Sim' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+    cot:MaxSpeed
+        '72.42 km/h' ; 
+
+    cot:MinOperatingTemperature
+        '-10 °C' ; 
+
+    cot:MaxOperatingTemperature
+        '50 °C' ; 
+
+    cot:WindResistance
+        '90 km/h' ; 
+
+    cot:MaxFlightDistance
+        '100 m' ; 
+
+    cot:MaxFlightHeight
+        '4800 m' ; 
+
+    cot:EnginesNumber
+        '4' ; 
+
+    cot:Mpn
+        'HEXO+3D' ; 
+
+.
+cod:productMLB67792140 a owl:Class, cod:Instance;
+    cot:Brand
+        'Cheerson' ; 
+
+    cot:Line
+        '4 helices' ; 
+
+    cot:Model
+        'CX-10' ; 
+
+    cot:Version
+        '2017' ; 
+
+    cot:Color
+        'Vermelho' ; 
+
+    cot:BatteriesNumberIncluded
+        '1' ; 
+
+    cot:MaxCameraResolution
+        '0' ; 
+
+    cot:MainColor
+        'Vermelho' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Não' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:MaxFlightTime
+        '5 m' ; 
+
+    cot:Gtin
+        '00803342207898' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:MinRecommendedAge
+        '14 anos' ; 
+
+    cot:EnginesNumber
+        '4' ; 
+
+.
+cod:productMLB48928849 a owl:Class, cod:Instance;
+    cot:Brand
+        'SJRC' ; 
+
+    cot:Line
+        '8k' ; 
+
+    cot:Model
+        'L600-1PRO' ; 
+
+    cot:AlphanumericModel
+        'L600-1PRO' ; 
+
+    cot:Version
+        '2' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:BatteriesNumberIncluded
+        '2' ; 
+
+    cot:MaxCameraResolution
+        '4K' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Não' ; 
+
+    cot:WithGps
+        'Sim' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '30 m' ; 
+
+    cot:Gtin
+        '761017349178' ; 
+
+    cot:OperatingFrequencyWiFi
+        '2.4 GHz' ; 
+
+.
+cod:productMLB27601229 a owl:Class, cod:Instance;
+    cot:Manufacturer
+        'Cnhytobp' ; 
+
+    cot:Brand
+        'Hytobp' ; 
+
+    cot:Line
+        'Drone FPV' ; 
+
+    cot:Model
+        'WRJ38-BK-CL' ; 
+
+    cot:AlphanumericModel
+        'Drone 4k' ; 
+
+    cot:Version
+        'Drone con Cámara' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:BatteriesNumberIncluded
+        '3' ; 
+
+    cot:MaxCameraResolution
+        '4K' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '1 h' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        'Dron mando a distancia 3 Baterías de litio recargables cable usb', 'Manual', 'Controle remoto', 'Suporte para celular', 'Parafuso', 'Trem de pouso', 'Chave de fenda', 'Cabo de alimentação' ; 
+
+    cot:OperatingFrequencyWiFi
+        '2.4 GHz' ; 
+
+    cot:WithDualCamera
+        'Sim' ; 
+
+    cot:WithPropellersProtector
+        'Não' ; 
+
+    cot:WithAutoReturnFunction
+        'Sim' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithFollowMeFunction
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+    cot:WithTouchscreenRemoteControl
+        'Não' ; 
+
+    cot:MaxSpeed
+        '25.2 km/h' ; 
+
+    cot:MinOperatingTemperature
+        '0 °C' ; 
+
+    cot:MaxOperatingTemperature
+        '50 °C' ; 
+
+    cot:MinRecommendedAge
+        '8 anos' ; 
+
+    cot:WindResistance
+        '18 km/h' ; 
+
+    cot:MaxFlightDistance
+        '1.5 km' ; 
+
+    cot:MaxFlightHeight
+        '100 m' ; 
+
+    cot:CameraZoom
+        '50 x' ; 
+
+    cot:BatteryLife
+        '20 m' ; 
+
+    cot:EnginesNumber
+        '4' ; 
+
+    cot:RecommendedUses
+        'Agricultura Geología Aereo' ; 
+
+    cot:AmbientsUse
+        'Interior', 'Exterior' ; 
+
+.
+cod:productMLB15342277 a owl:Class, cod:Instance;
+    cot:Brand
+        'Syma' ; 
+
+    cot:Line
+        'Smart Drone' ; 
+
+    cot:Model
+        'X26' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:BatteriesNumberIncluded
+        '1' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Não' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '6 m' ; 
+
+    cot:AccessoriesIncluded
+        '4 hélices', '1 cabo USB', '1 manual' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAutoReturnFunction
+        'Sim' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:MinRecommendedAge
+        '8 anos' ; 
+
+    cot:MaxFlightDistance
+        '30 m' ; 
+
+    cot:EnginesNumber
+        '4' ; 
+
+.
+cod:productMLB73907333 a owl:Class, cod:Instance;
+    cot:Manufacturer
+        'GN-511' ; 
+
+    cot:Brand
+        'Rumi' ; 
+
+    cot:Line
+        'Drone L28s Brushles' ; 
+
+    cot:Model
+        'L28S Pro Max Drone' ; 
+
+    cot:AlphanumericModel
+        'Drone L28s Profissional' ; 
+
+    cot:Version
+        'L28s Drone' ; 
+
+    cot:Color
+        'Cinzento' ; 
+
+    cot:BatteriesNumberIncluded
+        '2' ; 
+
+    cot:MaxCameraResolution
+        'HD' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '30 m' ; 
+
+    cot:Gtin
+        '00748421959704' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        '1 x Cabo de Carga USB', '1 x Caixa de Embalagem (ideal para presente)', '1 x Chave de Fendas', '1 x Controle Remoto com Tela', '2 x Baterias', '4 × Pares de Hélices Extras' ; 
+
+    cot:OperatingFrequencyWiFi
+        '2.4 GHz' ; 
+
+    cot:WithDualCamera
+        'Sim' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAutoReturnFunction
+        'Sim' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithFollowMeFunction
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+    cot:WithTouchscreenRemoteControl
+        'Não' ; 
+
+    cot:MinRecommendedAge
+        '10 anos' ; 
+
+    cot:MaxFlightDistance
+        '120 m' ; 
+
+    cot:MaxFlightHeight
+        '120 m' ; 
+
+    cot:CameraZoom
+        '4 x' ; 
+
+    cot:BatteryLife
+        '30 m' ; 
+
+    cot:EnginesNumber
+        '4' ; 
+
+    cot:RecommendedUses
+        'Agricultura', 'Geologia' ; 
+
+    cot:AmbientsUse
+        'Exterior' ; 
+
+.
+cod:productMLB49102126 a owl:Class, cod:Instance;
+    cot:Manufacturer
+        'DJI Drone' ; 
+
+    cot:Brand
+        'DJI' ; 
+
+    cot:Line
+        'Drone Dji' ; 
+
+    cot:Model
+        'DJI Air 3S RC-N3 + T 64GB' ; 
+
+    cot:Version
+        'Drone DJI Air 3S RC-N3' ; 
+
+    cot:Color
+        'Cinza' ; 
+
+    cot:MainColor
+        'Cinza' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:WithGps
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '45 m' ; 
+
+    cot:Gtin
+        '69415659899494' ; 
+
+.
+cod:productMLB62832391 a owl:Class, cod:Instance;
+    cot:Manufacturer
+        'Drone' ; 
+
+    cot:Brand
+        'TURKI IIGENAI' ; 
+
+    cot:Line
+        'Drone xt606 Profissional' ; 
+
+    cot:Model
+        'Drone Profissional' ; 
+
+    cot:AlphanumericModel
+        'Mini Drone xt606' ; 
+
+    cot:Version
+        'XT606' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:BatteriesNumberIncluded
+        '2' ; 
+
+    cot:MaxCameraResolution
+        '4K' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '10 m' ; 
+
+    cot:AnatelHomologationNumber
+        '196972214108' ; 
+
+    cot:Gtin
+        '746191122847' ; 
+
+    cot:AccessoriesIncluded
+        'Controle remoto', 'Manual', 'Chave de fenda', 'Parafuso', 'Cabo de alimentação' ; 
+
+    cot:OperatingFrequencyWiFi
+        '2.4 GHz' ; 
+
+    cot:WithDualCamera
+        'Sim' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAutoReturnFunction
+        'Sim' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithFollowMeFunction
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+.
+cod:productMLB25200254 a owl:Class, cod:Instance;
+    cot:Brand
+        'Light Moo' ; 
+
+    cot:Line
+        'Dron E88 Pro' ; 
+
+    cot:Model
+        'Drone' ; 
+
+    cot:Version
+        'E88' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Sim' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '13 m' ; 
+
+    cot:Gtin
+        '756001447183' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:WithDualCamera
+        'Sim' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAutoReturnFunction
+        'Sim' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+    cot:MaxSpeed
+        '25.2 km/h' ; 
+
+.
+cod:productMLB21410064 a owl:Class, cod:Instance;
+    cot:Brand
+        'Lansenxi' ; 
+
+    cot:Model
+        'Mini' ; 
+
+    cot:Version
+        'Mini 1080P' ; 
+
+    cot:Color
+        'Cinza' ; 
+
+    cot:BatteriesNumberIncluded
+        '1' ; 
+
+    cot:MaxCameraResolution
+        'HD' ; 
+
+    cot:MainColor
+        'Cinza' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Não' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Não' ; 
+
+    cot:MaxFlightTime
+        '9 m' ; 
+
+    cot:Gtin
+        '6484649849499' ; 
+
+    cot:AccessoriesIncluded
+        'Drone', 'Controle remoto', 'Bateria de 1800mAh', 'Estrutura de proteção', 'Hélices de reposição', 'Chave de fenda', 'Cabo de carregamento', 'Manual', 'Pacote de armazenamento portátil' ; 
+
+    cot:OperatingFrequencyWiFi
+        '2.4 GHz' ; 
+
+    cot:WithDualCamera
+        'Sim' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+    cot:BatteryLife
+        '9 m' ; 
+
+.
+cod:productMLB80088100 a owl:Class, cod:Instance;
+    cot:Brand
+        'FAZXSSEA' ; 
+
+    cot:Model
+        'R3-B' ; 
+
+    cot:AlphanumericModel
+        'SG701' ; 
+
+    cot:Color
+        'Vermelho' ; 
+
+    cot:BatteriesNumberIncluded
+        '2' ; 
+
+    cot:MainColor
+        'Vermelho' ; 
+
+    cot:WithCamera
+        'Não' ; 
+
+    cot:WithWiFi
+        'Não' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Não' ; 
+
+    cot:Gtin
+        '08581766800315' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        'Bateria modular', 'Cabo de carregamento USB', 'Controle remoto', 'mini chave de fenda' ; 
+
+    cot:WithDualCamera
+        'Não' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Não' ; 
+
+    cot:AmbientsUse
+        'Interior/Exterior' ; 
+
+.
+cod:productMLB80084173 a owl:Class, cod:Instance;
+    cot:Brand
+        'FAZXSSEA' ; 
+
+    cot:Model
+        'R3-B' ; 
+
+    cot:AlphanumericModel
+        'SG701' ; 
+
+    cot:Color
+        'Azul' ; 
+
+    cot:BatteriesNumberIncluded
+        '1' ; 
+
+    cot:MainColor
+        'Azul' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Não' ; 
+
+    cot:WithWiFi
+        'Não' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Não' ; 
+
+    cot:MaxFlightTime
+        '2 h' ; 
+
+    cot:Gtin
+        '08581766800117' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        'Bateria modular', 'Cabo de carregamento USB', 'Controle remoto', 'mini chave de fenda' ; 
+
+    cot:WithDualCamera
+        'Não' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Não' ; 
+
+    cot:EnginesNumber
+        '4' ; 
+
+    cot:AmbientsUse
+        'Interior/Exterior' ; 
+
+.
+cod:productMLB28489315 a owl:Class, cod:Instance;
+    cot:Brand
+        'EFT Drones' ; 
+
+    cot:Line
+        'PULVERIZADOR' ; 
+
+    cot:Model
+        'Z610' ; 
+
+    cot:Version
+        '4.5G' ; 
+
+    cot:Color
+        'Azul' ; 
+
+    cot:BatteriesNumberIncluded
+        '6' ; 
+
+    cot:MaxCameraResolution
+        '4K' ; 
+
+    cot:MainColor
+        'Azul' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Não' ; 
+
+    cot:WithGps
+        'Sim' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '1 h' ; 
+
+    cot:AnatelHomologationNumber
+        '112572013224' ; 
+
+    cot:Gtin
+        '3520410045288' ; 
+
+    cot:OperatingFrequencyWiFi
+        '2 GHz' ; 
+
+.
+cod:productMLB47417815 a owl:Class, cod:Instance;
+    cot:Brand
+        'Stardrone' ; 
+
+    cot:Model
+        'Mini Drone' ; 
+
+    cot:Color
+        'Cinza' ; 
+
+    cot:MaxCameraResolution
+        '4K' ; 
+
+    cot:MainColor
+        'Cinza' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:Gtin
+        '25128576299' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        'Controle remoto', 'Chave de fenda', 'Protetores de hélices' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAutoReturnFunction
+        'Não' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithFollowMeFunction
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+    cot:AmbientsUse
+        'Exterior' ; 
+
+.
+cod:productMLB21519189 a owl:Class, cod:Instance;
+    cot:Brand
+        'Geprc' ; 
+
+    cot:Model
+        'Cinelog 35 hd' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:WithCamera
+        'Não' ; 
+
+    cot:IsMini
+        'Não' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:Gtin
+        '7896735666467' ; 
+
+.
+cod:productMLB65197619 a owl:Class, cod:Instance;
+    cot:Brand
+        'SJRC' ; 
+
+    cot:Model
+        'SJRC-L200PLUS' ; 
+
+    cot:Version
+        'SJRC-L200plus-2' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:BatteriesNumberIncluded
+        '2' ; 
+
+    cot:MaxCameraResolution
+        '8K' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Sim' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:Gtin
+        '782097247000' ; 
+
+    cot:AccessoriesIncluded
+        '1 cabo de carregamento USB' ; 
+
+    cot:OperatingFrequencyWiFi
+        '5 GHz' ; 
+
+.
+cod:productMLB28611118 a owl:Class, cod:Instance;
+    cot:Brand
+        'Syma' ; 
+
+    cot:Line
+        'Drone' ; 
+
+    cot:Model
+        'X500Pro' ; 
+
+    cot:AlphanumericModel
+        'X500Pro' ; 
+
+    cot:Version
+        'edición especial' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:BatteriesNumberIncluded
+        '2' ; 
+
+    cot:MaxCameraResolution
+        '4K' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:WithCamera
+        'Não' ; 
+
+    cot:WithWiFi
+        'Não' ; 
+
+    cot:WithRemoteControl
+        'Não' ; 
+
+    cot:IsMini
+        'Não' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Não' ; 
+
+    cot:Gtin
+        '850049014298' ; 
+
+    cot:OperatingFrequencyWiFi
+        '2.4 GHz' ; 
+
+.
+cod:productMLB21615115 a owl:Class, cod:Instance;
+    cot:Brand
+        'Phanton Drone' ; 
+
+    cot:Line
+        'LH-X43' ; 
+
+    cot:Model
+        'X43' ; 
+
+    cot:Version
+        'LH' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Não' ; 
+
+    cot:WithRemoteControl
+        'Não' ; 
+
+    cot:IsMini
+        'Não' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Não' ; 
+
+    cot:MaxFlightTime
+        '10 m' ; 
+
+    cot:Gtin
+        '7896592143392' ; 
+
+    cot:OperatingFrequencyWiFi
+        '2.4 GHz' ; 
+
+.
+cod:productMLB77398006 a owl:Class, cod:Instance;
+    cot:Brand
+        'ASFSFQ' ; 
+
+    cot:Model
+        'ASFSFQ' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:BatteriesNumberIncluded
+        '1' ; 
+
+    cot:MaxCameraResolution
+        'SD' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:Gtin
+        '02838768139353' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        'Cabo de alimentação', 'Controle remoto', 'Chave de fenda', 'Manual', 'Protetores de hélices' ; 
+
+    cot:WithDualCamera
+        'Sim' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAutoReturnFunction
+        'Sim' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+    cot:AmbientsUse
+        'Interior/Exterior' ; 
+
+.
+cod:productMLB72653481 a owl:Class, cod:Instance;
+    cot:Manufacturer
+        'Drone Profissional' ; 
+
+    cot:Brand
+        'Iigenai-OTF' ; 
+
+    cot:Line
+        'Profissional Xt505 Gps Drone' ; 
+
+    cot:Model
+        'Drone Xt505 Câmera Dupla' ; 
+
+    cot:AlphanumericModel
+        'Xt505 Gps Drone Brushless' ; 
+
+    cot:Version
+        '2025' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:BatteriesNumberIncluded
+        '2' ; 
+
+    cot:MaxCameraResolution
+        'HD' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Sim' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '15 m' ; 
+
+    cot:Gtin
+        '00741447255140' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:OperatingFrequencyWiFi
+        '2.4 GHz' ; 
+
+    cot:WithDualCamera
+        'Não' ; 
+
+    cot:WithPropellersProtector
+        'Não' ; 
+
+    cot:WithAutoReturnFunction
+        'Não' ; 
+
+    cot:With360Flip
+        'Não' ; 
+
+    cot:WithAltitudeHold
+        'Não' ; 
+
+    cot:WithFollowMeFunction
+        'Não' ; 
+
+    cot:WithHeadlessMode
+        'Não' ; 
+
+    cot:IsFoldable
+        'Não' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+    cot:WithTouchscreenRemoteControl
+        'Não' ; 
+
+    cot:BatteryLife
+        '15 m' ; 
+
+.
+cod:productMLB77695521 a owl:Class, cod:Instance;
+    cot:Brand
+        'Axnen' ; 
+
+    cot:Model
+        'AX-N602' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '13 m' ; 
+
+    cot:Gtin
+        '00782765771042' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:WithDualCamera
+        'Sim' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+    cot:WithTouchscreenRemoteControl
+        'Não' ; 
+
+.
+cod:productMLB75943589 a owl:Class, cod:Instance;
+    cot:Brand
+        'I feel a live' ; 
+
+    cot:Model
+        'NO:W8' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:MaxCameraResolution
+        '4K' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:Gtin
+        '07503049450292' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        'Controle remoto', 'Suporte para celular' ; 
+
+    cot:WithPropellersProtector
+        'Não' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+    cot:AmbientsUse
+        'Interior/Exterior' ; 
+
+.
+cod:productMLB44253748 a owl:Class, cod:Instance;
+    cot:Brand
+        'Genai' ; 
+
+    cot:Line
+        'Full HD' ; 
+
+    cot:Model
+        'Mini 4' ; 
+
+    cot:Version
+        '2.4G' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:BatteriesNumberIncluded
+        '2' ; 
+
+    cot:MaxCameraResolution
+        '4K' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Não' ; 
+
+    cot:MaxFlightTime
+        '18 m' ; 
+
+    cot:Gtin
+        '3026539823801' ; 
+
+    cot:WithDualCamera
+        'Sim' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAutoReturnFunction
+        'Sim' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+.
+cod:productMLB15146875 a owl:Class, cod:Instance;
+    cot:Brand
+        'Global Drone' ; 
+
+    cot:Model
+        'GW58' ; 
+
+    cot:Color
+        'Black' ; 
+
+    cot:BatteriesNumberIncluded
+        '1' ; 
+
+    cot:MaxCameraResolution
+        'HD' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '6 m' ; 
+
+    cot:Gtin
+        '193571863140' ; 
+
+    cot:EnginesNumber
+        '4' ; 
+
+.
+cod:productMLB54026272 a owl:Class, cod:Instance;
+    cot:Brand
+        'Adget' ; 
+
+    cot:Model
+        'Mini Drone' ; 
+
+    cot:Color
+        'Cinza' ; 
+
+    cot:BatteriesNumberIncluded
+        '1' ; 
+
+    cot:MainColor
+        'Cinza' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Não' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:Gtin
+        '6906319031282' ; 
+
+    cot:AccessoriesIncluded
+        'Controle remoto', 'Manual', 'Chave de fenda', 'Protetores de hélices', 'Cabo de alimentação' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:AmbientsUse
+        'Exterior' ; 
+
+.
+cod:productMLB57522242 a owl:Class, cod:Instance;
+    cot:Brand
+        'Flynova' ; 
+
+    cot:Model
+        'Spinner LED RGB - AZUL' ; 
+
+    cot:Color
+        'Azul' ; 
+
+    cot:ToyDroneShape
+        'Ufo' ; 
+
+    cot:BatteryAutonomy
+        '20 m' ; 
+
+    cot:ChargingTime
+        '1 h' ; 
+
+    cot:WithCamera
+        'Não' ; 
+
+    cot:WithLights
+        'Sim' ; 
+
+    cot:RecommendedAgeGroup
+        '8-13 anos' ; 
+
+    cot:PackageDataSource
+        'CERTIFIED_MEASUREMENT' ; 
+
+    cot:IncludesUsbCable
+        'Sim' ; 
+
+.
+cod:productMLB35943496 a owl:Class, cod:Instance;
+    cot:Brand
+        'REDRIE' ; 
+
+    cot:Model
+        'REDRIE' ; 
+
+    cot:Color
+        'REDRIE' ; 
+
+    cot:BatteriesNumberIncluded
+        '1' ; 
+
+    cot:MaxCameraResolution
+        '1080P' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:Gtin
+        '6972513108549' ; 
+
+    cot:OperatingFrequencyWiFi
+        '1 GHz' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+.
+cod:productMLB15543905 a owl:Class, cod:Instance;
+    cot:Brand
+        'Global Drone' ; 
+
+    cot:Model
+        'S5' ; 
+
+    cot:Color
+        'White' ; 
+
+    cot:BatteriesNumberIncluded
+        '1' ; 
+
+    cot:MaxCameraResolution
+        'Full HD' ; 
+
+    cot:MainColor
+        'Branco' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '15 m' ; 
+
+    cot:Gtin
+        '766871369867' ; 
+
+    cot:EnginesNumber
+        '4' ; 
+
+.
+cod:productMLB65739407 a owl:Class, cod:Instance;
+    cot:Manufacturer
+        'LOQFGDW' ; 
+
+    cot:Brand
+        'LOQFGDW' ; 
+
+    cot:Model
+        'LOQFGDW' ; 
+
+    cot:AlphanumericModel
+        'LOQFGDW' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:MaxCameraResolution
+        'SD' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Não' ; 
+
+    cot:WithWiFi
+        'Não' ; 
+
+    cot:WithRemoteControl
+        'Não' ; 
+
+    cot:IsMini
+        'Não' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Não' ; 
+
+    cot:MaxFlightTime
+        '1 h' ; 
+
+    cot:Gtin
+        '760374636785' ; 
+
+    cot:IncludesAccessories
+        'Não' ; 
+
+    cot:AccessoriesIncluded
+        'Controle remoto' ; 
+
+    cot:WithDualCamera
+        'Não' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAutoReturnFunction
+        'Não' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithFollowMeFunction
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+    cot:EnginesNumber
+        '4' ; 
+
+    cot:RecommendedUses
+        'Exteriores', 'Fotografia', 'Vídeo', 'iniciantes', 'Crianças' ; 
+
+    cot:AmbientsUse
+        'Exterior' ; 
+
+.
+cod:productMLB46477414 a owl:Class, cod:Instance;
+    cot:Brand
+        'REDRIE' ; 
+
+    cot:Model
+        'Drone plegable' ; 
+
+    cot:Color
+        'Prateado' ; 
+
+    cot:MaxCameraResolution
+        'HD' ; 
+
+    cot:MainColor
+        'Prateado' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Não' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '18 m' ; 
+
+    cot:Gtin
+        '6977254901596' ; 
+
+    cot:AccessoriesIncluded
+        'Controle remoto', 'Manual', 'Protetores de hélices' ; 
+
+    cot:WithDualCamera
+        'Não' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAutoReturnFunction
+        'Não' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+    cot:AmbientsUse
+        'Exterior' ; 
+
+.
+cod:productMLB49445673 a owl:Class, cod:Instance;
+    cot:Manufacturer
+        'Hnstars-Us' ; 
+
+    cot:Brand
+        'Atoyx' ; 
+
+    cot:Model
+        'Mini Drone' ; 
+
+    cot:Color
+        'Amarelo' ; 
+
+    cot:BatteriesNumberIncluded
+        '3' ; 
+
+    cot:MainColor
+        'Amarelo' ; 
+
+    cot:WithCamera
+        'Não' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:Gtin
+        '2017458716702' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Não' ; 
+
+    cot:MinRecommendedAge
+        '0 anos' ; 
+
+    cot:EnginesNumber
+        '4' ; 
+
+    cot:AmbientsUse
+        'Interior', 'Exterior' ; 
+
+.
+cod:productMLB63473427 a owl:Class, cod:Instance;
+    cot:Brand
+        'REDRIE' ; 
+
+    cot:Model
+        'E88' ; 
+
+    cot:Color
+        'Obsidian' ; 
+
+    cot:BatteriesNumberIncluded
+        '2' ; 
+
+    cot:MaxCameraResolution
+        '4K' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '15 m' ; 
+
+    cot:Gtin
+        '6977254903118' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        'Controle remoto', 'Manual', 'Protetores de hélices' ; 
+
+    cot:OperatingFrequencyWiFi
+        '2.4 GHz' ; 
+
+    cot:WithDualCamera
+        'Não' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAutoReturnFunction
+        'Não' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+    cot:BatteryLife
+        '25 m' ; 
+
+    cot:RecommendedUses
+        'iniciantes', 'Captura de imagens aéreas', 'voo recreativo' ; 
+
+.
+cod:productMLB79359313 a owl:Class, cod:Instance;
+    cot:Brand
+        'Qwdqwd' ; 
+
+    cot:Model
+        'e88-gt' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:BatteriesNumberIncluded
+        '1' ; 
+
+    cot:MaxCameraResolution
+        'SD' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:Gtin
+        '00758073986324' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        'Cabo de alimentação', 'Controle remoto', 'Chave de fenda', 'Protetores de hélices' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+    cot:AmbientsUse
+        'Interior/Exterior' ; 
+
+.
+cod:productMLB62282121 a owl:Class, cod:Instance;
+    cot:Brand
+        'ZLL' ; 
+
+    cot:Model
+        'ZLL-R3-W' ; 
+
+    cot:Version
+        'baterias' ; 
+
+    cot:Color
+        'Branco' ; 
+
+    cot:BatteriesNumberIncluded
+        '2' ; 
+
+    cot:MainColor
+        'Branco' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Não' ; 
+
+    cot:WithWiFi
+        'Não' ; 
+
+    cot:WithRemoteControl
+        'Não' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Não' ; 
+
+    cot:MaxFlightTime
+        '15 m' ; 
+
+    cot:Gtin
+        '782097246249' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        'Tipo R3 de drone de fútbol', 'Baterias', 'Controle remoto', 'Fio USB', 'Cabo de carregamento', 'Manual de instruções', 'Chave de fenda' ; 
+
+    cot:OperatingFrequencyWiFi
+        '2.4 GHz' ; 
+
+    cot:WithDualCamera
+        'Não' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAutoReturnFunction
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Não' ; 
+
+    cot:MaxFlightDistance
+        '50 m' ; 
+
+    cot:BatteryLife
+        '15 m' ; 
+
+    cot:RecommendedUses
+        'Competição', 'Educação' ; 
+
+.
+cod:productMLB15543906 a owl:Class, cod:Instance;
+    cot:Brand
+        'Global Drone' ; 
+
+    cot:Model
+        'S5' ; 
+
+    cot:Color
+        'Black' ; 
+
+    cot:BatteriesNumberIncluded
+        '1' ; 
+
+    cot:MaxCameraResolution
+        'Full HD' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '15 m' ; 
+
+    cot:Gtin
+        '766871370795' ; 
+
+    cot:EnginesNumber
+        '4' ; 
+
+.
+cod:productMLB16251972 a owl:Class, cod:Instance;
+    cot:Brand
+        'Global Drone' ; 
+
+    cot:Model
+        'GW89' ; 
+
+    cot:Color
+        'Branco' ; 
+
+    cot:BatteriesNumberIncluded
+        '1' ; 
+
+    cot:MaxCameraResolution
+        'Full HD' ; 
+
+    cot:MainColor
+        'Branco' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Não' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:MaxFlightTime
+        '13 m' ; 
+
+    cot:Gtin
+        '791317154868' ; 
+
+    cot:AccessoriesIncluded
+        'Cabo de carregamento', 'Chave de fenda', 'Protetores de hélices', 'Manual', 'Hélices' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAutoReturnFunction
+        'Não' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithFollowMeFunction
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:MaxSpeed
+        '43.2 km/h' ; 
+
+    cot:MinOperatingTemperature
+        '0 °C' ; 
+
+    cot:MaxOperatingTemperature
+        '40 °C' ; 
+
+    cot:MinRecommendedAge
+        '14 anos' ; 
+
+    cot:EnginesNumber
+        '4' ; 
+
+    cot:AmbientsUse
+        'Exterior' ; 
+
+.
+cod:productMLB16251971 a owl:Class, cod:Instance;
+    cot:Brand
+        'Global Drone' ; 
+
+    cot:Model
+        'GW89' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:BatteriesNumberIncluded
+        '1' ; 
+
+    cot:MaxCameraResolution
+        'Full HD' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Não' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:MaxFlightTime
+        '13 m' ; 
+
+    cot:AccessoriesIncluded
+        'Cabo de carregamento', 'Chave de fenda', 'Protetores de hélices', 'Manual', 'Hélices' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAutoReturnFunction
+        'Não' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithFollowMeFunction
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:MaxSpeed
+        '43.2 km/h' ; 
+
+    cot:MinOperatingTemperature
+        '0 °C' ; 
+
+    cot:MaxOperatingTemperature
+        '40 °C' ; 
+
+    cot:MinRecommendedAge
+        '14 anos' ; 
+
+    cot:EnginesNumber
+        '4' ; 
+
+    cot:AmbientsUse
+        'Exterior' ; 
+
+.
+cod:productMLB75095941 a owl:Class, cod:Instance;
+    cot:Brand
+        'Drone D1 4K' ; 
+
+    cot:Line
+        'Mini' ; 
+
+    cot:Model
+        'D1 PRO Drone 4k profissional' ; 
+
+    cot:Version
+        '4k' ; 
+
+    cot:Color
+        'Branco' ; 
+
+    cot:BatteriesNumberIncluded
+        '2' ; 
+
+    cot:MaxCameraResolution
+        'HD' ; 
+
+    cot:MainColor
+        'Branco' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '33 m' ; 
+
+    cot:Gtin
+        '07903441031523' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        '2 baterias', 'Cabo USB', 'Controle remoto', 'Hélices Extras', 'sensor de obstáculo' ; 
+
+    cot:OperatingFrequencyWiFi
+        '2.4 GHz' ; 
+
+.
+cod:productMLB36798639 a owl:Class, cod:Instance;
+    cot:Manufacturer
+        'Guangdong attop technology co ltd' ; 
+
+    cot:Brand
+        'Attop' ; 
+
+    cot:Model
+        'X-pack 2' ; 
+
+    cot:Color
+        'Black' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:Gtin
+        '6942515802615' ; 
+
+.
+cod:productMLB55613358 a owl:Class, cod:Instance;
+    cot:Brand
+        'Flynova' ; 
+
+    cot:Model
+        'Spinner LED RGB - AZUL' ; 
+
+    cot:Color
+        'Vermelho' ; 
+
+    cot:ToyDroneShape
+        'Ufo' ; 
+
+    cot:BatteryAutonomy
+        '20 m' ; 
+
+    cot:ChargingTime
+        '1 h' ; 
+
+    cot:WithCamera
+        'Não' ; 
+
+    cot:WithLights
+        'Sim' ; 
+
+    cot:Gtin
+        '7890564293849' ; 
+
+    cot:RecommendedAgeGroup
+        '8-13 anos' ; 
+
+    cot:PackageDataSource
+        'CERTIFIED_MEASUREMENT' ; 
+
+    cot:IncludesUsbCable
+        'Sim' ; 
+
+.
+cod:productMLB65113725 a owl:Class, cod:Instance;
+    cot:Manufacturer
+        'Drone L930 Brushless' ; 
+
+    cot:Brand
+        'Iigenai' ; 
+
+    cot:Line
+        'Drone L930 Profissional' ; 
+
+    cot:Model
+        'Drone L930 Gn-513' ; 
+
+    cot:AlphanumericModel
+        'Drone L930 Com Tela Camera 4k' ; 
+
+    cot:Version
+        'Mini' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:BatteriesNumberIncluded
+        '2' ; 
+
+    cot:MaxCameraResolution
+        '4K' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '30 m' ; 
+
+    cot:Gtin
+        '756979695609' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        'Controle remoto', 'Manual', 'Cabo de alimentação', 'Protetores de hélices', 'Suporte para celular', 'Chave de fenda', 'Parafuso' ; 
+
+    cot:OperatingFrequencyWiFi
+        '2.4 GHz' ; 
+
+    cot:WithDualCamera
+        'Sim' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAutoReturnFunction
+        'Sim' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithFollowMeFunction
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+    cot:WithTouchscreenRemoteControl
+        'Sim' ; 
+
+    cot:AmbientsUse
+        'Exterior' ; 
+
+.
+cod:productMLB18576262 a owl:Class, cod:Instance;
+    cot:Brand
+        'Candide' ; 
+
+    cot:Model
+        'Intruder Drone H18' ; 
+
+    cot:Color
+        'Branco' ; 
+
+    cot:BatteriesNumberIncluded
+        '1' ; 
+
+    cot:MainColor
+        'Branco' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '5.5 m' ; 
+
+    cot:Gtin
+        '7897500513122' ; 
+
+    cot:AccessoriesIncluded
+        '1 carregador USB', '1 manual', '4 protetores de hélice', '1 suporte para celular', '1 chave de fenda', '4 trens de pouso', '4 hélices de reposição' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:MinRecommendedAge
+        '14 anos' ; 
+
+    cot:EnginesNumber
+        '4' ; 
+
+.
+cod:productMLB44140112 a owl:Class, cod:Instance;
+    cot:Brand
+        'Loolinn' ; 
+
+    cot:Model
+        'No especificado' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:ToyDroneShape
+        'Ufo' ; 
+
+    cot:WithCamera
+        'Não' ; 
+
+    cot:WithLights
+        'Sim' ; 
+
+    cot:IncludesControl
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Não' ; 
+
+    cot:Gtin
+        '768492333487' ; 
+
+    cot:RecommendedAgeGroup
+        '8-13 anos' ; 
+
+    cot:IncludesUsbCable
+        'Sim' ; 
+
+.
+cod:productMLB37242631 a owl:Class, cod:Instance;
+    cot:Brand
+        'Rovpro' ; 
+
+    cot:Model
+        'ROVPRO' ; 
+
+    cot:Color
+        'Drone E58' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:Gtin
+        '715444418129' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+.
+cod:productMLB66994186 a owl:Class, cod:Instance;
+    cot:Manufacturer
+        'MGC' ; 
+
+    cot:Brand
+        'Popsy' ; 
+
+    cot:Model
+        'Drone LF669 MAX' ; 
+
+    cot:Version
+        'Max' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Não' ; 
+
+    cot:WithGps
+        'Sim' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '20 m' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        'Bolsa', 'Cabo de alimentação', 'Chave de fenda', 'Controle remoto', 'Manual', 'Protetores de hélices' ; 
+
+    cot:WithDualCamera
+        'Sim' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAutoReturnFunction
+        'Sim' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithFollowMeFunction
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:IsSmartphoneControlled
+        'Não' ; 
+
+    cot:WithTouchscreenRemoteControl
+        'Sim' ; 
+
+    cot:MaxSpeed
+        '15 km/h' ; 
+
+    cot:MinOperatingTemperature
+        '0 °C' ; 
+
+    cot:MaxOperatingTemperature
+        '40 °C' ; 
+
+    cot:MinRecommendedAge
+        '14 anos' ; 
+
+    cot:WindResistance
+        '10 km/h' ; 
+
+    cot:MaxFlightDistance
+        '100 m' ; 
+
+    cot:MaxFlightHeight
+        '100 m' ; 
+
+    cot:CameraZoom
+        '50 x' ; 
+
+    cot:RemoteControlDisplaySize
+        '4.724 "' ; 
+
+    cot:BatteryLife
+        '100 m' ; 
+
+    cot:AmbientsUse
+        'Interior/Exterior' ; 
+
+.
+cod:productMLB14274721 a owl:Class, cod:Instance;
+    cot:Brand
+        'Global Drone' ; 
+
+    cot:Model
+        'GW66' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:MaxCameraResolution
+        'SD' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:OperatingFrequencyWiFi
+        '2.4 GHz' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAutoReturnFunction
+        'Sim' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:EnginesNumber
+        '4' ; 
+
+.
+cod:productMLB39013510 a owl:Class, cod:Instance;
+    cot:Brand
+        'Sritob' ; 
+
+    cot:Color
+        'Cinza' ; 
+
+    cot:BatteriesNumberIncluded
+        '1' ; 
+
+    cot:MaxCameraResolution
+        '4K' ; 
+
+    cot:MainColor
+        'Cinza' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Não' ; 
+
+    cot:Gtin
+        '708566139249', '7890018737523' ; 
+
+    cot:AccessoriesIncluded
+        'Controle remoto', 'Chave de fenda', 'Protetores de hélices' ; 
+
+    cot:WithDualCamera
+        'Sim' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+    cot:EnginesNumber
+        '4' ; 
+
+    cot:AmbientsUse
+        'Exterior' ; 
+
+.
+cod:productMLB36476452 a owl:Class, cod:Instance;
+    cot:Brand
+        'Genérica' ; 
+
+    cot:Line
+        'Mini' ; 
+
+    cot:Model
+        'K6' ; 
+
+    cot:Color
+        'Orange' ; 
+
+    cot:BatteriesNumberIncluded
+        '1' ; 
+
+    cot:MaxCameraResolution
+        '4K' ; 
+
+    cot:MainColor
+        'Cinza' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Não' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Não' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Não' ; 
+
+    cot:MaxFlightTime
+        '2.5 h' ; 
+
+    cot:AnatelHomologationNumber
+        '64571811459' ; 
+
+    cot:Gtin
+        '7400847272333' ; 
+
+    cot:AccessoriesIncluded
+        'Controle remoto, Suporte para celular' ; 
+
+    cot:WithDualCamera
+        'Não' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAutoReturnFunction
+        'Sim' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithFollowMeFunction
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+    cot:WithTouchscreenRemoteControl
+        'Não' ; 
+
+    cot:AmbientsUse
+        'Exterior' ; 
+
+.
+cod:productMLB53466811 a owl:Class, cod:Instance;
+    cot:Brand
+        'Dzxlin' ; 
+
+    cot:Model
+        'HS720' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:MaxCameraResolution
+        '4K' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Não' ; 
+
+    cot:WithGps
+        'Sim' ; 
+
+    cot:Gtin
+        '797999675011' ; 
+
+    cot:AccessoriesIncluded
+        'Controle remoto', 'Manual', 'Cabo de alimentação', 'Protetores de hélices' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+.
+cod:productMLB66746763 a owl:Class, cod:Instance;
+    cot:Brand
+        'Contixo' ; 
+
+    cot:Model
+        'F21' ; 
+
+    cot:AlphanumericModel
+        'F21' ; 
+
+    cot:Color
+        'Cinza' ; 
+
+    cot:MaxCameraResolution
+        '1080P' ; 
+
+    cot:MainColor
+        'Cinza' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        'Controle remoto', 'Maleta de transporte', 'hélices adicionais' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+.
+cod:productMLB59678493 a owl:Class, cod:Instance;
+    cot:Manufacturer
+        'Shenzhen Zero Zero Infinity Technology Co.,ltd.' ; 
+
+    cot:Brand
+        'HoverAir' ; 
+
+    cot:Model
+        'Combo Plus' ; 
+
+    cot:Color
+        'Black' ; 
+
+    cot:MaxCameraResolution
+        'Full HD' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Não' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Não' ; 
+
+    cot:MaxFlightTime
+        '10 m' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        'Baterias', 'Cabo de alimentação' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAutoReturnFunction
+        'Não' ; 
+
+    cot:With360Flip
+        'Não' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithFollowMeFunction
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Não' ; 
+
+    cot:IsFoldable
+        'Não' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+    cot:MaxSpeed
+        '24.14 km/h' ; 
+
+    cot:RecommendedUses
+        'Ciclismo', 'Skate', 'Esportes' ; 
+
+    cot:AmbientsUse
+        'Interior/Exterior' ; 
+
+.
+cod:productMLB67922170 a owl:Class, cod:Instance;
+    cot:Manufacturer
+        'FELIPE' ; 
+
+    cot:Brand
+        'Genai' ; 
+
+    cot:Line
+        'Profissional' ; 
+
+    cot:Model
+        'Gn-508' ; 
+
+    cot:AlphanumericModel
+        'GT8' ; 
+
+    cot:Version
+        '2026' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:BatteriesNumberIncluded
+        '2' ; 
+
+    cot:MaxCameraResolution
+        'HD' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '20 m' ; 
+
+    cot:Gtin
+        '00212878682398' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        'Baterias', 'Controle remoto', 'Leitor de Cartão de Memória', 'Manual' ; 
+
+    cot:OperatingFrequencyWiFi
+        '2.4 GHz' ; 
+
+    cot:WithDualCamera
+        'Sim' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAutoReturnFunction
+        'Sim' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithFollowMeFunction
+        'Sim' ; 
+
+.
+cod:productMLB79704251 a owl:Class, cod:Instance;
+    cot:Brand
+        'Speed' ; 
+
+    cot:Line
+        'Drone' ; 
+
+    cot:Model
+        'FP-Z736' ; 
+
+    cot:AlphanumericModel
+        'FP-Z736' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:MaxCameraResolution
+        '4K' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:WithGps
+        'Sim' ; 
+
+    cot:Gtin
+        '00906949014897' ; 
+
+    cot:WithAutoReturnFunction
+        'Sim' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+    cot:AmbientsUse
+        'Interior/Exterior' ; 
+
+.
+cod:productMLB15019138 a owl:Class, cod:Instance;
+    cot:Brand
+        'Archos' ; 
+
+    cot:Model
+        'Drone' ; 
+
+    cot:Color
+        'Preto/Verde' ; 
+
+    cot:BatteriesNumberIncluded
+        '1' ; 
+
+    cot:MaxCameraResolution
+        'HD' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '9 m' ; 
+
+    cot:Gtin
+        '690590033092' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:MaxSpeed
+        '27.72 km/h' ; 
+
+    cot:EnginesNumber
+        '4' ; 
+
+.
+cod:productMLB35278054 a owl:Class, cod:Instance;
+    cot:Brand
+        'XHover' ; 
+
+    cot:Line
+        'Target FX' ; 
+
+    cot:Model
+        'Hovertech | Fotorama' ; 
+
+    cot:Version
+        'Target FX | Insek' ; 
+
+    cot:Color
+        'Amarelo' ; 
+
+    cot:MainColor
+        'Amarelo' ; 
+
+    cot:WithCamera
+        'Não' ; 
+
+    cot:WithWiFi
+        'Não' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Não' ; 
+
+    cot:Gtin
+        '730002008413' ; 
+
+.
+cod:productMLB48815149 a owl:Class, cod:Instance;
+    cot:Brand
+        'BetaFPV' ; 
+
+    cot:Model
+        'Dron sin escobillas Aquila16' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:BatteriesNumberIncluded
+        '2' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Não' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '8 m' ; 
+
+    cot:Gtin
+        '2017443291603' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Não' ; 
+
+    cot:MinRecommendedAge
+        '12 anos' ; 
+
+    cot:MaxFlightDistance
+        '200 m' ; 
+
+    cot:AmbientsUse
+        'Interior' ; 
+
+.
+cod:productMLB26695488 a owl:Class, cod:Instance;
+    cot:Brand
+        'Tenxind' ; 
+
+    cot:Line
+        'Drone' ; 
+
+    cot:Model
+        'TXD-E88' ; 
+
+    cot:Version
+        'With camera' ; 
+
+    cot:Color
+        'Cinza' ; 
+
+    cot:BatteriesNumberIncluded
+        '1' ; 
+
+    cot:MainColor
+        'Cinza' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Não' ; 
+
+    cot:MaxFlightTime
+        '20 m' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        '4 protetores de hélice', '8 hélices de reposição', '1 chave de fenda', '1 carregador', '1 manual' ; 
+
+    cot:WithDualCamera
+        'Não' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAutoReturnFunction
+        'Sim' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithFollowMeFunction
+        'Não' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+    cot:EnginesNumber
+        '4' ; 
+
+    cot:AmbientsUse
+        'Interior/Exterior' ; 
+
+.
+cod:productMLB81093777 a owl:Class, cod:Instance;
+    cot:Brand
+        'DLI' ; 
+
+    cot:Line
+        'Preto' ; 
+
+    cot:Model
+        'E88 Pro' ; 
+
+    cot:AlphanumericModel
+        'E88' ; 
+
+    cot:Version
+        'Pro' ; 
+
+    cot:Color
+        'Cinza' ; 
+
+    cot:BatteriesNumberIncluded
+        '2' ; 
+
+    cot:MaxCameraResolution
+        'HD' ; 
+
+    cot:MainColor
+        'Cinza' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Não' ; 
+
+    cot:MaxFlightTime
+        '5 m' ; 
+
+    cot:AnatelHomologationNumber
+        '196972214108' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        '2 baterias' ; 
+
+    cot:OperatingFrequencyWiFi
+        '2.4 GHz' ; 
+
+.
+cod:productMLB27909038 a owl:Class, cod:Instance;
+    cot:Brand
+        'Suono' ; 
+
+    cot:Model
+        'Drone' ; 
+
+    cot:Color
+        'Branco' ; 
+
+    cot:BatteriesNumberIncluded
+        '1' ; 
+
+    cot:MaxCameraResolution
+        'HD' ; 
+
+    cot:MainColor
+        'Branco' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '5 m' ; 
+
+    cot:AccessoriesIncluded
+        '1 carregador USB' ; 
+
+    cot:OperatingFrequencyWiFi
+        '2.4 GHz' ; 
+
+    cot:WithDualCamera
+        'Não' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAutoReturnFunction
+        'Não' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithFollowMeFunction
+        'Não' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Não' ; 
+
+    cot:IsSmartphoneControlled
+        'Não' ; 
+
+    cot:MinRecommendedAge
+        '14 anos' ; 
+
+    cot:MaxFlightDistance
+        '80 m' ; 
+
+    cot:EnginesNumber
+        '4' ; 
+
+    cot:AmbientsUse
+        'Interior', 'Exterior' ; 
+
+.
+cod:productMLB64253906 a owl:Class, cod:Instance;
+    cot:Manufacturer
+        'Iigenai' ; 
+
+    cot:Brand
+        'Drone ZD012' ; 
+
+    cot:Line
+        'Drone ZD012 Brushles' ; 
+
+    cot:Model
+        'Drone ZD012 GN-512' ; 
+
+    cot:AlphanumericModel
+        'Drone ZD012 Gps' ; 
+
+    cot:Version
+        'ZD012 GN-512 Drone' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:BatteriesNumberIncluded
+        '2' ; 
+
+    cot:MaxCameraResolution
+        '4K' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Sim' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '30 m' ; 
+
+    cot:Gtin
+        '756979695593' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        'Controle remoto', 'Manual', 'Suporte para celular', 'Protetores de hélices' ; 
+
+    cot:OperatingFrequencyWiFi
+        '2.4 GHz' ; 
+
+    cot:WithDualCamera
+        'Sim' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAutoReturnFunction
+        'Sim' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithFollowMeFunction
+        'Sim' ; 
+
+.
+cod:productMLB35395486 a owl:Class, cod:Instance;
+    cot:Brand
+        'Genérica' ; 
+
+    cot:Line
+        'Negro' ; 
+
+    cot:Model
+        'ML14-045' ; 
+
+    cot:Version
+        'chica' ; 
+
+    cot:Color
+        'Azul' ; 
+
+    cot:BatteriesNumberIncluded
+        '2' ; 
+
+    cot:MaxCameraResolution
+        '1080P' ; 
+
+    cot:MainColor
+        'Azul' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '15 m' ; 
+
+    cot:Gtin
+        '6972304389096' ; 
+
+    cot:WithDualCamera
+        'Não' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAutoReturnFunction
+        'Não' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithFollowMeFunction
+        'Não' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+    cot:WithTouchscreenRemoteControl
+        'Não' ; 
+
+    cot:AmbientsUse
+        'Exterior' ; 
+
+.
+cod:productMLB13078271 a owl:Class, cod:Instance;
+    cot:Brand
+        'DGL Toys' ; 
+
+    cot:Line
+        'Call of Duty' ; 
+
+    cot:Model
+        'Guardian WiFi Drone' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:Gtin
+        '888255167576' ; 
+
+    cot:EnginesNumber
+        '4' ; 
+
+.
+cod:productMLB18447203 a owl:Class, cod:Instance;
+    cot:Brand
+        'Global Drone' ; 
+
+    cot:Model
+        'GD93 Pro' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:MaxCameraResolution
+        '6K' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Não' ; 
+
+    cot:WithGps
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '30 m' ; 
+
+    cot:AccessoriesIncluded
+        '1 chave de fenda', '2 hélices de reposição', '1 manual' ; 
+
+    cot:OperatingFrequencyWiFi
+        '5 GHz' ; 
+
+    cot:WithDualCamera
+        'Sim' ; 
+
+    cot:WithAutoReturnFunction
+        'Sim' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithFollowMeFunction
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+    cot:MinRecommendedAge
+        '14 anos' ; 
+
+    cot:MaxFlightDistance
+        '1.2 km' ; 
+
+    cot:MaxFlightHeight
+        '500 m' ; 
+
+    cot:CameraZoom
+        '50 x' ; 
+
+    cot:EnginesNumber
+        '4' ; 
+
+    cot:AmbientsUse
+        'Interior', 'Exterior' ; 
+
+.
+cod:productMLB38746567 a owl:Class, cod:Instance;
+    cot:Brand
+        'Dyngshoo' ; 
+
+    cot:Line
+        'Model' ; 
+
+    cot:Model
+        'Obstacle Avoidance Drone V162' ; 
+
+    cot:AlphanumericModel
+        'V162' ; 
+
+    cot:Color
+        'Duas baterias' ; 
+
+    cot:BatteriesNumberIncluded
+        '0' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Não' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '0 h' ; 
+
+    cot:Gtin
+        '709414527393' ; 
+
+    cot:WithDualCamera
+        'Não' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAutoReturnFunction
+        'Sim' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+    cot:EnginesNumber
+        '4' ; 
+
+    cot:AmbientsUse
+        'Exterior' ; 
+
+.
+cod:productMLB29422098 a owl:Class, cod:Instance;
+    cot:Brand
+        'HeiyRC' ; 
+
+    cot:Model
+        'MAX1602*4' ; 
+
+    cot:SaleFormat
+        'Pack' ; 
+
+    cot:UnitsPerPack
+        '8' ; 
+
+    cot:WithLedLights
+        'Não' ; 
+
+    cot:Gtin
+        '766330536489' ; 
+
+.
+cod:productMLB14145896 a owl:Class, cod:Instance;
+    cot:Brand
+        'Xiaomi' ; 
+
+    cot:Model
+        'Mi Drone' ; 
+
+    cot:AlphanumericModel
+        'MJSZFXQ02FM' ; 
+
+    cot:Color
+        'Branco' ; 
+
+    cot:BatteriesNumberIncluded
+        '1' ; 
+
+    cot:MaxCameraResolution
+        '4K' ; 
+
+    cot:MainColor
+        'Branco' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:WithGps
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '27 m' ; 
+
+    cot:Gtin
+        '6970244522009' ; 
+
+    cot:AccessoriesIncluded
+        '1 câmera', '4 hélices', '4 protetores de hélice', '1 carregador', '1 cabo USB', '1 chave inglesa', '1 chave de fenda', '10 parafusos' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAutoReturnFunction
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:MaxSpeed
+        '64.8 km/h' ; 
+
+    cot:MinOperatingTemperature
+        '0 °C' ; 
+
+    cot:MaxOperatingTemperature
+        '40 °C' ; 
+
+    cot:MaxFlightDistance
+        '500 m' ; 
+
+    cot:MaxFlightHeight
+        '120 m' ; 
+
+    cot:EnginesNumber
+        '4' ; 
+
+.
+cod:productMLB15549121 a owl:Class, cod:Instance;
+    cot:Brand
+        'Sky Viper' ; 
+
+    cot:Model
+        'DASH Nano Drone' ; 
+
+    cot:Color
+        'Black/Green' ; 
+
+    cot:BatteriesNumberIncluded
+        '1' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Não' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:Gtin
+        '816322019428' ; 
+
+    cot:EnginesNumber
+        '4' ; 
+
+.
+cod:productMLB21910156 a owl:Class, cod:Instance;
+    cot:Brand
+        'Genérica' ; 
+
+    cot:Line
+        'Drone' ; 
+
+    cot:Model
+        'AFD' ; 
+
+    cot:Color
+        'Bege' ; 
+
+    cot:BatteriesNumberIncluded
+        '1' ; 
+
+    cot:MaxCameraResolution
+        '4K' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '18 m' ; 
+
+    cot:Gtin
+        '709974704081' ; 
+
+    cot:OperatingFrequencyWiFi
+        '2.4 GHz' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+.
+cod:productMLB17464533 a owl:Class, cod:Instance;
+    cot:Brand
+        'Global Drone' ; 
+
+    cot:Model
+        'GD89' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:BatteriesNumberIncluded
+        '1' ; 
+
+    cot:MaxCameraResolution
+        'SD' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Não' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '15 m' ; 
+
+    cot:Gtin
+        '7427097513962' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        '1 cabo do carregador', '1 chave de fenda', '4 protetores de hélice', '2 hélices', '1 manual' ; 
+
+    cot:OperatingFrequencyWiFi
+        '2.4 GHz' ; 
+
+    cot:WithDualCamera
+        'Não' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAutoReturnFunction
+        'Sim' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithFollowMeFunction
+        'Não' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+    cot:WithTouchscreenRemoteControl
+        'Não' ; 
+
+    cot:MaxSpeed
+        '13 km/h' ; 
+
+    cot:MinRecommendedAge
+        '14 anos' ; 
+
+    cot:MaxFlightDistance
+        '100 m' ; 
+
+    cot:MaxFlightHeight
+        '120 m' ; 
+
+    cot:EnginesNumber
+        '4' ; 
+
+    cot:AmbientsUse
+        'Exterior' ; 
+
+.
+cod:productMLB17464532 a owl:Class, cod:Instance;
+    cot:Brand
+        'Global Drone' ; 
+
+    cot:Model
+        'GD89' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:BatteriesNumberIncluded
+        '1' ; 
+
+    cot:MaxCameraResolution
+        'HD' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Não' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '15 m' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        '1 cabo do carregador', '1 chave de fenda', '4 protetores de hélice', '2 hélices', '1 manual' ; 
+
+    cot:OperatingFrequencyWiFi
+        '2.4 GHz' ; 
+
+    cot:WithDualCamera
+        'Não' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAutoReturnFunction
+        'Sim' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithFollowMeFunction
+        'Não' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+    cot:WithTouchscreenRemoteControl
+        'Não' ; 
+
+    cot:MaxSpeed
+        '13 km/h' ; 
+
+    cot:MinRecommendedAge
+        '14 anos' ; 
+
+    cot:MaxFlightDistance
+        '100 m' ; 
+
+    cot:MaxFlightHeight
+        '120 m' ; 
+
+    cot:EnginesNumber
+        '4' ; 
+
+    cot:AmbientsUse
+        'Exterior' ; 
+
+.
+cod:productMLB44236055 a owl:Class, cod:Instance;
+    cot:Brand
+        'Viess' ; 
+
+    cot:Model
+        'WH0365' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:MaxCameraResolution
+        'HD' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:Gtin
+        '717022855036' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:AmbientsUse
+        'Interior', 'Exterior' ; 
+
+.
+cod:productMLB59638251 a owl:Class, cod:Instance;
+    cot:Brand
+        'Jauarta' ; 
+
+    cot:Model
+        'Jauartawtfuib32q1' ; 
+
+    cot:SaleFormat
+        'Unidade' ; 
+
+    cot:UnitsPerPack
+        '1' ; 
+
+    cot:BatteryCapacity
+        '3 Ah' ; 
+
+    cot:WithLedIndicator
+        'Sim' ; 
+
+    cot:BatteryType
+        'Íon de lítio' ; 
+
+    cot:BatteryVoltage
+        '7.4V' ; 
+
+    cot:Weight
+        '453.592 g' ; 
+
+    cot:IsFlammable
+        'Sim' ; 
+
+.
+cod:productMLB19757797 a owl:Class, cod:Instance;
+    cot:Brand
+        'Suono' ; 
+
+    cot:Model
+        'Drone' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:BatteriesNumberIncluded
+        '1' ; 
+
+    cot:MaxCameraResolution
+        'HD' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '5 m' ; 
+
+    cot:AccessoriesIncluded
+        '1 carregador USB' ; 
+
+    cot:OperatingFrequencyWiFi
+        '2.4 GHz' ; 
+
+    cot:WithDualCamera
+        'Não' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAutoReturnFunction
+        'Não' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithFollowMeFunction
+        'Não' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Não' ; 
+
+    cot:IsSmartphoneControlled
+        'Não' ; 
+
+    cot:MinRecommendedAge
+        '14 anos' ; 
+
+    cot:MaxFlightDistance
+        '80 m' ; 
+
+    cot:EnginesNumber
+        '4' ; 
+
+    cot:AmbientsUse
+        'Interior', 'Exterior' ; 
+
+.
+cod:productMLB67824330 a owl:Class, cod:Instance;
+    cot:Brand
+        'FLsh' ; 
+
+    cot:Line
+        '8k' ; 
+
+    cot:Model
+        'Drone Com Camera Drone' ; 
+
+    cot:AlphanumericModel
+        'A17' ; 
+
+    cot:Version
+        'mini drone' ; 
+
+    cot:Color
+        'Cinza' ; 
+
+    cot:BatteriesNumberIncluded
+        '2' ; 
+
+    cot:MaxCameraResolution
+        'HD' ; 
+
+    cot:MainColor
+        'Cinza' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:Gtin
+        '00146167980677' ; 
+
+    cot:OperatingFrequencyWiFi
+        '2.4 GHz' ; 
+
+.
+cod:productMLB17464531 a owl:Class, cod:Instance;
+    cot:Brand
+        'Global Drone' ; 
+
+    cot:Model
+        'GD89' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:BatteriesNumberIncluded
+        '1' ; 
+
+    cot:MaxCameraResolution
+        'Full HD' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Não' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '15 m' ; 
+
+    cot:Gtin
+        '785236454581', '71477567624' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        '1 cabo do carregador', '1 chave de fenda', '4 protetores de hélice', '2 hélices', '1 manual' ; 
+
+    cot:OperatingFrequencyWiFi
+        '2.4 GHz' ; 
+
+    cot:WithDualCamera
+        'Não' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAutoReturnFunction
+        'Sim' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithFollowMeFunction
+        'Não' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+    cot:WithTouchscreenRemoteControl
+        'Não' ; 
+
+    cot:MaxSpeed
+        '13 km/h' ; 
+
+    cot:MinRecommendedAge
+        '14 anos' ; 
+
+    cot:MaxFlightDistance
+        '100 m' ; 
+
+    cot:MaxFlightHeight
+        '120 m' ; 
+
+    cot:EnginesNumber
+        '4' ; 
+
+    cot:AmbientsUse
+        'Exterior' ; 
+
+.
+cod:productMLB12259354 a owl:Class, cod:Instance;
+    cot:Brand
+        'Taaiw' ; 
+
+    cot:Model
+        'T2G' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Não' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:EnginesNumber
+        '4' ; 
+
+.
+cod:productMLB21019687 a owl:Class, cod:Instance;
+    cot:Brand
+        'Candide' ; 
+
+    cot:Line
+        'Drone' ; 
+
+    cot:Model
+        'Drone UFO' ; 
+
+    cot:Version
+        'Ufo' ; 
+
+    cot:Color
+        'Azul' ; 
+
+    cot:MainColor
+        'Azul' ; 
+
+    cot:WithCamera
+        'Não' ; 
+
+    cot:WithWiFi
+        'Não' ; 
+
+    cot:WithRemoteControl
+        'Não' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:MaxFlightTime
+        '15 m' ; 
+
+    cot:Gtin
+        '7897500511043' ; 
+
+.
+cod:productMLB69356965 a owl:Class, cod:Instance;
+    cot:Brand
+        'Ourlife' ; 
+
+    cot:Line
+        'Mini Drone' ; 
+
+    cot:Model
+        '8M' ; 
+
+    cot:AlphanumericModel
+        '8M PRO' ; 
+
+    cot:Version
+        '5.0' ; 
+
+    cot:BatteriesNumberIncluded
+        '3' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Sim' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '50 m' ; 
+
+    cot:Gtin
+        '05019951075666' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:OperatingFrequencyWiFi
+        '5 GHz' ; 
+
+    cot:WithDualCamera
+        'Sim' ; 
+
+    cot:WithFollowMeFunction
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:CameraZoom
+        '50 x' ; 
+
+    cot:AmbientsUse
+        'Interior/Exterior' ; 
+
+.
+cod:productMLB58334251 a owl:Class, cod:Instance;
+    cot:Manufacturer
+        'camera para drone profissional' ; 
+
+    cot:Brand
+        'Iigenai' ; 
+
+    cot:Line
+        'DRONE COM CAMERA' ; 
+
+    cot:Model
+        'Mini drone XT606' ; 
+
+    cot:AlphanumericModel
+        'drone xt606' ; 
+
+    cot:Version
+        'Drone xt606 Profissional' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:BatteriesNumberIncluded
+        '2' ; 
+
+    cot:MaxCameraResolution
+        '4K' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '12 m' ; 
+
+    cot:Gtin
+        '739727587777' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        'Controle remoto', 'Cabo de alimentação', 'Protetores de hélices' ; 
+
+    cot:PackageDataSource
+        'CERTIFIED_MEASUREMENT' ; 
+
+    cot:OperatingFrequencyWiFi
+        '2.4 GHz' ; 
+
+    cot:WithDualCamera
+        'Sim' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAutoReturnFunction
+        'Não' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithFollowMeFunction
+        'Não' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+    cot:BatteryLife
+        '18 m' ; 
+
+    cot:EnginesNumber
+        '4' ; 
+
+    cot:RecommendedUses
+        'Fotografia' ; 
+
+.
+cod:productMLB40552227 a owl:Class, cod:Instance;
+    cot:Manufacturer
+        'Genérica' ; 
+
+    cot:Brand
+        'EOLAND' ; 
+
+    cot:Line
+        'Drone' ; 
+
+    cot:Model
+        '998' ; 
+
+    cot:AlphanumericModel
+        '998' ; 
+
+    cot:Version
+        '998Pro' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:BatteriesNumberIncluded
+        '1' ; 
+
+    cot:MaxCameraResolution
+        '4K' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '10 m' ; 
+
+    cot:Gtin
+        '8850155011121' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        'Controle remoto' ; 
+
+    cot:OperatingFrequencyWiFi
+        '2.4 GHz' ; 
+
+    cot:WithDualCamera
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+    cot:AmbientsUse
+        'Exterior' ; 
+
+.
+cod:productMLB62644311 a owl:Class, cod:Instance;
+    cot:Manufacturer
+        '2.4 GHz' ; 
+
+    cot:Brand
+        'Iigenai' ; 
+
+    cot:Line
+        'Mini' ; 
+
+    cot:Model
+        'S1s' ; 
+
+    cot:AlphanumericModel
+        'Mini Drone S1s' ; 
+
+    cot:Version
+        'mini drone' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:BatteriesNumberIncluded
+        '2' ; 
+
+    cot:MaxCameraResolution
+        '4K' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '12 m' ; 
+
+    cot:Gtin
+        '756735061518' ; 
+
+    cot:OperatingFrequencyWiFi
+        '2.4 GHz' ; 
+
+    cot:WithDualCamera
+        'Sim' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAutoReturnFunction
+        'Sim' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithFollowMeFunction
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+.
+cod:productMLB66816815 a owl:Class, cod:Instance;
+    cot:Manufacturer
+        'Drone S+ Com GPS' ; 
+
+    cot:Brand
+        'Drone camera S+' ; 
+
+    cot:Line
+        'Drone Profissional' ; 
+
+    cot:Model
+        'Drone com camera' ; 
+
+    cot:AlphanumericModel
+        'drone com camera,drone com gps' ; 
+
+    cot:Version
+        'Drone S+' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:BatteriesNumberIncluded
+        '2' ; 
+
+    cot:MaxCameraResolution
+        '6K' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Não' ; 
+
+    cot:WithGps
+        'Sim' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '25 m' ; 
+
+    cot:Gtin
+        '00761610679320' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        'Controle remoto', 'Manual', 'Suporte para celular', 'Chave de fenda', 'Cabo de alimentação', 'Protetores de hélices' ; 
+
+    cot:OperatingFrequencyWiFi
+        '2.4 GHz' ; 
+
+    cot:WithDualCamera
+        'Sim' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAutoReturnFunction
+        'Sim' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithFollowMeFunction
+        'Sim' ; 
+
+.
+cod:productMLB68565727 a owl:Class, cod:Instance;
+    cot:Brand
+        'Axnen' ; 
+
+    cot:Model
+        'KE-CZ07' ; 
+
+    cot:Color
+        'Branco' ; 
+
+    cot:BatteriesNumberIncluded
+        '2' ; 
+
+    cot:MaxCameraResolution
+        '4K' ; 
+
+    cot:MainColor
+        'Branco' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '20 m' ; 
+
+    cot:Gtin
+        '00782765768295' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        'Controle remoto', 'Manual' ; 
+
+    cot:WithDualCamera
+        'Sim' ; 
+
+    cot:WithPropellersProtector
+        'Não' ; 
+
+    cot:WithAutoReturnFunction
+        'Sim' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithFollowMeFunction
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+    cot:WithTouchscreenRemoteControl
+        'Não' ; 
+
+    cot:CameraZoom
+        '50 x' ; 
+
+    cot:BatteryLife
+        '10 m' ; 
+
+    cot:AmbientsUse
+        'Interior/Exterior' ; 
+
+.
+cod:productMLB68569719 a owl:Class, cod:Instance;
+    cot:Brand
+        'Axnen' ; 
+
+    cot:Model
+        'G27-Yellow' ; 
+
+    cot:Color
+        'Amarelo' ; 
+
+    cot:BatteriesNumberIncluded
+        '2' ; 
+
+    cot:MainColor
+        'Amarelo' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Não' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:Gtin
+        '00782765768301' ; 
+
+    cot:AccessoriesIncluded
+        'Controle remoto', 'Manual' ; 
+
+    cot:WithDualCamera
+        'Não' ; 
+
+    cot:WithPropellersProtector
+        'Não' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Não' ; 
+
+    cot:WithTouchscreenRemoteControl
+        'Não' ; 
+
+    cot:BatteryLife
+        '10 m' ; 
+
+    cot:AmbientsUse
+        'Interior/Exterior' ; 
+
+.
+cod:productMLB25731014 a owl:Class, cod:Instance;
+    cot:Brand
+        'Genérica' ; 
+
+    cot:Model
+        'Drones' ; 
+
+    cot:Version
+        'H66' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:BatteriesNumberIncluded
+        '2' ; 
+
+    cot:MaxCameraResolution
+        '4K' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '20 m' ; 
+
+    cot:Gtin
+        '918629786000' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+.
+cod:productMLB35990108 a owl:Class, cod:Instance;
+    cot:Brand
+        'JEJAER' ; 
+
+    cot:Model
+        'JEJAER' ; 
+
+    cot:Color
+        'Red' ; 
+
+    cot:MainColor
+        'Vermelho' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:Gtin
+        '727146595084' ; 
+
+.
+cod:productMLB62994044 a owl:Class, cod:Instance;
+    cot:Brand
+        'PLEGBLE' ; 
+
+    cot:Model
+        'PL-710' ; 
+
+    cot:Color
+        'Branco' ; 
+
+    cot:BatteriesNumberIncluded
+        '2' ; 
+
+    cot:MaxCameraResolution
+        '4K' ; 
+
+    cot:MainColor
+        'Branco' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Não' ; 
+
+    cot:WithGps
+        'Sim' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '30 m' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        'Baterias', 'Cabo de alimentação', 'Controle remoto', 'Manual', 'Protetores de hélices' ; 
+
+    cot:OperatingFrequencyWiFi
+        '2.4 GHz' ; 
+
+    cot:WithDualCamera
+        'Não' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAutoReturnFunction
+        'Sim' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithFollowMeFunction
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+    cot:WithTouchscreenRemoteControl
+        'Sim' ; 
+
+    cot:MaxSpeed
+        '50 km/h' ; 
+
+    cot:MinOperatingTemperature
+        '-10 °C' ; 
+
+    cot:MaxOperatingTemperature
+        '40 °C' ; 
+
+    cot:WindResistance
+        '50 km/h' ; 
+
+    cot:MaxFlightDistance
+        '1 km' ; 
+
+    cot:MaxFlightHeight
+        '120 m' ; 
+
+    cot:CameraZoom
+        '4 x' ; 
+
+    cot:RemoteControlDisplaySize
+        '5 "' ; 
+
+    cot:BatteryLife
+        '30 m' ; 
+
+    cot:EnginesNumber
+        '4' ; 
+
+    cot:RecommendedUses
+        'Geologia' ; 
+
+    cot:AmbientsUse
+        'Exterior' ; 
+
+.
+cod:productMLB75124184 a owl:Class, cod:Instance;
+    cot:Brand
+        'Colina Shop' ; 
+
+    cot:Line
+        'Pequeno' ; 
+
+    cot:Model
+        'Pequeno 2.4 ghz' ; 
+
+    cot:Version
+        '6 Eixo' ; 
+
+    cot:BatteriesNumberIncluded
+        '1' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Não' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:MaxFlightTime
+        '5 m' ; 
+
+    cot:Gtin
+        '07893141526248' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        'Cabo de carregamento', 'Hélices', 'Manual' ; 
+
+    cot:OperatingFrequencyWiFi
+        '2.4 GHz' ; 
+
+    cot:WithDualCamera
+        'Não' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAutoReturnFunction
+        'Sim' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Não' ; 
+
+    cot:WithFollowMeFunction
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Não' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:IsSmartphoneControlled
+        'Não' ; 
+
+    cot:WithTouchscreenRemoteControl
+        'Não' ; 
+
+    cot:MinRecommendedAge
+        '14 anos' ; 
+
+    cot:BatteryLife
+        '298800 ms' ; 
+
+    cot:EnginesNumber
+        '4' ; 
+
+    cot:RecommendedUses
+        'Uso interno' ; 
+
+    cot:AmbientsUse
+        'Interior' ; 
+
+.
+cod:productMLB27585708 a owl:Class, cod:Instance;
+    cot:Brand
+        'Genérica' ; 
+
+    cot:Line
+        '4k' ; 
+
+    cot:Model
+        'RC Drone' ; 
+
+    cot:Version
+        'S85 WIFI' ; 
+
+    cot:Color
+        'White_1' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:Gtin
+        '7438331949799' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+.
+cod:productMLB67719044 a owl:Class, cod:Instance;
+    cot:Manufacturer
+        'Fopnew' ; 
+
+    cot:Brand
+        'Fopnew' ; 
+
+    cot:Line
+        'Mini Drone' ; 
+
+    cot:Model
+        'E99' ; 
+
+    cot:Version
+        '2.0' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '20 m' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        'Saco de armazenamento', 'Cabo de carregamento USB', 'Controle remoto', 'Chave de fenda', 'Estojo protetor', 'Manual', 'Pilhas' ; 
+
+    cot:OperatingFrequencyWiFi
+        '2.4 GHz' ; 
+
+    cot:WithDualCamera
+        'Sim' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAutoReturnFunction
+        'Sim' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+.
+cod:productMLB81093776 a owl:Class, cod:Instance;
+    cot:Brand
+        'DLI' ; 
+
+    cot:Line
+        'Preto' ; 
+
+    cot:Model
+        'E88 Pro' ; 
+
+    cot:AlphanumericModel
+        'E88' ; 
+
+    cot:Version
+        'Pro' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:BatteriesNumberIncluded
+        '2' ; 
+
+    cot:MaxCameraResolution
+        'HD' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Não' ; 
+
+    cot:MaxFlightTime
+        '5 m' ; 
+
+    cot:AnatelHomologationNumber
+        '196972214108' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        '2 baterias' ; 
+
+    cot:OperatingFrequencyWiFi
+        '2.4 GHz' ; 
+
+.
+cod:productMLB25712749 a owl:Class, cod:Instance;
+    cot:Brand
+        'Genérica' ; 
+
+    cot:Line
+        'Mini Drone' ; 
+
+    cot:Model
+        'Drones' ; 
+
+    cot:Version
+        'H66' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:BatteriesNumberIncluded
+        '3' ; 
+
+    cot:MaxCameraResolution
+        '4K' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '30 m' ; 
+
+    cot:Gtin
+        '918629786086' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+.
+cod:productMLB18538574 a owl:Class, cod:Instance;
+    cot:Brand
+        'Global Drone' ; 
+
+    cot:Model
+        'GD93' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:BatteriesNumberIncluded
+        '1' ; 
+
+    cot:MaxCameraResolution
+        '4K' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '10 m' ; 
+
+    cot:AccessoriesIncluded
+        '1 cabo USB', '1 chave de fenda', '1 bolsa de armazenamento', '4 protetores de hélice', '1 manual', '2 hélices' ; 
+
+    cot:WithDualCamera
+        'Sim' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAutoReturnFunction
+        'Sim' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+    cot:MaxFlightDistance
+        '100 m' ; 
+
+    cot:BatteryLife
+        '10 m' ; 
+
+    cot:EnginesNumber
+        '4' ; 
+
+.
+cod:productMLB65435150 a owl:Class, cod:Instance;
+    cot:Manufacturer
+        'Suntekstore' ; 
+
+    cot:Brand
+        'Suntekstore' ; 
+
+    cot:Model
+        'Peça do assento do motor' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:Gtin
+        '725691410920' ; 
+
+.
+cod:productMLB14110622 a owl:Class, cod:Instance;
+    cot:Brand
+        'Global Drone' ; 
+
+    cot:Model
+        'GW198' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:BatteriesNumberIncluded
+        '1' ; 
+
+    cot:MaxCameraResolution
+        'Full HD' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:WithGps
+        'Sim' ; 
+
+    cot:Gtin
+        '791317232597', '791336133639' ; 
+
+    cot:WithAutoReturnFunction
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:MinOperatingTemperature
+        '0 °C' ; 
+
+    cot:EnginesNumber
+        '4' ; 
+
+.
+cod:productMLB47398893 a owl:Class, cod:Instance;
+    cot:Brand
+        'Simrex' ; 
+
+    cot:Model
+        'SIMREX' ; 
+
+    cot:Color
+        'Gray' ; 
+
+    cot:BatteriesNumberIncluded
+        '2' ; 
+
+    cot:MainColor
+        'Cinza' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Não' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:Gtin
+        '6975643840297' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        'Controle remoto' ; 
+
+    cot:OperatingFrequencyWiFi
+        '1 GHz' ; 
+
+    cot:WithPropellersProtector
+        'Não' ; 
+
+    cot:WithAutoReturnFunction
+        'Não' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+    cot:EnginesNumber
+        '4' ; 
+
+.
+cod:productMLB25730621 a owl:Class, cod:Instance;
+    cot:Brand
+        'Spacekey' ; 
+
+    cot:Model
+        'drocon' ; 
+
+    cot:AlphanumericModel
+        'drocon' ; 
+
+    cot:Color
+        'Red' ; 
+
+    cot:BatteriesNumberIncluded
+        '1' ; 
+
+    cot:MainColor
+        'Vermelho' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:Gtin
+        '614324554387' ; 
+
+    cot:OperatingFrequencyWiFi
+        '1 GHz' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+.
+cod:productMLB61437685 a owl:Class, cod:Instance;
+    cot:Brand
+        'jaming' ; 
+
+    cot:Model
+        '0713' ; 
+
+    cot:Color
+        'Vermelho' ; 
+
+    cot:ToyDroneShape
+        'Ufo' ; 
+
+    cot:MinRecommendedAge
+        '8 anos' ; 
+
+    cot:BatteryAutonomy
+        '15 m' ; 
+
+    cot:ChargingTime
+        '1 h' ; 
+
+    cot:Height
+        '6 cm' ; 
+
+    cot:Width
+        '19.5 cm' ; 
+
+    cot:Length
+        '31 cm' ; 
+
+    cot:WithCamera
+        'Não' ; 
+
+    cot:WithLights
+        'Sim' ; 
+
+    cot:WithMovementSensor
+        'Não' ; 
+
+    cot:IncludesControl
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Não' ; 
+
+    cot:RecommendedAgeGroup
+        '8-13 anos' ; 
+
+    cot:IncludesUsbCable
+        'Sim' ; 
+
+.
+cod:productMLB68419551 a owl:Class, cod:Instance;
+    cot:Manufacturer
+        'Genérica' ; 
+
+    cot:Brand
+        'Smart' ; 
+
+    cot:Line
+        'S' ; 
+
+    cot:Model
+        'S191' ; 
+
+    cot:AlphanumericModel
+        'Drone' ; 
+
+    cot:Color
+        'Vermelho' ; 
+
+    cot:BatteriesNumberIncluded
+        '1' ; 
+
+    cot:MaxCameraResolution
+        'HD' ; 
+
+    cot:MainColor
+        'Vermelho' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Não' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '6 m' ; 
+
+    cot:AccessoriesIncluded
+        'Manual' ; 
+
+    cot:OperatingFrequencyWiFi
+        '2.4 GHz' ; 
+
+    cot:WithDualCamera
+        'Sim' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAutoReturnFunction
+        'Não' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+.
+cod:productMLB61124846 a owl:Class, cod:Instance;
+    cot:Brand
+        'YLFU' ; 
+
+    cot:Line
+        'Ylfu Drone FPV' ; 
+
+    cot:Model
+        'Ylfu Drone Con Camara' ; 
+
+    cot:Version
+        '1080p' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:BatteriesNumberIncluded
+        '2' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '10 m' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        'Bateria', 'Controle remoto', 'Chave de fenda', 'Manual do usuário' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Não' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+    cot:MinRecommendedAge
+        '8 anos' ; 
+
+    cot:AmbientsUse
+        'Exterior' ; 
+
+.
+cod:productMLB59485005 a owl:Class, cod:Instance;
+    cot:Brand
+        'Lnnkine' ; 
+
+    cot:Model
+        'JY08' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:MaxCameraResolution
+        '1080P' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Sim' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        'Controle remoto', 'Manual', 'Protetores de hélices' ; 
+
+    cot:WithDualCamera
+        'Sim' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithFollowMeFunction
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+    cot:AmbientsUse
+        'Exterior' ; 
+
+.
+cod:productMLB22445529 a owl:Class, cod:Instance;
+    cot:Brand
+        'Genérica' ; 
+
+    cot:Line
+        'Brushless' ; 
+
+    cot:Model
+        'Drone' ; 
+
+    cot:Color
+        'Laranja' ; 
+
+    cot:BatteriesNumberIncluded
+        '3' ; 
+
+    cot:MaxCameraResolution
+        '4K' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Sim' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '28 m' ; 
+
+    cot:Gtin
+        '88154220' ; 
+
+    cot:OperatingFrequencyWiFi
+        '2.4 GHz' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+.
+cod:productMLB36233737 a owl:Class, cod:Instance;
+    cot:Brand
+        'Attop' ; 
+
+    cot:Model
+        'no aplica' ; 
+
+    cot:BatteriesNumberIncluded
+        '1' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:Gtin
+        '6942515804848' ; 
+
+.
+cod:productMLB62727549 a owl:Class, cod:Instance;
+    cot:Manufacturer
+        'M5' ; 
+
+    cot:Brand
+        'M5 INNOVO' ; 
+
+    cot:Line
+        'Drone' ; 
+
+    cot:Model
+        'Plus' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:MaxCameraResolution
+        'HD' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Sim' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '20 m' ; 
+
+    cot:Gtin
+        '7701425321147' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        'Controle remoto', 'Manual', 'Suporte para celular', 'Chave de fenda' ; 
+
+    cot:WithDualCamera
+        'Sim' ; 
+
+    cot:WithAutoReturnFunction
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+    cot:WithTouchscreenRemoteControl
+        'Sim' ; 
+
+    cot:MaxFlightDistance
+        '100 m' ; 
+
+.
+cod:productMLB46442939 a owl:Class, cod:Instance;
+    cot:Brand
+        'Lovovia' ; 
+
+    cot:Model
+        'Drone plegable' ; 
+
+    cot:Color
+        'Rosa' ; 
+
+    cot:MainColor
+        'Rosa' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Não' ; 
+
+    cot:Gtin
+        '794000760070' ; 
+
+    cot:AccessoriesIncluded
+        'Controle remoto', 'Cabo de alimentação', 'Protetores de hélices' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+.
+cod:productMLB72197410 a owl:Class, cod:Instance;
+    cot:Brand
+        'FIJ' ; 
+
+    cot:Model
+        'FIJ-YL89-B' ; 
+
+    cot:Scale
+        '1:72' ; 
+
+    cot:Gtin
+        '00782765769353' ; 
+
+    cot:IncludesAssemblyManual
+        'Sim' ; 
+
+.
+cod:productMLB29000071 a owl:Class, cod:Instance;
+    cot:Brand
+        'DJI' ; 
+
+    cot:Line
+        'Drone dji mavic 3 cine' ; 
+
+    cot:Model
+        'Drone dji mavic 3 cine' ; 
+
+    cot:Version
+        'Mavic 3 Cine Premium' ; 
+
+    cot:Color
+        'Cinza' ; 
+
+    cot:BatteriesNumberIncluded
+        '3' ; 
+
+    cot:MainColor
+        'Cinza' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Não' ; 
+
+    cot:WithGps
+        'Sim' ; 
+
+    cot:IsFpv
+        'Não' ; 
+
+    cot:MaxFlightTime
+        '6 m' ; 
+
+    cot:Gtin
+        '7891325047367' ; 
+
+    cot:MaxSpeed
+        '68.4 km/h' ; 
+
+    cot:WindResistance
+        '28.8 km/h' ; 
+
+    cot:MaxFlightDistance
+        '30 m' ; 
+
+    cot:MaxFlightHeight
+        '5000 m' ; 
+
+    cot:BatteryLife
+        '38 m' ; 
+
+.
+cod:productMLB49726594 a owl:Class, cod:Instance;
+    cot:Brand
+        'Toysky' ; 
+
+    cot:Model
+        'X6 Pro' ; 
+
+    cot:SaleFormat
+        'Unidade' ; 
+
+    cot:UnitsPerPack
+        '1' ; 
+
+    cot:BatteryCapacity
+        '1.8 Ah' ; 
+
+    cot:Duration
+        '10 m' ; 
+
+    cot:CompatibleDrones
+        'DRONE X6 PRO' ; 
+
+    cot:WithLedIndicator
+        'Não' ; 
+
+    cot:BatteryType
+        'Bateria de lítio' ; 
+
+    cot:Gtin
+        '7798383716177' ; 
+
+    cot:IsFlammable
+        'Sim' ; 
+
+.
+cod:productMLB44248659 a owl:Class, cod:Instance;
+    cot:Brand
+        'Gadnic' ; 
+
+    cot:Line
+        'Mini Drone Plegable' ; 
+
+    cot:Model
+        '4K' ; 
+
+    cot:Version
+        'HD 1080' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:BatteriesNumberIncluded
+        '2' ; 
+
+    cot:MaxCameraResolution
+        '4K' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Não' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:Gtin
+        '3026540412261' ; 
+
+    cot:OperatingFrequencyWiFi
+        '24 GHz' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+.
+cod:productMLB46335796 a owl:Class, cod:Instance;
+    cot:Brand
+        'Thrust UAV' ; 
+
+    cot:Line
+        'Performance' ; 
+
+    cot:Model
+        'RT-500' ; 
+
+    cot:Version
+        'Sensor de Obstaculos' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:BatteriesNumberIncluded
+        '2' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Não' ; 
+
+    cot:WithWiFi
+        'Não' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '20 m' ; 
+
+    cot:Gtin
+        '18436042464026' ; 
+
+    cot:OperatingFrequencyWiFi
+        '24 GHz' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:MaxSpeed
+        '120.701 km/h' ; 
+
+    cot:EnginesNumber
+        '4' ; 
+
+    cot:AmbientsUse
+        'Exterior' ; 
+
+.
+cod:productMLB14192857 a owl:Class, cod:Instance;
+    cot:Brand
+        'SwellPro' ; 
+
+    cot:Model
+        'Splash Drone 3' ; 
+
+    cot:Version
+        'Fisherman' ; 
+
+    cot:Color
+        'Laranja' ; 
+
+    cot:BatteriesNumberIncluded
+        '1' ; 
+
+    cot:MaxCameraResolution
+        'HD' ; 
+
+    cot:MainColor
+        'Laranja' ; 
+
+    cot:DroneTypes
+        'Aéreo', 'Aquático' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:WithGps
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '18 m' ; 
+
+    cot:AnatelHomologationNumber
+        '18381810256' ; 
+
+    cot:WithAutoReturnFunction
+        'Sim' ; 
+
+    cot:WithFollowMeFunction
+        'Sim' ; 
+
+    cot:MaxSpeed
+        '57.6 km/h' ; 
+
+    cot:EnginesNumber
+        '4' ; 
+
+.
+cod:productMLB65709612 a owl:Class, cod:Instance;
+    cot:Manufacturer
+        'REDRIE' ; 
+
+    cot:Brand
+        'REDRIE' ; 
+
+    cot:Line
+        'C68' ; 
+
+    cot:Model
+        'C68' ; 
+
+    cot:AlphanumericModel
+        'C68' ; 
+
+    cot:Color
+        'Branco e verde' ; 
+
+    cot:MaxCameraResolution
+        'SD' ; 
+
+    cot:MainColor
+        'Verde' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Não' ; 
+
+    cot:WithWiFi
+        'Não' ; 
+
+    cot:WithRemoteControl
+        'Não' ; 
+
+    cot:IsMini
+        'Não' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Não' ; 
+
+    cot:Gtin
+        '6977254905433' ; 
+
+    cot:IncludesAccessories
+        'Não' ; 
+
+    cot:AccessoriesIncluded
+        'Controle remoto' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+.
+cod:productMLB60140427 a owl:Class, cod:Instance;
+    cot:Brand
+        '3t6b' ; 
+
+    cot:Line
+        'Plegable' ; 
+
+    cot:Model
+        'KF610' ; 
+
+    cot:AlphanumericModel
+        'KF610' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:BatteriesNumberIncluded
+        '2' ; 
+
+    cot:MaxCameraResolution
+        'HD' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:AmbientsUse
+        'Exterior' ; 
+
+.
+cod:productMLB68889449 a owl:Class, cod:Instance;
+    cot:Manufacturer
+        'Hytobp' ; 
+
+    cot:Brand
+        'Hytobp' ; 
+
+    cot:Model
+        'HYTOBP' ; 
+
+    cot:AlphanumericModel
+        'HYTOBP' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:MaxCameraResolution
+        'SD' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Não' ; 
+
+    cot:WithWiFi
+        'Não' ; 
+
+    cot:WithRemoteControl
+        'Não' ; 
+
+    cot:IsMini
+        'Não' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Não' ; 
+
+    cot:Gtin
+        '06977328025050' ; 
+
+    cot:IncludesAccessories
+        'Não' ; 
+
+    cot:AccessoriesIncluded
+        'Controle remoto' ; 
+
+    cot:WithDualCamera
+        'Sim' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAutoReturnFunction
+        'Sim' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithFollowMeFunction
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+    cot:WithTouchscreenRemoteControl
+        'Não' ; 
+
+    cot:MaxSpeed
+        '28.8 km/h' ; 
+
+    cot:MinOperatingTemperature
+        '0 °C' ; 
+
+    cot:MaxOperatingTemperature
+        '50 °C' ; 
+
+    cot:MinRecommendedAge
+        '8 anos' ; 
+
+    cot:WindResistance
+        '18 km/h' ; 
+
+    cot:MaxFlightDistance
+        '1.8 km' ; 
+
+    cot:MaxFlightHeight
+        '120 m' ; 
+
+    cot:CameraZoom
+        '50 x' ; 
+
+    cot:RemoteControlDisplaySize
+        '1.378 "' ; 
+
+    cot:BatteryLife
+        '20 m' ; 
+
+    cot:EnginesNumber
+        '4' ; 
+
+.
+cod:productMLB77868636 a owl:Class, cod:Instance;
+    cot:Manufacturer
+        'GoolRC' ; 
+
+    cot:Brand
+        'GoolRC' ; 
+
+    cot:Model
+        'GoolRC' ; 
+
+    cot:AlphanumericModel
+        'GoolRC' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:BatteriesNumberIncluded
+        '3' ; 
+
+    cot:MaxCameraResolution
+        'SD' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Não' ; 
+
+    cot:WithRemoteControl
+        'Não' ; 
+
+    cot:IsMini
+        'Não' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Não' ; 
+
+    cot:Gtin
+        '00677355825604' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        'Controle remoto' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+    cot:AmbientsUse
+        'Interior/Exterior' ; 
+
+.
+cod:productMLB63446810 a owl:Class, cod:Instance;
+    cot:Brand
+        'suangrc' ; 
+
+    cot:Model
+        'Drone FPV Sin Escobillas' ; 
+
+    cot:AlphanumericModel
+        'K600' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:BatteriesNumberIncluded
+        '1' ; 
+
+    cot:MaxCameraResolution
+        'HD' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Não' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '15 m' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        'Controle remoto', 'Manual', 'Cabo de alimentação', 'Protetores de hélices' ; 
+
+    cot:OperatingFrequencyWiFi
+        '2.4 GHz' ; 
+
+    cot:WithDualCamera
+        'Não' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAutoReturnFunction
+        'Não' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithFollowMeFunction
+        'Não' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+    cot:WithTouchscreenRemoteControl
+        'Não' ; 
+
+    cot:MaxSpeed
+        '30 km/h' ; 
+
+    cot:MinOperatingTemperature
+        '-10 °C' ; 
+
+    cot:MaxOperatingTemperature
+        '40 °C' ; 
+
+    cot:MinRecommendedAge
+        '14 anos' ; 
+
+    cot:MaxFlightDistance
+        '500 m' ; 
+
+    cot:MaxFlightHeight
+        '120 m' ; 
+
+    cot:RemoteControlDisplaySize
+        '4.5 "' ; 
+
+    cot:BatteryLife
+        '15 m' ; 
+
+    cot:EnginesNumber
+        '4' ; 
+
+    cot:AmbientsUse
+        'Exterior' ; 
+
+.
+cod:productMLB77407830 a owl:Class, cod:Instance;
+    cot:Manufacturer
+        'c h i n a' ; 
+
+    cot:Brand
+        'BeiyoQSZ' ; 
+
+    cot:Line
+        'Model' ; 
+
+    cot:Model
+        'E88' ; 
+
+    cot:AlphanumericModel
+        'E88' ; 
+
+    cot:Version
+        'E88' ; 
+
+    cot:Color
+        'Cinza' ; 
+
+    cot:BatteriesNumberIncluded
+        '2' ; 
+
+    cot:MaxCameraResolution
+        '4000' ; 
+
+    cot:MainColor
+        'Cinza' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '10 h' ; 
+
+    cot:AnatelHomologationNumber
+        '196972214108' ; 
+
+    cot:Gtin
+        '03006539577775' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        'Bateria * 1', 'Bolsa de armazenamento * 1', 'Cabeças de joystick*2', 'Cabo de carregamento USB×1', 'Drone*1', 'Hélices*4', 'Manual' ; 
+
+    cot:PackageDataSource
+        'CERTIFIED_MEASUREMENT' ; 
+
+    cot:OperatingFrequencyWiFi
+        '50 GHz' ; 
+
+.
+cod:productMLB77416743 a owl:Class, cod:Instance;
+    cot:Manufacturer
+        'c h i n a' ; 
+
+    cot:Brand
+        'BeiyoQSZ' ; 
+
+    cot:Line
+        'Model' ; 
+
+    cot:Model
+        'E88' ; 
+
+    cot:AlphanumericModel
+        'E88' ; 
+
+    cot:Version
+        'E88' ; 
+
+    cot:Color
+        'Laranja' ; 
+
+    cot:BatteriesNumberIncluded
+        '2' ; 
+
+    cot:MaxCameraResolution
+        '4000' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '10 h' ; 
+
+    cot:AnatelHomologationNumber
+        '196972214108' ; 
+
+    cot:Gtin
+        '03006539577768' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        'Bateria * 1', 'Bolsa de armazenamento * 1', 'Cabeças de joystick*2', 'Cabo de carregamento USB×1', 'Drone*1', 'Hélices*4', 'Manual' ; 
+
+    cot:PackageDataSource
+        'CERTIFIED_MEASUREMENT' ; 
+
+    cot:OperatingFrequencyWiFi
+        '50 GHz' ; 
+
+.
+cod:productMLB42139264 a owl:Class, cod:Instance;
+    cot:Brand
+        'IYUDBXQS' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:DronePropellerGuardsNumber
+        '4' ; 
+
+    cot:Material
+        'Plástico' ; 
+
+    cot:TotalWeight
+        '50 g' ; 
+
+    cot:Is360DegreesGuard
+        'Sim' ; 
+
+    cot:Gtin
+        '702096493901' ; 
+
+.
+cod:productMLB59196306 a owl:Class, cod:Instance;
+    cot:Manufacturer
+        'camera para drone profissional' ; 
+
+    cot:Brand
+        'ligenai' ; 
+
+    cot:Line
+        'Mini Drone' ; 
+
+    cot:Model
+        'Drone com camera s4s' ; 
+
+    cot:AlphanumericModel
+        'camera termal flir para drone' ; 
+
+    cot:Version
+        'Drone con Cámara' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:BatteriesNumberIncluded
+        '2' ; 
+
+    cot:MaxCameraResolution
+        '4K' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '10 m' ; 
+
+    cot:Gtin
+        '739727588132' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        'Controle remoto' ; 
+
+    cot:OperatingFrequencyWiFi
+        '2.4 GHz' ; 
+
+    cot:WithDualCamera
+        'Sim' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAutoReturnFunction
+        'Sim' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithFollowMeFunction
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+    cot:MaxFlightDistance
+        '100 m' ; 
+
+    cot:CameraZoom
+        '50 x' ; 
+
+    cot:EnginesNumber
+        '4' ; 
+
+    cot:AmbientsUse
+        'Interior/Exterior' ; 
+
+.
+cod:productMLB52363875 a owl:Class, cod:Instance;
+    cot:Manufacturer
+        'camera para drone profissional' ; 
+
+    cot:Brand
+        'Drone' ; 
+
+    cot:Line
+        'Mini Drone' ; 
+
+    cot:Model
+        'S2S' ; 
+
+    cot:AlphanumericModel
+        'camera termal flir para drone' ; 
+
+    cot:Version
+        'HD 480' ; 
+
+    cot:Color
+        'Branco' ; 
+
+    cot:BatteriesNumberIncluded
+        '2' ; 
+
+    cot:MaxCameraResolution
+        'HD' ; 
+
+    cot:MainColor
+        'Branco' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '10 m' ; 
+
+    cot:Gtin
+        '758209729351', '758209729467', '758209729634', '747732086765' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        'Controle remoto' ; 
+
+    cot:PackageDataSource
+        'CERTIFIED_MEASUREMENT' ; 
+
+    cot:OperatingFrequencyWiFi
+        '2.4 GHz' ; 
+
+    cot:WithDualCamera
+        'Sim' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithFollowMeFunction
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+    cot:MinRecommendedAge
+        '14 anos' ; 
+
+    cot:MaxFlightHeight
+        '100 m' ; 
+
+    cot:BatteryLife
+        '10 m' ; 
+
+    cot:EnginesNumber
+        '2' ; 
+
+.
+cod:productMLB58135540 a owl:Class, cod:Instance;
+    cot:Manufacturer
+        'camera para drone profissional' ; 
+
+    cot:Brand
+        'ligenai' ; 
+
+    cot:Line
+        'Mini drone XT606' ; 
+
+    cot:Model
+        'Drone com camera' ; 
+
+    cot:AlphanumericModel
+        'Drone xt606 Profissional' ; 
+
+    cot:Version
+        'drone xt606' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:BatteriesNumberIncluded
+        '2' ; 
+
+    cot:MaxCameraResolution
+        '4K' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '15 m' ; 
+
+    cot:Gtin
+        '739727587708' ; 
+
+    cot:OperatingFrequencyWiFi
+        '2.4 GHz' ; 
+
+    cot:WithDualCamera
+        'Não' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAutoReturnFunction
+        'Sim' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithFollowMeFunction
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+    cot:WithTouchscreenRemoteControl
+        'Sim' ; 
+
+.
+cod:productMLB63066926 a owl:Class, cod:Instance;
+    cot:Manufacturer
+        'Drone E88 Drone' ; 
+
+    cot:Brand
+        'IIsank' ; 
+
+    cot:Line
+        'Profissional Drone E88' ; 
+
+    cot:Model
+        'Drone E88' ; 
+
+    cot:AlphanumericModel
+        'mini drone profissional' ; 
+
+    cot:Version
+        'Drone E88 2 Baterias Brushless' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:BatteriesNumberIncluded
+        '2' ; 
+
+    cot:MaxCameraResolution
+        '4K' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '30 m' ; 
+
+    cot:Gtin
+        '769230808830' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        'Controle remoto', 'Manual', 'Suporte para celular', 'Chave de fenda', 'Cabo de alimentação', 'Protetores de hélices' ; 
+
+    cot:OperatingFrequencyWiFi
+        '2.4 GHz' ; 
+
+    cot:WithDualCamera
+        'Sim' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAutoReturnFunction
+        'Sim' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithFollowMeFunction
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+.
+cod:productMLB45750666 a owl:Class, cod:Instance;
+    cot:Brand
+        'Cheerwing' ; 
+
+    cot:Line
+        'CW10-RED' ; 
+
+    cot:Model
+        'CW10-RED' ; 
+
+    cot:Color
+        'Vermelho' ; 
+
+    cot:BatteriesNumberIncluded
+        '3' ; 
+
+    cot:MainColor
+        'Vermelho' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Não' ; 
+
+    cot:WithWiFi
+        'Não' ; 
+
+    cot:WithRemoteControl
+        'Não' ; 
+
+    cot:IsMini
+        'Não' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Não' ; 
+
+    cot:Gtin
+        '6971192211564' ; 
+
+    cot:AccessoriesIncluded
+        'Controle remoto' ; 
+
+    cot:WithDualCamera
+        'Não' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAutoReturnFunction
+        'Não' ; 
+
+    cot:With360Flip
+        'Não' ; 
+
+    cot:WithAltitudeHold
+        'Não' ; 
+
+    cot:WithFollowMeFunction
+        'Não' ; 
+
+    cot:WithHeadlessMode
+        'Não' ; 
+
+    cot:IsFoldable
+        'Não' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+    cot:WithTouchscreenRemoteControl
+        'Não' ; 
+
+    cot:AmbientsUse
+        'Exterior' ; 
+
+.
+cod:productMLB23232436 a owl:Class, cod:Instance;
+    cot:Brand
+        'Genérica' ; 
+
+    cot:Line
+        'Drone' ; 
+
+    cot:Model
+        'RC Drone' ; 
+
+    cot:Version
+        'Mini' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:Gtin
+        '777723822089' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+.
+cod:productMLB66428058 a owl:Class, cod:Instance;
+    cot:Brand
+        'Tec Wurenju' ; 
+
+    cot:Model
+        'Drone Max' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:Gtin
+        '00731029692357' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        'Controle remoto', 'Manual', 'Cabo de alimentação', 'Protetores de hélices' ; 
+
+    cot:WithDualCamera
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+.
+cod:productMLB79392346 a owl:Class, cod:Instance;
+    cot:Brand
+        'Lyzrc' ; 
+
+    cot:Model
+        'GT8' ; 
+
+    cot:AlphanumericModel
+        'GT8 Com OAS' ; 
+
+    cot:Color
+        'Azul' ; 
+
+    cot:BatteriesNumberIncluded
+        '2' ; 
+
+    cot:MaxCameraResolution
+        '4K' ; 
+
+    cot:MainColor
+        'Azul' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Não' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '12 m' ; 
+
+    cot:Gtin
+        '00782765770724' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        '1 Controle remoto com tela integrada', '1 cartão SD', '1 kit Hélices sobressalentes', '1 leitor de cartão', 'Bolsa' ; 
+
+    cot:PackageDataSource
+        'CERTIFIED_MEASUREMENT' ; 
+
+    cot:OperatingFrequencyWiFi
+        '2.4 GHz' ; 
+
+.
+cod:productMLB26948000 a owl:Class, cod:Instance;
+    cot:Brand
+        'Newvision' ; 
+
+    cot:Line
+        'Drone' ; 
+
+    cot:Model
+        'SG700' ; 
+
+    cot:Version
+        'WiFi' ; 
+
+    cot:Color
+        'Branco' ; 
+
+    cot:BatteriesNumberIncluded
+        '1' ; 
+
+    cot:MaxCameraResolution
+        'HD' ; 
+
+    cot:MainColor
+        'Branco' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '10 m' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        '4 pares de hélices', '1 cabo USB', '1 controle remoto', '4 protetores de hélice' ; 
+
+    cot:OperatingFrequencyWiFi
+        '2.4 GHz' ; 
+
+    cot:WithDualCamera
+        'Não' ; 
+
+    cot:WithPropellersProtector
+        'Não' ; 
+
+    cot:WithAutoReturnFunction
+        'Sim' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithFollowMeFunction
+        'Não' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+    cot:MaxSpeed
+        '140 km/h' ; 
+
+    cot:MinOperatingTemperature
+        '-10 °C' ; 
+
+    cot:MaxOperatingTemperature
+        '40 °C' ; 
+
+    cot:MaxFlightDistance
+        '80 m' ; 
+
+    cot:BatteryLife
+        '10 m' ; 
+
+    cot:AmbientsUse
+        'Exterior' ; 
+
+.
+cod:productMLB25826014 a owl:Class, cod:Instance;
+    cot:Brand
+        'Genérica' ; 
+
+    cot:Line
+        'Drone' ; 
+
+    cot:Model
+        'Drones' ; 
+
+    cot:Version
+        'H66' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:BatteriesNumberIncluded
+        '2' ; 
+
+    cot:MaxCameraResolution
+        '4K' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '20 m' ; 
+
+    cot:Gtin
+        '918629786079' ; 
+
+    cot:OperatingFrequencyWiFi
+        '2.4 GHz' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+.
+cod:productMLB65151290 a owl:Class, cod:Instance;
+    cot:Manufacturer
+        'Apex' ; 
+
+    cot:Brand
+        'Apex' ; 
+
+    cot:Model
+        'Apex' ; 
+
+    cot:AlphanumericModel
+        'Apex' ; 
+
+    cot:Color
+        'Branco' ; 
+
+    cot:MaxCameraResolution
+        'SD' ; 
+
+    cot:MainColor
+        'Branco' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Não' ; 
+
+    cot:WithWiFi
+        'Não' ; 
+
+    cot:WithRemoteControl
+        'Não' ; 
+
+    cot:IsMini
+        'Não' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Não' ; 
+
+    cot:MaxFlightTime
+        '5 m' ; 
+
+    cot:Gtin
+        '6959228210064' ; 
+
+    cot:IncludesAccessories
+        'Não' ; 
+
+    cot:AccessoriesIncluded
+        'Controle remoto' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:AmbientsUse
+        'Interior' ; 
+
+.
+cod:productMLB64291458 a owl:Class, cod:Instance;
+    cot:Manufacturer
+        'LS-S8S' ; 
+
+    cot:Brand
+        'MiniDrone S8S' ; 
+
+    cot:Line
+        'Drone S8S Profissional' ; 
+
+    cot:Model
+        'drone s8s' ; 
+
+    cot:AlphanumericModel
+        'Drone S8S' ; 
+
+    cot:Version
+        'S8S Mini' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:BatteriesNumberIncluded
+        '2' ; 
+
+    cot:MaxCameraResolution
+        '4K' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '25 m' ; 
+
+    cot:AnatelHomologationNumber
+        '196972214108' ; 
+
+    cot:Gtin
+        '757205153221' ; 
+
+    cot:AccessoriesIncluded
+        'Protetores de hélices' ; 
+
+    cot:OperatingFrequencyWiFi
+        '2.4 GHz' ; 
+
+    cot:WithDualCamera
+        'Sim' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAutoReturnFunction
+        'Sim' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithFollowMeFunction
+        'Sim' ; 
+
+.
+cod:productMLB59600312 a owl:Class, cod:Instance;
+    cot:Brand
+        'Mirason' ; 
+
+    cot:Model
+        'JY06 PRO' ; 
+
+    cot:Color
+        'Black' ; 
+
+    cot:BatteriesNumberIncluded
+        '2' ; 
+
+    cot:MaxCameraResolution
+        'HD' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Não' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '20 m' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        'Controle remoto', 'Manual', 'Suporte para celular', 'Chave de fenda', 'Cabo de alimentação', 'Protetores de hélices' ; 
+
+    cot:WithDualCamera
+        'Não' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAutoReturnFunction
+        'Não' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+    cot:EnginesNumber
+        '4' ; 
+
+    cot:AmbientsUse
+        'Exterior', 'Interior/Exterior' ; 
+
+.
+cod:productMLB15016678 a owl:Class, cod:Instance;
+    cot:Brand
+        'Ai Drone' ; 
+
+    cot:Model
+        'Freedom II' ; 
+
+    cot:Color
+        'Black/Blue' ; 
+
+    cot:BatteriesNumberIncluded
+        '1' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:Gtin
+        '753853992328' ; 
+
+    cot:MinOperatingTemperature
+        '0 °C' ; 
+
+    cot:MaxOperatingTemperature
+        '40 °C' ; 
+
+    cot:EnginesNumber
+        '4' ; 
+
+.
+cod:productMLB25826013 a owl:Class, cod:Instance;
+    cot:Brand
+        'Genérica' ; 
+
+    cot:Model
+        'Drones' ; 
+
+    cot:Version
+        'H66' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:BatteriesNumberIncluded
+        '3' ; 
+
+    cot:MaxCameraResolution
+        '4K' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '30 m' ; 
+
+    cot:Gtin
+        '918629786048' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithFollowMeFunction
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:MaxOperatingTemperature
+        '40 °C' ; 
+
+    cot:EnginesNumber
+        '4' ; 
+
+    cot:AmbientsUse
+        'Exterior' ; 
+
+.
+cod:productMLB63726927 a owl:Class, cod:Instance;
+    cot:Brand
+        'Jta store' ; 
+
+    cot:Model
+        'Batería de Dron' ; 
+
+    cot:SaleFormat
+        'Unidade' ; 
+
+    cot:UnitsPerPack
+        '1' ; 
+
+    cot:BatteryCapacity
+        '1.8 Ah' ; 
+
+    cot:CompatibleDrones
+        'E88', 'E88PRO', 'E88MAX', 'E525', 'E99', 'E99PRO', 'P1', 'P5PRO', 'K3', 'S1', 'P8' ; 
+
+    cot:WithLedIndicator
+        'Não' ; 
+
+    cot:BatteryType
+        'Íon de lítio' ; 
+
+    cot:BatteryVoltage
+        '3V' ; 
+
+    cot:Gtin
+        '3794939671406' ; 
+
+    cot:IsFlammable
+        'Sim' ; 
+
+.
+cod:productMLB43976701 a owl:Class, cod:Instance;
+    cot:Brand
+        'Rosvola' ; 
+
+    cot:Model
+        'ROSVOLAD5R2MI6GFG' ; 
+
+    cot:SaleFormat
+        'Pack' ; 
+
+    cot:UnitsPerPack
+        '5' ; 
+
+    cot:BatteryCapacity
+        '1.8 Ah' ; 
+
+    cot:CompatibleDrones
+        'E88 - E88Pro - E525Pro' ; 
+
+    cot:WithLedIndicator
+        'Não' ; 
+
+    cot:BatteryType
+        'Íon de lítio' ; 
+
+    cot:BatteryVoltage
+        '3V' ; 
+
+    cot:Gtin
+        '61336426445' ; 
+
+    cot:IsFlammable
+        'Sim' ; 
+
+.
+cod:productMLB62087280 a owl:Class, cod:Instance;
+    cot:Brand
+        'Vantexi' ; 
+
+    cot:Model
+        'UFO-X1' ; 
+
+    cot:Color
+        'Verde fluorescente' ; 
+
+    cot:ToyDroneShape
+        'Ufo' ; 
+
+    cot:MinRecommendedAge
+        '8 anos' ; 
+
+    cot:BatteryAutonomy
+        '20 m' ; 
+
+    cot:ChargingTime
+        '1 h' ; 
+
+    cot:WithCamera
+        'Não' ; 
+
+    cot:WithLights
+        'Sim' ; 
+
+    cot:WithMovementSensor
+        'Sim' ; 
+
+    cot:IncludesControl
+        'Não' ; 
+
+    cot:IsFoldable
+        'Não' ; 
+
+    cot:Gtin
+        '789091837664' ; 
+
+    cot:RecommendedAgeGroup
+        '8-13 anos' ; 
+
+    cot:IncludesUsbCable
+        'Sim' ; 
+
+.
+cod:productMLB46549512 a owl:Class, cod:Instance;
+    cot:Manufacturer
+        'Syma' ; 
+
+    cot:Brand
+        'Syma' ; 
+
+    cot:Model
+        'Drone' ; 
+
+    cot:Color
+        'Black' ; 
+
+    cot:BatteriesNumberIncluded
+        '2' ; 
+
+    cot:MaxCameraResolution
+        'HD 1080P' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Não' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '24 m' ; 
+
+    cot:Gtin
+        '850049014625' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        'Baterias', 'Controle remoto' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAutoReturnFunction
+        'Não' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+    cot:AmbientsUse
+        'Exterior' ; 
+
+.
+cod:productMLB63173812 a owl:Class, cod:Instance;
+    cot:Brand
+        'RISSU' ; 
+
+    cot:Model
+        'Mini Drone E998 Pro' ; 
+
+    cot:Version
+        'Drone sin escobillas con doble lente1 baterías' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:BatteriesNumberIncluded
+        '1' ; 
+
+    cot:MaxCameraResolution
+        'HD' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Não' ; 
+
+    cot:MaxFlightTime
+        '8 m' ; 
+
+    cot:Gtin
+        '7896171295085' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        'Controle remoto', 'Manual', 'Protetores de hélices' ; 
+
+    cot:WithDualCamera
+        'Sim' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAutoReturnFunction
+        'Sim' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+    cot:AmbientsUse
+        'Exterior', 'Interior/Exterior' ; 
+
+.
+cod:productMLB54222494 a owl:Class, cod:Instance;
+    cot:Brand
+        'SHR' ; 
+
+    cot:Line
+        'Drones' ; 
+
+    cot:Model
+        'DRONE 998 PRO' ; 
+
+    cot:AlphanumericModel
+        'TZ-998PRO' ; 
+
+    cot:Color
+        'DRONE 998 PRO' ; 
+
+    cot:BatteriesNumberIncluded
+        '1' ; 
+
+    cot:MaxCameraResolution
+        '4K' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '12 m' ; 
+
+    cot:Gtin
+        '7904982662474' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        'Controle remoto' ; 
+
+    cot:OperatingFrequencyWiFi
+        '2.4 GHz' ; 
+
+    cot:WithDualCamera
+        'Sim' ; 
+
+    cot:WithAutoReturnFunction
+        'Sim' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+    cot:AmbientsUse
+        'Interior', 'Exterior' ; 
+
+.
+cod:productMLB35935711 a owl:Class, cod:Instance;
+    cot:Brand
+        'DJI' ; 
+
+    cot:Line
+        'Mini' ; 
+
+    cot:Model
+        'Mini 3 Pro' ; 
+
+    cot:AlphanumericModel
+        'mini3' ; 
+
+    cot:Version
+        'DJI Mini 3 Pro' ; 
+
+    cot:Color
+        'Cinza' ; 
+
+    cot:BatteriesNumberIncluded
+        '2' ; 
+
+    cot:MaxCameraResolution
+        '4K' ; 
+
+    cot:MainColor
+        'Cinza' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Sim' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '34 h' ; 
+
+    cot:AnatelHomologationNumber
+        '72962207248' ; 
+
+    cot:Gtin
+        '860003762844' ; 
+
+    cot:OperatingFrequencyWiFi
+        '5.8 GHz' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:EnginesNumber
+        '4' ; 
+
+.
+cod:productMLB45606768 a owl:Class, cod:Instance;
+    cot:Brand
+        'Blinory' ; 
+
+    cot:Model
+        'Drone XYZ' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:BatteriesNumberIncluded
+        '2' ; 
+
+    cot:MaxCameraResolution
+        'HD' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Não' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:Gtin
+        '6977254902173' ; 
+
+    cot:WithDualCamera
+        'Não' ; 
+
+    cot:WithPropellersProtector
+        'Não' ; 
+
+    cot:WithAutoReturnFunction
+        'Não' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+.
+cod:productMLB18536570 a owl:Class, cod:Instance;
+    cot:Brand
+        'Global Drone' ; 
+
+    cot:Model
+        'GD91 Max' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:BatteriesNumberIncluded
+        '1' ; 
+
+    cot:MaxCameraResolution
+        '6K' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:WithGps
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '28 m' ; 
+
+    cot:AccessoriesIncluded
+        '1 cabo USB', '2 hélices de reposição', '1 manual', '1 estojo de transporte', '1 bateria para controle remoto' ; 
+
+    cot:OperatingFrequencyWiFi
+        '5 GHz' ; 
+
+    cot:WithAutoReturnFunction
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithFollowMeFunction
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:MaxSpeed
+        '57.6 km/h' ; 
+
+    cot:MaxFlightDistance
+        '1.2 km' ; 
+
+    cot:CameraZoom
+        '50 x' ; 
+
+    cot:EnginesNumber
+        '4' ; 
+
+    cot:AmbientsUse
+        'Interior', 'Exterior' ; 
+
+.
+cod:productMLB36676730 a owl:Class, cod:Instance;
+    cot:Brand
+        'Untei' ; 
+
+    cot:Model
+        'UNTEI' ; 
+
+    cot:Color
+        'Blue' ; 
+
+    cot:BatteriesNumberIncluded
+        '1' ; 
+
+    cot:MainColor
+        'Azul' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:Gtin
+        '760072626897' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        'Controle remoto', 'Carregador USB', 'protetor de hélices', 'Herramienta de montaje' ; 
+
+    cot:OperatingFrequencyWiFi
+        '1 GHz' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+.
+cod:productMLB52945155 a owl:Class, cod:Instance;
+    cot:Brand
+        'x-dron' ; 
+
+    cot:Model
+        '55612' ; 
+
+    cot:Frequency
+        '2.4 GHz' ; 
+
+    cot:PowerSupplyType
+        'Bateria' ; 
+
+    cot:ConnectorsTypes
+        'USB' ; 
+
+    cot:WithScreen
+        'Não' ; 
+
+    cot:Gtin
+        '7450077147314' ; 
+
+.
+cod:productMLB68703086 a owl:Class, cod:Instance;
+    cot:Manufacturer
+        'Stardrone' ; 
+
+    cot:Brand
+        'Stardrone' ; 
+
+    cot:Model
+        'STARDRONE' ; 
+
+    cot:AlphanumericModel
+        'STARDRONE' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:MaxCameraResolution
+        'SD' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Não' ; 
+
+    cot:WithWiFi
+        'Não' ; 
+
+    cot:WithRemoteControl
+        'Não' ; 
+
+    cot:IsMini
+        'Não' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Não' ; 
+
+    cot:Gtin
+        '00612715291545' ; 
+
+    cot:IncludesAccessories
+        'Não' ; 
+
+    cot:AccessoriesIncluded
+        'Controle remoto' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:AmbientsUse
+        'Interior/Exterior' ; 
+
+.
+cod:productMLB27215577 a owl:Class, cod:Instance;
+    cot:Brand
+        'Folding Drone' ; 
+
+    cot:Line
+        'Mini Drone' ; 
+
+    cot:Model
+        'E88' ; 
+
+    cot:AlphanumericModel
+        '32348-S136' ; 
+
+    cot:Version
+        '4k' ; 
+
+    cot:Color
+        'Prateado' ; 
+
+    cot:BatteriesNumberIncluded
+        '3' ; 
+
+    cot:MaxCameraResolution
+        '4K' ; 
+
+    cot:MainColor
+        'Prateado' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '30 m' ; 
+
+    cot:Gtin
+        '7898351085561' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        'Controle remoto', 'Manual', 'Suporte para celular', 'Chave de fenda', 'Trem de pouso', 'Parafuso', 'Cabo de alimentação', 'Protetores de hélices' ; 
+
+    cot:OperatingFrequencyWiFi
+        '2.4 GHz' ; 
+
+    cot:WithDualCamera
+        'Não' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAutoReturnFunction
+        'Não' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithFollowMeFunction
+        'Não' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+    cot:WithTouchscreenRemoteControl
+        'Não' ; 
+
+    cot:MaxFlightDistance
+        '150 m' ; 
+
+    cot:MaxFlightHeight
+        '100 m' ; 
+
+    cot:CameraZoom
+        '50 x' ; 
+
+    cot:BatteryLife
+        '15 m' ; 
+
+    cot:EnginesNumber
+        '4' ; 
+
+    cot:RecommendedUses
+        'Jogos', 'Eventos', 'Delivery', 'Logística', 'fins ecológicos', 'Vigilancia' ; 
+
+    cot:AmbientsUse
+        'Exterior', 'Interior' ; 
+
+.
+cod:productMLB42519315 a owl:Class, cod:Instance;
+    cot:Brand
+        'Snaptain' ; 
+
+    cot:Line
+        'Dron' ; 
+
+    cot:Model
+        'SP500' ; 
+
+    cot:Version
+        'HD gps' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:BatteriesNumberIncluded
+        '2' ; 
+
+    cot:MaxCameraResolution
+        '1080' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Sim' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '20 m' ; 
+
+    cot:Gtin
+        '606098236378' ; 
+
+    cot:OperatingFrequencyWiFi
+        '1 GHz' ; 
+
+.
+cod:productMLB68336842 a owl:Class, cod:Instance;
+    cot:Manufacturer
+        'Droneland Brasil' ; 
+
+    cot:Brand
+        'DJI' ; 
+
+    cot:Line
+        'Consumer' ; 
+
+    cot:Model
+        'DJI Mini 5 Pro' ; 
+
+    cot:AlphanumericModel
+        'DJI' ; 
+
+    cot:Version
+        'single 1 bateria sem controle' ; 
+
+    cot:Color
+        'Cinza' ; 
+
+    cot:BatteriesNumberIncluded
+        '1' ; 
+
+    cot:MaxCameraResolution
+        '4K' ; 
+
+    cot:MainColor
+        'Cinza' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Não' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Sim' ; 
+
+    cot:IsFpv
+        'Não' ; 
+
+    cot:MaxFlightTime
+        '36 m' ; 
+
+    cot:Gtin
+        '07892090285732' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        'Bateria', 'Cabo de carregamento', 'Hélices', 'Protetor de gimbal' ; 
+
+    cot:OperatingFrequencyWiFi
+        '5.8 GHz' ; 
+
+.
+cod:productMLB18961777 a owl:Class, cod:Instance;
+    cot:Manufacturer
+        'Electro' ; 
+
+    cot:Brand
+        'Electroland' ; 
+
+    cot:Line
+        'Drones' ; 
+
+    cot:Model
+        'Drone plegable' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:MaxCameraResolution
+        'HD' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        '1 cabo USB', '1 chave de fenda', '1 manual', '2 hélices', '4 protetores de hélice', '2 trens de pouso' ; 
+
+    cot:OperatingFrequencyWiFi
+        '2 GHz' ; 
+
+    cot:WithDualCamera
+        'Sim' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAutoReturnFunction
+        'Sim' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+    cot:MaxFlightDistance
+        '50 m' ; 
+
+    cot:BatteryLife
+        '10 m' ; 
+
+    cot:EnginesNumber
+        '4' ; 
+
+    cot:AmbientsUse
+        'Exterior' ; 
+
+.
+cod:productMLB28705996 a owl:Class, cod:Instance;
+    cot:Brand
+        'Attop' ; 
+
+    cot:Model
+        'Attop' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:WithCamera
+        'Não' ; 
+
+    cot:WithWiFi
+        'Não' ; 
+
+    cot:WithRemoteControl
+        'Não' ; 
+
+    cot:IsMini
+        'Não' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Não' ; 
+
+    cot:Gtin
+        '6942515804824' ; 
+
+.
+cod:productMLB27982215 a owl:Class, cod:Instance;
+    cot:Brand
+        'Art Brink' ; 
+
+    cot:Line
+        'Drone mult sensor recarregavel' ; 
+
+    cot:Model
+        'Drone mult sensor recarregavel' ; 
+
+    cot:Color
+        'Azul' ; 
+
+    cot:BatteriesNumberIncluded
+        '3' ; 
+
+    cot:MainColor
+        'Azul' ; 
+
+    cot:Gtin
+        '7802640336159' ; 
+
+    cot:AccessoriesIncluded
+        'Fio USB' ; 
+
+    cot:Mpn
+        'Drone mult sensor recarregavel' ; 
+
+.
+cod:productMLB67991660 a owl:Class, cod:Instance;
+    cot:Manufacturer
+        'MS' ; 
+
+    cot:Brand
+        'Popsy' ; 
+
+    cot:Line
+        'GT8 H34 GT3 S-X1 DJI' ; 
+
+    cot:Model
+        'H34' ; 
+
+    cot:Version
+        'PRO MAX' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:BatteriesNumberIncluded
+        '2' ; 
+
+    cot:MaxCameraResolution
+        '4K' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Não' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Não' ; 
+
+    cot:WithGps
+        'Sim' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '20 m' ; 
+
+    cot:Gtin
+        '07890180149582' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        'Controle remoto', 'Manual', 'Chave de fenda', 'Trem de pouso', 'Parafuso', 'Cabo de alimentação' ; 
+
+    cot:OperatingFrequencyWiFi
+        '2.4 GHz' ; 
+
+    cot:WithDualCamera
+        'Não' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAutoReturnFunction
+        'Sim' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithFollowMeFunction
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:WithTouchscreenRemoteControl
+        'Sim' ; 
+
+    cot:MaxSpeed
+        '20 km/h' ; 
+
+    cot:MinOperatingTemperature
+        '0 °C' ; 
+
+    cot:MaxOperatingTemperature
+        '40 °C' ; 
+
+    cot:MinRecommendedAge
+        '14 anos' ; 
+
+    cot:WindResistance
+        '15 km/h' ; 
+
+    cot:MaxFlightDistance
+        '100 m' ; 
+
+    cot:MaxFlightHeight
+        '100 m' ; 
+
+    cot:CameraZoom
+        '50 x' ; 
+
+    cot:RemoteControlDisplaySize
+        '3.937 "' ; 
+
+    cot:EnginesNumber
+        '4' ; 
+
+    cot:AmbientsUse
+        'Exterior' ; 
+
+.
+cod:productMLB62453439 a owl:Class, cod:Instance;
+    cot:Brand
+        'DJI' ; 
+
+    cot:Model
+        'Neo 2' ; 
+
+    cot:Color
+        'Cinza' ; 
+
+    cot:BatteriesNumberIncluded
+        '1' ; 
+
+    cot:MaxCameraResolution
+        '4K' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Sim' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '18 m' ; 
+
+    cot:Gtin
+        '69372241317678' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        'Controle remoto', 'Manual', 'Protetores de hélices' ; 
+
+    cot:PackageDataSource
+        'CERTIFIED_MEASUREMENT' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAutoReturnFunction
+        'Sim' ; 
+
+    cot:With360Flip
+        'Não' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithFollowMeFunction
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Não' ; 
+
+    cot:IsFoldable
+        'Não' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+    cot:WithTouchscreenRemoteControl
+        'Não' ; 
+
+    cot:EnginesNumber
+        '4' ; 
+
+    cot:AmbientsUse
+        'Exterior' ; 
+
+.
+cod:productMLB24691214 a owl:Class, cod:Instance;
+    cot:Brand
+        'Snaptain' ; 
+
+    cot:Model
+        'SP360' ; 
+
+    cot:Color
+        'Branco' ; 
+
+    cot:BatteriesNumberIncluded
+        '2' ; 
+
+    cot:MaxCameraResolution
+        'HD' ; 
+
+    cot:MainColor
+        'Branco' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '16 m' ; 
+
+    cot:Gtin
+        '606707249249' ; 
+
+.
+cod:productMLB66446837 a owl:Class, cod:Instance;
+    cot:Manufacturer
+        'DJI' ; 
+
+    cot:Brand
+        'DJI NEO' ; 
+
+    cot:Line
+        'Mini' ; 
+
+    cot:Model
+        'DN1A0626' ; 
+
+    cot:AlphanumericModel
+        'DN1A0626' ; 
+
+    cot:Version
+        'Normal' ; 
+
+    cot:Color
+        'Cinza' ; 
+
+    cot:BatteriesNumberIncluded
+        '1' ; 
+
+    cot:MaxCameraResolution
+        '4K' ; 
+
+    cot:MainColor
+        'Cinza' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Não' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Sim' ; 
+
+    cot:IsFpv
+        'Não' ; 
+
+    cot:MaxFlightTime
+        '18 m' ; 
+
+    cot:AnatelHomologationNumber
+        '65742407248' ; 
+
+    cot:Gtin
+        '95238429646112' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        'Bateria', 'propelas', 'Caregador', 'Chave de fenda' ; 
+
+    cot:OperatingFrequencyWiFi
+        '5.8 GHz' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+.
+cod:productMLB69294518 a owl:Class, cod:Instance;
+    cot:Brand
+        'DJI' ; 
+
+    cot:Line
+        'Avata' ; 
+
+    cot:Model
+        'Neo 2' ; 
+
+    cot:Color
+        'Cinza' ; 
+
+    cot:BatteriesNumberIncluded
+        '3' ; 
+
+    cot:MaxCameraResolution
+        '4K' ; 
+
+    cot:MainColor
+        'Cinza' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Não' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Sim' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '23 m' ; 
+
+    cot:Gtin
+        '69372241317296' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAutoReturnFunction
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithFollowMeFunction
+        'Não' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+    cot:WithTouchscreenRemoteControl
+        'Não' ; 
+
+    cot:EnginesNumber
+        '4' ; 
+
+    cot:AmbientsUse
+        'Exterior' ; 
+
+.
+cod:productMLB21706265 a owl:Class, cod:Instance;
+    cot:Brand
+        'DeeRC' ; 
+
+    cot:Model
+        'D20' ; 
+
+    cot:Color
+        'Prateado' ; 
+
+    cot:BatteriesNumberIncluded
+        '2' ; 
+
+    cot:MaxCameraResolution
+        '1080P' ; 
+
+    cot:MainColor
+        'Prateado' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:Gtin
+        '631661998087' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        'Bateria*2', '1 cabo de carregamento USB', 'Manual de instruções*1', 'Controle remoto *1', 'cobertura protetora *1', 'chave de fenda*1', 'fuselagem', 'hélice de reposição *1', 'quadcopter versão cliente *1' ; 
+
+    cot:WithDualCamera
+        'Não' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+    cot:WithTouchscreenRemoteControl
+        'Não' ; 
+
+    cot:MinRecommendedAge
+        '14 anos' ; 
+
+    cot:MaxFlightDistance
+        '100 m' ; 
+
+    cot:AmbientsUse
+        'Exterior' ; 
+
+.
+cod:productMLB44459674 a owl:Class, cod:Instance;
+    cot:Brand
+        'Fpvdrone' ; 
+
+    cot:Model
+        'FPVDrone' ; 
+
+    cot:Color
+        'Quadro de drone de 5 polegadas' ; 
+
+    cot:MaxCameraResolution
+        'SD' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Não' ; 
+
+    cot:WithWiFi
+        'Não' ; 
+
+    cot:WithRemoteControl
+        'Não' ; 
+
+    cot:IsMini
+        'Não' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Não' ; 
+
+    cot:Gtin
+        '711005954327' ; 
+
+    cot:AccessoriesIncluded
+        'Controle remoto' ; 
+
+.
+cod:productMLB74144987 a owl:Class, cod:Instance;
+    cot:Brand
+        'JLANDA' ; 
+
+    cot:Model
+        '08' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:ToyDroneShape
+        'Ufo' ; 
+
+    cot:WithCamera
+        'Não' ; 
+
+    cot:WithLights
+        'Sim' ; 
+
+    cot:WithMovementSensor
+        'Sim' ; 
+
+    cot:IncludesControl
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Não' ; 
+
+    cot:Gtin
+        '00711606136757' ; 
+
+    cot:RecommendedAgeGroup
+        '8-13 anos' ; 
+
+    cot:IncludesUsbCable
+        'Sim' ; 
+
+.
+cod:productMLB67635253 a owl:Class, cod:Instance;
+    cot:Manufacturer
+        'MS' ; 
+
+    cot:Brand
+        'Popsy' ; 
+
+    cot:Line
+        'GT8 H34 GT3 S-X1 DJI' ; 
+
+    cot:Model
+        'H34' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:BatteriesNumberIncluded
+        '2' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:Gtin
+        '07897040856451' ; 
+
+.
+cod:productMLB74465457 a owl:Class, cod:Instance;
+    cot:Brand
+        'Thunder' ; 
+
+    cot:Line
+        'Mini Drone' ; 
+
+    cot:Model
+        'Thunder' ; 
+
+    cot:Version
+        'MINI UAV' ; 
+
+    cot:Color
+        'Branco' ; 
+
+    cot:BatteriesNumberIncluded
+        '3' ; 
+
+    cot:MainColor
+        'Branco' ; 
+
+    cot:WithCamera
+        'Não' ; 
+
+    cot:WithWiFi
+        'Não' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:MaxFlightTime
+        '25 m' ; 
+
+    cot:Gtin
+        '04713224363788' ; 
+
+    cot:OperatingFrequencyWiFi
+        '2.4 GHz' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Não' ; 
+
+    cot:MinRecommendedAge
+        '3 anos' ; 
+
+    cot:EnginesNumber
+        '4' ; 
+
+    cot:AmbientsUse
+        'Interior/Exterior' ; 
+
+.
+cod:productMLB34923322 a owl:Class, cod:Instance;
+    cot:Brand
+        'MT' ; 
+
+    cot:Model
+        '720P' ; 
+
+    cot:Version
+        'HD' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:BatteriesNumberIncluded
+        '3' ; 
+
+    cot:MaxCameraResolution
+        'HD' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:Gtin
+        '777192106499' ; 
+
+    cot:AccessoriesIncluded
+        'Controle remoto' ; 
+
+    cot:OperatingFrequencyWiFi
+        '2.4 GHz' ; 
+
+    cot:WithDualCamera
+        'Sim' ; 
+
+    cot:MinRecommendedAge
+        '14 anos' ; 
+
+.
+cod:productMLB15188213 a owl:Class, cod:Instance;
+    cot:Brand
+        'Eshowee' ; 
+
+    cot:Model
+        'X16' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:EnginesNumber
+        '4' ; 
+
+.
+cod:productMLB24595121 a owl:Class, cod:Instance;
+    cot:Brand
+        'Holy Stone' ; 
+
+    cot:Model
+        'HS600' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Não' ; 
+
+    cot:WithGps
+        'Sim' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        'Controle remoto' ; 
+
+    cot:WithDualCamera
+        'Não' ; 
+
+    cot:WithAutoReturnFunction
+        'Sim' ; 
+
+    cot:With360Flip
+        'Não' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithFollowMeFunction
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+    cot:EnginesNumber
+        '4' ; 
+
+.
+cod:productMLB36232987 a owl:Class, cod:Instance;
+    cot:Brand
+        'Parrot' ; 
+
+    cot:Model
+        'PF070085' ; 
+
+    cot:BatteriesNumberIncluded
+        '1' ; 
+
+    cot:MaxCameraResolution
+        'Full HD' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Não' ; 
+
+    cot:WithGps
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '11 m' ; 
+
+    cot:Gtin
+        '3520410021664' ; 
+
+    cot:MaxSpeed
+        '47 km/h' ; 
+
+    cot:EnginesNumber
+        '4' ; 
+
+    cot:RecommendedUses
+        'Eventos', 'Delivery', 'logística', 'fins ecológicos', 'Vigilancia' ; 
+
+.
+cod:productMLB46211464 a owl:Class, cod:Instance;
+    cot:Brand
+        'Scrubuz' ; 
+
+    cot:Model
+        'Scrubuz' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:MaxCameraResolution
+        'SD' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Não' ; 
+
+    cot:WithRemoteControl
+        'Não' ; 
+
+    cot:IsMini
+        'Não' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Não' ; 
+
+    cot:Gtin
+        '6977254901459' ; 
+
+    cot:AccessoriesIncluded
+        'Controle remoto' ; 
+
+    cot:WithDualCamera
+        'Não' ; 
+
+    cot:WithPropellersProtector
+        'Não' ; 
+
+    cot:WithAutoReturnFunction
+        'Sim' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithFollowMeFunction
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+.
+cod:productMLB66455735 a owl:Class, cod:Instance;
+    cot:Brand
+        'Conecta' ; 
+
+    cot:Line
+        'Pro 2' ; 
+
+    cot:Model
+        'E99' ; 
+
+    cot:AlphanumericModel
+        'E99' ; 
+
+    cot:Version
+        'Ultra' ; 
+
+    cot:Color
+        'DRONE' ; 
+
+    cot:BatteriesNumberIncluded
+        '1' ; 
+
+    cot:MaxCameraResolution
+        'HD' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '12 m' ; 
+
+    cot:AccessoriesIncluded
+        'Controle remoto', 'Chave de fenda', 'Cabo de alimentação', 'Protetores de hélices' ; 
+
+    cot:OperatingFrequencyWiFi
+        '2.4 GHz' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+.
+cod:productMLB21670779 a owl:Class, cod:Instance;
+    cot:Brand
+        'Genérica' ; 
+
+    cot:Line
+        'DRONE COM CAMERA' ; 
+
+    cot:Model
+        'Drone' ; 
+
+    cot:Version
+        'Pro' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:BatteriesNumberIncluded
+        '1' ; 
+
+    cot:MaxCameraResolution
+        '4K' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Não' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '15 m' ; 
+
+    cot:Gtin
+        '607569060324' ; 
+
+    cot:PackageDataSource
+        'CERTIFIED_MEASUREMENT' ; 
+
+    cot:OperatingFrequencyWiFi
+        '2.4 GHz' ; 
+
+    cot:WithDualCamera
+        'Sim' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+.
+cod:productMLB21622051 a owl:Class, cod:Instance;
+    cot:Brand
+        'Otra Marca' ; 
+
+    cot:Model
+        '998' ; 
+
+    cot:Version
+        '998Pro' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:BatteriesNumberIncluded
+        '1' ; 
+
+    cot:MaxCameraResolution
+        '4K' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Sim' ; 
+
+    cot:WithRemoteControl
+        'Sim' ; 
+
+    cot:IsMini
+        'Sim' ; 
+
+    cot:WithGps
+        'Sim' ; 
+
+    cot:IsFpv
+        'Sim' ; 
+
+    cot:MaxFlightTime
+        '10 m' ; 
+
+    cot:Gtin
+        '7707362390079' ; 
+
+    cot:IncludesAccessories
+        'Sim' ; 
+
+    cot:AccessoriesIncluded
+        'Controle remoto', 'Manual', 'Chave de fenda', 'Cabo de alimentação', 'Protetores de hélices' ; 
+
+    cot:PackageDataSource
+        'CERTIFIED_MEASUREMENT' ; 
+
+    cot:OperatingFrequencyWiFi
+        '2.4 GHz' ; 
+
+    cot:WithDualCamera
+        'Sim' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAutoReturnFunction
+        'Não' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithFollowMeFunction
+        'Não' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+    cot:WithTouchscreenRemoteControl
+        'Não' ; 
+
+    cot:MaxSpeed
+        '36 km/h' ; 
+
+    cot:MinOperatingTemperature
+        '0 °C' ; 
+
+    cot:MaxOperatingTemperature
+        '10 °C' ; 
+
+    cot:MinRecommendedAge
+        '14 anos' ; 
+
+    cot:WindResistance
+        '7.2 km/h' ; 
+
+    cot:MaxFlightDistance
+        '100 m' ; 
+
+    cot:MaxFlightHeight
+        '99 m' ; 
+
+    cot:CameraZoom
+        '2 x' ; 
+
+    cot:BatteryLife
+        '10 h' ; 
+
+    cot:EnginesNumber
+        '4' ; 
+
+    cot:RecommendedUses
+        'Voar em interiores', 'Fotografia aérea', 'Exploração do mundo' ; 
+
+.
+cod:productMLB69123998 a owl:Class, cod:Instance;
+    cot:Manufacturer
+        'Radclo' ; 
+
+    cot:Brand
+        'Radclo' ; 
+
+    cot:Model
+        'Radclo' ; 
+
+    cot:AlphanumericModel
+        'RADCLO' ; 
+
+    cot:Color
+        'Preto' ; 
+
+    cot:BatteriesNumberIncluded
+        '2' ; 
+
+    cot:MaxCameraResolution
+        'SD' ; 
+
+    cot:MainColor
+        'Preto' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Sim' ; 
+
+    cot:WithWiFi
+        'Não' ; 
+
+    cot:WithRemoteControl
+        'Não' ; 
+
+    cot:IsMini
+        'Não' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Não' ; 
+
+    cot:Gtin
+        '06977254901541' ; 
+
+    cot:AccessoriesIncluded
+        'Controle remoto' ; 
+
+    cot:WithDualCamera
+        'Não' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAutoReturnFunction
+        'Não' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+    cot:EnginesNumber
+        '4' ; 
+
+    cot:AmbientsUse
+        'Exterior' ; 
+
+.
+cod:productMLB44560303 a owl:Class, cod:Instance;
+    cot:Brand
+        'Electrolux' ; 
+
+    cot:Model
+        'Electrolux' ; 
+
+    cot:Color
+        'Drone preto com câmera' ; 
+
+    cot:MaxCameraResolution
+        'SD' ; 
+
+    cot:DroneTypes
+        'Aéreo' ; 
+
+    cot:WithCamera
+        'Não' ; 
+
+    cot:WithWiFi
+        'Não' ; 
+
+    cot:WithRemoteControl
+        'Não' ; 
+
+    cot:IsMini
+        'Não' ; 
+
+    cot:WithGps
+        'Não' ; 
+
+    cot:IsFpv
+        'Não' ; 
+
+    cot:Gtin
+        '93337505973' ; 
+
+    cot:AccessoriesIncluded
+        'Controle remoto' ; 
+
+    cot:WithDualCamera
+        'Não' ; 
+
+    cot:WithPropellersProtector
+        'Sim' ; 
+
+    cot:WithAutoReturnFunction
+        'Não' ; 
+
+    cot:With360Flip
+        'Sim' ; 
+
+    cot:WithAltitudeHold
+        'Sim' ; 
+
+    cot:WithHeadlessMode
+        'Sim' ; 
+
+    cot:IsFoldable
+        'Sim' ; 
+
+    cot:IsSmartphoneControlled
+        'Sim' ; 
+
+    cot:AmbientsUse
+        'Interior', 'Exterior' ; 
+
 .
