@@ -16708,3 +16708,6 @@ cod:productMLB44560303 a owl:Class, cod:instance;
         'Interior', 'Exterior' ; 
 
 .
+
+# ==================================== outras ontologias ====================================
+
